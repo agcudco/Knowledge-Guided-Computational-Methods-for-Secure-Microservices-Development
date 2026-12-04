@@ -1,0 +1,113 @@
+﻿ID,Citation_key,Evidence_group,Evidence_stratum,QA1_inferred,QA2,QA3,QA4,QA5,Q,Quality_level,Calidad / observaciones
+H003,Chis2026,D,C,1,1.0,1.0,0.5,0.5,3.0,High,Directa | QA2 1; QA3 1; QA4 0.5; QA5 0.5; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H091,Miao2026,D,C,1,1.0,1.0,0.5,0.5,3.0,High,Directa | QA2=1; QA3=1; QA4=0.5; QA5=0.5; total=3/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H093,Solaimalai2025,D,C,1,1.0,1.0,0.5,0.0,2.5,Acceptable,Directa | QA2=1; QA3=1; QA4=0.5; QA5=0; total=2.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H092,Mittal2025,D,F,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0.5; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H004,Khadem2025Aligning,D,F,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Directa | QA2 1; QA3 0.5; QA4 0.5; QA5 0.5; total 2.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H088,Gharib2020,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Directa | QA2=1; QA3=0.5; QA4=0.5; QA5=0.5; total=2.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H008,Li2020,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H009,Paneque2024,D,C,1,1.0,1.0,1.0,1.0,4.0,High,Directa | QA2 1; QA3 1; QA4 1; QA5 1; total 4/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H094,Sharma2025,D,C,1,1.0,0.5,0.5,0.0,2.0,Acceptable,Directa | QA2=1; QA3=0.5; QA4=0.5; QA5=0; total=2/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H010,Sabaliauskaite2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H090,Schneider2026Automatic,D,F,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0.5; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H089,Shaked2025,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Directa | QA2=1; QA3=0.5; QA4=0.5; QA5=0.5; total=2.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H013,Zoi2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H095,Liu2025Detecting,D,F,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0.5; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H096,Zdun2024Detection,D,F,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0.5; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H097,Madamanchi2025,D,C,1,1.0,1.0,1.0,0.0,3.0,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0; total=3/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H014,Hnaini2024,D,C,1,1.0,0.5,0.5,1.0,3.0,High,Directa | QA2 1; QA3 0.5; QA4 0.5; QA5 1; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H098,Yulianto2024,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0.5; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H052,Su2025,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Directa | QA2 1; QA3 0.5; QA4 0.5; QA5 0.5; total 2.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H099,Somayajula2025,D,C,1,1.0,0.5,0.5,0.0,2.0,Acceptable,Directa | QA2=1; QA3=0.5; QA4=0.5; QA5=0; total=2/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H017,Ghazal2020,D,C,1,1.0,0.5,1.0,0.5,3.0,High,Directa | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H019,Hosseini2025,D,C,1,1.0,0.5,1.0,0.5,3.0,High,Directa | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H021,MarianPasca2025,D,F,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H025,Chaplia2025,D,C,1,0.5,1.0,1.0,0.5,3.0,High,Directa | QA2 0.5; QA3 1; QA4 1; QA5 0.5; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H027,Sheng2026,D,F,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H075,VergaraVargas2024,D,C,1,1.0,1.0,0.5,0.5,3.0,High,Directa | QA2 1; QA3 1; QA4 0.5; QA5 0.5; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H100,Casola2024Secure,D,F,1,1.0,1.0,0.5,0.5,3.0,High,Directa | QA2=1; QA3=1; QA4=0.5; QA5=0.5; total=3/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H028,Jung2023,D,C,1,1.0,1.0,0.5,0.5,3.0,High,Directa | QA2 1; QA3 1; QA4 0.5; QA5 0.5; total 3/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H101,Zhao2024,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2=1; QA3=1; QA4=1; QA5=0.5; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H011,Kim2020,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Directa | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa.
+H103,Genfer2025Understanding,D,F,1,1.0,1.0,0.5,1.0,3.5,High,Directa | QA2=1; QA3=1; QA4=0.5; QA5=1; total=3.5/4. Cumple vinculación con seguridad de software/arquitectura/API y método computacional; contribución directa
+H038,Awadid2025,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H039,Mohammed2022,T,T,1,0.5,0.5,1.0,0.5,2.5,Acceptable,"Transferible | QA2 0.5; QA3 0.5; QA4 1; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H006,Hadjichristofi2026,T,T,1,1.0,1.0,0.5,1.0,3.5,High,"Transferible | QA2 1; QA3 1; QA4 0.5; QA5 1; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H041,Hu2024,T,T,1,0.5,1.0,1.0,0.5,3.0,High,"Transferible | QA2 0.5; QA3 1; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H043,Xu2025,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Transferible | QA2 1; QA3 0.5; QA4 0.5; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H044,Oliveira2022,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H045,Tao2024,T,T,1,0.5,1.0,1.0,0.5,3.0,High,"Transferible | QA2 0.5; QA3 1; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H047,William2025,T,T,1,0.5,0.5,0.5,0.5,2.0,Acceptable,"Transferible | QA2 0.5; QA3 0.5; QA4 0.5; QA5 0.5; total 2/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H051,Zhang2025,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H050,Chen2024,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"Transferible | QA2 1; QA3 1; QA4 0.5; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H016,Yang2023,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H056,Rincon2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 1; total 4/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H057,Yao2023,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Transferible | QA2 1; QA3 0.5; QA4 0.5; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H022,Li2022,T,T,1,0.5,0.5,0.5,0.5,2.0,Acceptable,"Transferible | QA2 0.5; QA3 0.5; QA4 0.5; QA5 0.5; total 2/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H058,Mascia2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 1; total 4/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H059,Bacchiega2022,T,T,1,0.5,1.0,0.5,1.0,3.0,High,"Transferible | QA2 0.5; QA3 1; QA4 0.5; QA5 1; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H060,Gstur2024,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H061,Chen2024b,T,T,1,0.5,0.5,1.0,0.5,2.5,Acceptable,"Transferible | QA2 0.5; QA3 0.5; QA4 1; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H062,Wang2025,T,T,1,0.5,1.0,1.0,0.5,3.0,High,"Transferible | QA2 0.5; QA3 1; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H026,Rejithkumar2024,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H066,Bacchiega2024,T,T,1,1.0,0.5,0.5,1.0,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 0.5; QA5 1; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H068,Gao2021,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Transferible | QA2 1; QA3 0.5; QA4 0.5; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H071,Chuang2024,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Transferible | QA2 1; QA3 0.5; QA4 0.5; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H073,Yang2022,T,T,1,1.0,0.5,1.0,1.0,3.5,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 1; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H074,Zhang2023,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H029,Salem2026,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 1; total 4/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H078,Negoita2025,T,T,1,1.0,1.0,0.5,1.0,3.5,High,"Transferible | QA2 1; QA3 1; QA4 0.5; QA5 1; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H079,Zhang2025b,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"Transferible | QA2 1; QA3 1; QA4 0.5; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H018,Vodyaho2022,T,T,1,1.0,1.0,0.0,0.5,2.5,Acceptable,"Transferible | QA2 1; QA3 1; QA4 0; QA5 0.5; total 2.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H083,Ding2024,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H084,Sun2025,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H102,Ren2023,T,T,1,1.0,1.0,0.5,0.0,2.5,Acceptable,"Transferible | QA2=1; QA3=1; QA4=0.5; QA5=0; total=2.5/4. Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria"
+H086,Xu2024,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Transferible | QA2 1; QA3 0.5; QA4 1; QA5 0.5; total 3/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+H087,Wang2020,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Transferible | QA2 1; QA3 1; QA4 1; QA5 0.5; total 3.5/4 | Método computacional en microservicios, software o API sin verificación explícita de ciberseguridad; SOLO síntesis complementaria."
+R2-P01,Bogdanovic2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Un equipo y orden fijo de las fases"
+R2-P02,Zhang2025RQone,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Simulación; generalización a despliegues reales pendiente"
+R2-P03,Krishnan2024,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Dependencia de integración eSIM y estandarización"
+R2-P05,Duran2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"QA2 1, QA3 1, QA4 1, QA5 1. Total 4/4. Dependencia del hardware, modelos y configuración evaluados"
+R2-P06,PerezSoler2026,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"QA2 1, QA3 1, QA4 1, QA5 1. Total 4/4. Muestra y cobertura limitadas a plataformas evaluadas"
+R2-P07,Lu2026,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Caso único y evidencia cualitativa"
+R2-P08,Compagnucci2026,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"QA2 1, QA3 1, QA4 1, QA5 1. Total 4/4. Alcance restringido de patrones, conjuntos de datos y clientes"
+R2-P10,Castiglione2025,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"QA2 1, QA3 0.5, QA4 0.5, QA5 0.5. Total 2.5/4. Validación ilustrativa, interpretación jurídica asistida"
+R2-P11,DAmbrosio2025,D,F,1,1.0,1.0,1.0,1.0,4.0,High,"QA2 1, QA3 1, QA4 1, QA5 1. Total 4/4. Caso UAV y cobertura limitada de escenarios"
+R2-P12,Toumi2026,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Artefacto y evaluación acotados; datos a solicitud"
+R2-P13,Ramonell2023,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Datos confidenciales y cobertura de demostradores"
+R2-P15,Abughazala2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Datos a solicitud; despliegue y alcance de reglas limitados"
+R2-P16,Park2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Evidencia industrial de acceso restringido; materiales parciales bajo solicitud"
+R2-P18,GallofreOcana2023,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Dominio específico y selección de proyectos previos"
+R2-P19,Wermann2025,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Carga y plataforma específicas; datos a solicitud"
+R2-P20,Kosse2025,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Un caso, dependencias tecnológicas y datos bajo solicitud"
+R2-P21,Luschi2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Sesgo MAUDE; predomina seguridad clínica"
+R2-P23,Fernandes2026,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"QA2 1, QA3 0.5, QA4 0.5, QA5 0.5. Total 2.5/4. PoC, evidencia comparativa de seguridad limitada"
+R2-P24,Zagar2025,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Privacidad inferida de la ubicación, sin prueba específica reportada"
+R2-P25,Chen2025,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"QA2 1, QA3 0.5, QA4 0.5, QA5 0.5. Total 2.5/4. Validación ilustrativa; sin experimento de usabilidad comparativo"
+R2-P26,Blanco2023,D,C,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Datos a solicitud; cobertura ligada al modelo y directrices"
+R2-P27,Bilenchi2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"QA2 1, QA3 1, QA4 1, QA5 1. Total 4/4. Resultados dependientes de hardware y ontologías"
+R2-P28,Stein2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Prueba de concepto única; datos a solicitud"
+R2-P29,Lamp2021,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Casos acotados y dependencia de datos aportados"
+R2-P30,Huang2022,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Un hogar y dependencia de cobertura semántica"
+R2-P34,Lin2025,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Simulación de alcance acotado"
+R2-P35,Ma2025,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Un campo petrolero y evidencia condicionada al entorno"
+R2-P36,Carvalho2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Escenario y muestra acotados"
+R2-P37,Qiu2020,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Un banco de pruebas y fallos simulados"
+R2-P38,Krauss2021,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Coste temporal y particularidades de terminologías"
+R2-P39,Wen2026,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"QA2 1, QA3 0.5, QA4 0.5, QA5 0.5. Total 2.5/4. Caso reconstruido e ilustrativo, sin verificación de cifrado ejecutado"
+R2-P40,Feidakis2021,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Menor densidad por pandemia; evaluación centrada en operación física y usabilidad"
+R2-P41,Spyropoulos2025,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"QA2 1, QA3 0.5, QA4 0.5, QA5 0.5. Total 2.5/4. Demostración limitada y riesgos de calidad de extracción"
+R2-P42,Masri2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Benchmark de severidad delimitado al corpus y configuración"
+R2-P43,Soma2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Condiciones y datos de despliegues empresariales"
+R2-P44,Cedillo2024,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Alcance AAL y amenazas de validez del experimento"
+R2-P45,Park2026b,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Caso y juicios de escenarios y parámetros"
+R2-P46,Hosseini2025RQone,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Dependencia de actualización ontológica y calidad del modelo"
+R2-P47,Cao2020,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Un caso y alcance dependiente de modelos"
+R2-P48,Michael2024,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Dos casos y supuestos sobre modelos y componentes"
+R2-P49,Gil2025,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Casos y formatos de cosimulación limitados"
+R2-P51,Aggour2024,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"QA2 1, QA3 0.5, QA4 0.5, QA5 0.5. Total 2.5/4. Casos de un dominio y disponibilidad restringida de fuentes"
+R2-P52,Greco2025,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"QA2 1, QA3 1, QA4 0.5, QA5 0.5. Total 3/4. Muestra pequeña especializada y evidencia perceptual"
+R2-P53,Yin2022,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Carga y entorno experimental limitados"
+R2-P54,Rohith2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Dificultad de validación física y generalización"
+R2-P55,Liu2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Datos a solicitud y contexto de cuencas"
+R2-P56,Albalwy2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"QA2 1, QA3 1, QA4 1, QA5 0.5. Total 3.5/4. Prototipo, supuestos criptográficos y de despliegue"
