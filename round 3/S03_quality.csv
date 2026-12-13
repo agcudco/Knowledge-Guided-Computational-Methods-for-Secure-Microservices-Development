@@ -1,0 +1,113 @@
+﻿ID,Citation_key,Evidence_group,Evidence_stratum,QA1_inferred,QA2,QA3,QA4,QA5,Q,Quality_level,Quality_notes
+H003,Chis2026,D,C,1,1.0,1.0,0.5,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H091,Miao2026,D,C,1,1.0,1.0,0.5,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H093,Solaimalai2025,D,C,1,1.0,1.0,0.5,0.0,2.5,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H092,Mittal2025,D,F,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H004,Khadem2025Aligning,D,F,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H088,Gharib2020,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H008,Li2020,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H009,Paneque2024,D,C,1,1.0,1.0,1.0,1.0,4.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H094,Sharma2025,D,C,1,1.0,0.5,0.5,0.0,2.0,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H010,Sabaliauskaite2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H090,Schneider2026Automatic,D,F,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H089,Shaked2025,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H013,Zoi2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H095,Liu2025Detecting,D,F,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H096,Zdun2024Detection,D,F,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H097,Madamanchi2025,D,C,1,1.0,1.0,1.0,0.0,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H014,Hnaini2024,D,C,1,1.0,0.5,0.5,1.0,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H098,Yulianto2024,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H052,Su2025,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H099,Somayajula2025,D,C,1,1.0,0.5,0.5,0.0,2.0,Acceptable,"Direct contribution linking a computational method to software, architecture or API security."
+H017,Ghazal2020,D,C,1,1.0,0.5,1.0,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H019,Hosseini2025,D,C,1,1.0,0.5,1.0,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H021,MarianPasca2025,D,F,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H025,Chaplia2025,D,C,1,0.5,1.0,1.0,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H027,Sheng2026,D,F,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H075,VergaraVargas2024,D,C,1,1.0,1.0,0.5,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H100,Casola2024Secure,D,F,1,1.0,1.0,0.5,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H028,Jung2023,D,C,1,1.0,1.0,0.5,0.5,3.0,High,"Direct contribution linking a computational method to software, architecture or API security."
+H101,Zhao2024,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H011,Kim2020,D,C,1,1.0,1.0,1.0,0.5,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H103,Genfer2025Understanding,D,F,1,1.0,1.0,0.5,1.0,3.5,High,"Direct contribution linking a computational method to software, architecture or API security."
+H038,Awadid2025,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H039,Mohammed2022,T,T,1,0.5,0.5,1.0,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H006,Hadjichristofi2026,T,T,1,1.0,1.0,0.5,1.0,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H041,Hu2024,T,T,1,0.5,1.0,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H043,Xu2025,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H044,Oliveira2022,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H045,Tao2024,T,T,1,0.5,1.0,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H047,William2025,T,T,1,0.5,0.5,0.5,0.5,2.0,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H051,Zhang2025,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H050,Chen2024,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H016,Yang2023,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H056,Rincon2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H057,Yao2023,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H022,Li2022,T,T,1,0.5,0.5,0.5,0.5,2.0,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H058,Mascia2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H059,Bacchiega2022,T,T,1,0.5,1.0,0.5,1.0,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H060,Gstur2024,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H061,Chen2024b,T,T,1,0.5,0.5,1.0,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H062,Wang2025,T,T,1,0.5,1.0,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H026,Rejithkumar2024,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H066,Bacchiega2024,T,T,1,1.0,0.5,0.5,1.0,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H068,Gao2021,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H071,Chuang2024,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H073,Yang2022,T,T,1,1.0,0.5,1.0,1.0,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H074,Zhang2023,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H029,Salem2026,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H078,Negoita2025,T,T,1,1.0,1.0,0.5,1.0,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H079,Zhang2025b,T,T,1,1.0,1.0,0.5,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H018,Vodyaho2022,T,T,1,1.0,1.0,0.0,0.5,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H083,Ding2024,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H084,Sun2025,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H102,Ren2023,T,T,1,1.0,1.0,0.5,0.0,2.5,Acceptable,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H086,Xu2024,T,T,1,1.0,0.5,1.0,0.5,3.0,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+H087,Wang2020,T,T,1,1.0,1.0,1.0,0.5,3.5,High,"Computational method for microservices, software or APIs without explicit cybersecurity verification. Included as transferable evidence."
+R2-P01,Bogdanovic2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,One team and a fixed sequence of phases.
+R2-P02,Zhang2025RQone,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Evaluation limited to simulation.
+R2-P03,Krishnan2024,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Depends on eSIM integration and standardization.
+R2-P05,Duran2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Results depend on the hardware, models and configuration evaluated."
+R2-P06,PerezSoler2026,T,T,1,1.0,1.0,1.0,1.0,4.0,High,Sample and coverage limited to the platforms evaluated.
+R2-P07,Lu2026,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Single case with qualitative evidence.
+R2-P08,Compagnucci2026,T,T,1,1.0,1.0,1.0,1.0,4.0,High,"Limited coverage of patterns, datasets and clients."
+R2-P10,Castiglione2025,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Illustrative validation with assisted legal interpretation.
+R2-P11,DAmbrosio2025,D,F,1,1.0,1.0,1.0,1.0,4.0,High,UAV case with limited scenario coverage.
+R2-P12,Toumi2026,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Limited artifact and evaluation scope. Data available on request.
+R2-P13,Ramonell2023,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Confidential data and coverage limited to demonstrators.
+R2-P15,Abughazala2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Data available on request. Limited deployment and rule coverage.
+R2-P16,Park2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Restricted access to industrial evidence. Some materials available on request.
+R2-P18,GallofreOcana2023,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Domain-specific analysis of selected prior projects.
+R2-P19,Wermann2025,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Platform-specific workload. Data available on request.
+R2-P20,Kosse2025,T,T,1,1.0,1.0,0.5,0.5,3.0,High,One case with technology dependencies. Data available on request.
+R2-P21,Luschi2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,MAUDE reporting bias. Clinical safety predominates.
+R2-P23,Fernandes2026,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Proof of concept with limited comparative security evidence.
+R2-P24,Zagar2025,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Privacy inferred from placement. No specific test reported.
+R2-P25,Chen2025,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Illustrative validation without a comparative usability experiment.
+R2-P26,Blanco2023,D,C,1,1.0,1.0,0.5,0.5,3.0,High,Data available on request. Coverage depends on the model and guidelines.
+R2-P27,Bilenchi2025,T,T,1,1.0,1.0,1.0,1.0,4.0,High,Results depend on the hardware and ontologies.
+R2-P28,Stein2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Single proof of concept. Data available on request.
+R2-P29,Lamp2021,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Limited cases and reliance on supplied data.
+R2-P30,Huang2022,T,T,1,1.0,1.0,1.0,0.5,3.5,High,One household. Results depend on semantic coverage.
+R2-P34,Lin2025,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Limited simulation scope.
+R2-P35,Ma2025,D,C,1,1.0,1.0,1.0,0.5,3.5,High,One oil field. Findings depend on the operating environment.
+R2-P36,Carvalho2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Limited scenario and sample.
+R2-P37,Qiu2020,T,T,1,1.0,1.0,0.5,0.5,3.0,High,One testbed with simulated faults.
+R2-P38,Krauss2021,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Time cost and terminology-specific constraints.
+R2-P39,Wen2026,D,C,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Illustrative reconstructed case without verification of encryption in operation.
+R2-P40,Feidakis2021,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Lower density during the pandemic. The evaluation focused on physical operation and usability.
+R2-P41,Spyropoulos2025,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Limited demonstration and potential extraction quality issues.
+R2-P42,Masri2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Severity benchmark limited to the corpus and configuration.
+R2-P43,Soma2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Evidence reflects enterprise deployment conditions and data.
+R2-P44,Cedillo2024,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Ambient assisted living scope and threats to experimental validity.
+R2-P45,Park2026b,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Case-specific judgments about scenarios and parameters.
+R2-P46,Hosseini2025RQone,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Depends on ontology updates and model quality.
+R2-P47,Cao2020,T,T,1,1.0,1.0,0.5,0.5,3.0,High,One case with model-dependent coverage.
+R2-P48,Michael2024,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Two cases with assumptions about models and components.
+R2-P49,Gil2025,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Limited co-simulation cases and formats.
+R2-P51,Aggour2024,T,T,1,1.0,0.5,0.5,0.5,2.5,Acceptable,Single-domain cases and restricted access to sources.
+R2-P52,Greco2025,T,T,1,1.0,1.0,0.5,0.5,3.0,High,Small specialist sample and perception-based evidence.
+R2-P53,Yin2022,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Limited workload and experimental environment.
+R2-P54,Rohith2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Physical validation and generalization are difficult.
+R2-P55,Liu2026,T,T,1,1.0,1.0,1.0,0.5,3.5,High,Data available on request. Evidence concerns river basins.
+R2-P56,Albalwy2026,D,C,1,1.0,1.0,1.0,0.5,3.5,High,Prototype with cryptographic and deployment assumptions.

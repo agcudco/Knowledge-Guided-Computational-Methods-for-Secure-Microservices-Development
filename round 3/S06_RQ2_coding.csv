@@ -1,0 +1,579 @@
+﻿ID,Citation_key,Evidence_stratum,Primary_method,Knowledge_sources,Representations,RQ2_source,Knowledge_source,Knowledge_type,Knowledge_representation,Computational_method,I_intervention
+H003,Chis2026,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,"BPMN, Data Flow Diagrams (DFD), Threat Modeling Methodologies such as STRIDE and LINDDUN, Threat/Mitigation Taxonomies, Literature, and Stakeholder Knowledge","Threat knowledge, mitigations, data flows, business processes, trust boundaries, controls, and semantic relationships","Hybrid DSML: BPMN--DFD--Threat Modeling, ontology, RDF, knowledge graphs, and triplestores","Model-driven engineering, model transformation to RDF, SPARQL queries, GraphRAG, ontology-guided multi-hop retrieval","Knowledge source: BPMN, Data Flow Diagrams (DFD), Threat Modeling Methodologies such as STRIDE and LINDDUN, Threat/Mitigation Taxonomies, Literature, and Stakeholder Knowledge
+Knowledge type: Threat knowledge, mitigations, data flows, business processes, trust boundaries, controls, and semantic relationships
+Knowledge representation: Hybrid DSML: BPMN--DFD--Threat Modeling, ontology, RDF, knowledge graphs, and triplestores
+Computational method: Model-driven engineering, model transformation to RDF, SPARQL queries, GraphRAG, ontology-guided multi-hop retrieval
+Input: BPMN models, data flow diagrams, threat and mitigation diagrams, semantic annotations and natural-language queries
+Output: RDF knowledge graphs, threat–mitigation links, process-to-threat traceability, exposure scores and GraphRAG answers"
+H091,Miao2026,C,Statistical methods and machine learning,Operational observations and measurements,"Statistical features, sequences, and multimodal data",Yes,"Historical QoS metrics, normalization, and Gaussian mixture",Partial or operational data,QoS indicator vectors and historical distribution normalization,"Gaussian Mixture Models, PCA, and historical rank-based normalization","Knowledge source: Historical QoS metrics, normalization, and Gaussian mixture
+Knowledge type: Partial or operational data
+Knowledge representation: QoS indicator vectors and historical distribution normalization
+Computational method: Gaussian Mixture Models, PCA, and historical rank-based normalization
+Input: Service QoS metrics, historical data and quadratic features
+Output: Interpretable low-, medium- and high-risk clusters"
+H093,Solaimalai2025,C,DevSecOps and pipeline automation,Operational observations and measurements,"Rules, policies, patterns, and explicit decision models; Statistical features, sequences, and multimodal data",Yes,"Cloud attack data, machine learning models, DevSecOps",Partial or operational data,Attack patterns and ML models for risk,"ML-assisted DevSecOps architecture for detection, risk assessment, and response","Knowledge source: Cloud attack data, machine learning models, DevSecOps
+Knowledge type: Partial or operational data
+Knowledge representation: Attack patterns and ML models for risk
+Computational method: ML-assisted DevSecOps architecture for detection, risk assessment, and response
+Input: Attack data and cloud-native deployment events
+Output: Threat alerts, risk scores and corrective actions"
+H092,Mittal2025,F,DevSecOps and pipeline automation,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Operational observations and measurements","Rules, policies, patterns, and explicit decision models; Statistical features, sequences, and multimodal data",Yes,"Telemetry, LSTM models, pipeline rules, SAST/DAST tools",Partial or operational data,"Event telemetry, ML/LSTM detectors, security rules","Jenkins Pipeline, SAST/DAST, LSTM, Prometheus, Kubernetes, and policy enforcement","Knowledge source: Telemetry, LSTM models, pipeline rules, SAST/DAST tools
+Knowledge type: Partial or operational data
+Knowledge representation: Event telemetry, ML/LSTM detectors, security rules
+Computational method: Jenkins Pipeline, SAST/DAST, LSTM, Prometheus, Kubernetes, and policy enforcement
+Input: Security events, scanner results and deployment states
+Output: Alerts, automated responses and pipeline decisions"
+H004,Khadem2025Aligning,F,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models",Yes,"84 publications, manually extracted DevOps–MSA pairs, existing taxonomies, empirical and conceptual evidence","Architectural, operational, DevOps practices knowledge, MSA principles, security, and governance","Dataset of more than  200 DevOps?MSA pairs, controlled vocabulary/Ontology v1.0, five-category taxonomy, evidence labels, and source citations","RAG with all-MiniLM-L6-v2 embeddings, FAISS index, and GPT-3.5-turbo reasoning; semantic retrieval and generative synthesis","Knowledge source: 84 publications, manually extracted DevOps–MSA pairs, existing taxonomies, empirical and conceptual evidence
+Knowledge type: Architectural, operational, DevOps practices knowledge, MSA principles, security, and governance
+Knowledge representation: Dataset of more than  200 DevOps?MSA pairs, controlled vocabulary/Ontology v1.0, five-category taxonomy, evidence labels, and source citations
+Computational method: RAG with all-MiniLM-L6-v2 embeddings, FAISS index, and GPT-3.5-turbo reasoning; semantic retrieval and generative synthesis
+Input: DevOps or MSA concept, normalized vocabulary, definitions, mappings and literature evidence
+Output: Bidirectional DevOps–MSA recommendations with evidence-based explanations"
+H088,Gharib2020,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models",Yes,Privacy requirements ontology extracted from systematic review,Explicit knowledge / documentation / metrics or models,Concepts and privacy relationships ontology,Ontology construction from systematic review and requirement conceptualization,"Knowledge source: Privacy requirements ontology extracted from systematic review
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Concepts and privacy relationships ontology
+Computational method: Ontology construction from systematic review and requirement conceptualization
+Input: Literature and documented privacy requirements
+Output: Ontology and vocabulary for requirements modeling and analysis"
+H008,Li2020,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models; Rules, policies, patterns, and explicit decision models",Yes,Ontologies and Prior Security Requirement Taxonomies; Security Standards; IT-Grundschutz; Linguistic Knowledge; WordNet,"Assets, security properties, threats, countermeasures, security mechanisms, security constraints, and semantic relationships among these concepts","Formal Ontology in Description Logic (DL), compatible/reusable with OWL; linguistic rules; key terms; syntactic patterns",Knowledge-guided hybrid approach: ontology + PLN + TF-IDF mining + syntactic analysis + rule/pattern matching + machine learning. J48 was selected as the primary classifier,"Knowledge source: Ontologies and Prior Security Requirement Taxonomies; Security Standards; IT-Grundschutz; Linguistic Knowledge; WordNet
+Knowledge type: Assets, security properties, threats, countermeasures, security mechanisms, security constraints, and semantic relationships among these concepts
+Knowledge representation: Formal Ontology in Description Logic (DL), compatible/reusable with OWL; linguistic rules; key terms; syntactic patterns
+Computational method: Knowledge-guided hybrid approach: ontology + PLN + TF-IDF mining + syntactic analysis + rule/pattern matching + machine learning. J48 was selected as the primary classifier
+Input: Natural-language requirements specifications
+Output: Classification of each requirement as security-related or otherwise, linguistic features and a trained classifier"
+H009,Paneque2024,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,BIGOWL Ontology; structural graph database metamodels; security policy and access control models; RBAC concepts; designer-defined requirements/policies,"Structural database knowledge + security knowledge: users, roles, privileges, rules, authorization, hierarchies, and access conditions",OWL 2 Ontology + Description Logic + RDF Knowledge Graph + axioms/constraints + SPARQL queries,Ontological reasoning; XMI?RDF model transformation; Knowledge Graph construction; SPARQL queries; automatic transformations via Python/Docker to specific DBMS policies,"Knowledge source: BIGOWL Ontology; structural graph database metamodels; security policy and access control models; RBAC concepts; designer-defined requirements/policies
+Knowledge type: Structural database knowledge + security knowledge: users, roles, privileges, rules, authorization, hierarchies, and access conditions
+Knowledge representation: OWL 2 Ontology + Description Logic + RDF Knowledge Graph + axioms/constraints + SPARQL queries
+Computational method: Ontological reasoning; XMI?RDF model transformation; Knowledge Graph construction; SPARQL queries; automatic transformations via Python/Docker to specific DBMS policies
+Input: Graph database structural model and high-level security policies or model
+Output: RDF knowledge graph and concrete security policies and rules for Neo4j and OrientDB"
+H094,Sharma2025,C,DevSecOps and pipeline automation,"Standards, requirements, policies, and catalogs; Operational observations and measurements","Rules, policies, patterns, and explicit decision models; Statistical features, sequences, and multimodal data",Yes,HIPAA/GDPR/ISO 2:7001 rules and ML services across multiple clouds,Explicit knowledge / documentation / metrics or models,Normative compliance rules and IoT/ML metrics,Orchestration of compliance in AWS/GCP/Azure with ML anomaly detection and policies,"Knowledge source: HIPAA/GDPR/ISO 2:7001 rules and ML services across multiple clouds
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Normative compliance rules and IoT/ML metrics
+Computational method: Orchestration of compliance in AWS/GCP/Azure with ML anomaly detection and policies
+Input: IoT data flows, operational events, HIPAA, GDPR and ISO 27001 rules
+Output: Compliance deviation alerts and policy adjustments"
+H010,Sabaliauskaite2026,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models",Yes,"Regulations, legislation, policies, and standards: GDPR, NIS2, AI Act, national legislation, NATO Information Assurance Policy, NATO Security Policy, NATO Cyber Defence Policy, and others",Regulatory/normative; legal obligations; privacy requirements; cybersecurity requirements; security controls; accreditation requirements,"Ontology + Knowledge Graph RDF/Turtle + classes, properties, instances, hierarchies, semantic relationships, and constraints",Ontology-Based Requirements Engineering; semantic reasoning; SPARQL queries; domain analysis; semantic validation; hierarchical requirement decomposition,"Knowledge source: Regulations, legislation, policies, and standards: GDPR, NIS2, AI Act, national legislation, NATO Information Assurance Policy, NATO Security Policy, NATO Cyber Defence Policy, and others
+Knowledge type: Regulatory/normative; legal obligations; privacy requirements; cybersecurity requirements; security controls; accreditation requirements
+Knowledge representation: Ontology + Knowledge Graph RDF/Turtle + classes, properties, instances, hierarchies, semantic relationships, and constraints
+Computational method: Ontology-Based Requirements Engineering; semantic reasoning; SPARQL queries; domain analysis; semantic validation; hierarchical requirement decomposition
+Input: Civil and defense regulations, deployment context, lifecycle phase and system components or features
+Output: Structured regulatory requirements, civil and defense modules, a knowledge graph, crosswalk matrices, SPARQL queries and traceable requirements and subrequirements"
+H090,Schneider2026Automatic,F,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,25 encoded architectural security rules and data flow models,Explicit knowledge / documentation / metrics or models,25 best practice rules and model queries,MicroCertiSec: data model queries with explainable verdicts and source code tracing,"Knowledge source: 25 encoded architectural security rules and data flow models
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: 25 best practice rules and model queries
+Computational method: MicroCertiSec: data model queries with explainable verdicts and source code tracing
+Input: Data flow models extracted from microservices and source artifacts
+Output: Rule results, stepwise evidence and traceability links to code"
+H089,Shaked2025,C,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications","Software models, code, and structured specifications",Yes,Threat models and knowledge between security engineering and systems,Explicit knowledge / documentation / metrics or models,"Threat, vulnerability, and system component knowledge model",BridgeSec expands TRADES with vulnerability management concepts and representation,"Knowledge source: Threat models and knowledge between security engineering and systems
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Threat, vulnerability, and system component knowledge model
+Computational method: BridgeSec expands TRADES with vulnerability management concepts and representation
+Input: System, security and vulnerability models
+Output: Enriched model and communication of vulnerabilities across roles"
+H013,Zoi2026,C,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Indexed text, retrieved context, embeddings, and prompts",Yes,"Regulatory texts and legal updates (e.g., GDPR) retrieved via RAG; experts; user preferences and context","Regulatory, privacy, consent, compliance, and policies knowledge",RAG/vectorial corpus + specialized prompts/models; blockchain records; XAI; does not currently use formal ontology as core,Specialized LLMs with expert routing; RAG; compliance evaluation; XAI; blockchain for auditing,"Knowledge source: Regulatory texts and legal updates (e.g., GDPR) retrieved via RAG; experts; user preferences and context
+Knowledge type: Regulatory, privacy, consent, compliance, and policies knowledge
+Knowledge representation: RAG/vectorial corpus + specialized prompts/models; blockchain records; XAI; does not currently use formal ontology as core
+Computational method: Specialized LLMs with expert routing; RAG; compliance evaluation; XAI; blockchain for auditing
+Input: Processing context and purpose, data flows, preferences, regulatory texts and consent queries
+Output: Consent forms, compliance assessments, explanations and audit and revocation records"
+H095,Liu2025Detecting,F,Static and information-flow analysis,"Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,Gateway configuration and dependency graph between services,Explicit knowledge / documentation / metrics or models,"Service dependency model, gateway/route knowledge",MScan: LLM for gateway interpretation + dependency graph + distance-guided taint analysis,"Knowledge source: Gateway configuration and dependency graph between services
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Service dependency model, gateway/route knowledge
+Computational method: MScan: LLM for gateway interpretation + dependency graph + distance-guided taint analysis
+Input: Java code, gateway configurations and interservice calls
+Output: Taint findings, entry points and propagation chains"
+H096,Zdun2024Detection,F,Statistical methods and machine learning,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Security architectural decisions (ADD) and encoded security tactics,Explicit knowledge / documentation / metrics or models,ADD and tactical architectural recommendations,Metric-based detection and ordinal logistic regression predictor,"Knowledge source: Security architectural decisions (ADD) and encoded security tactics
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: ADD and tactical architectural recommendations
+Computational method: Metric-based detection and ordinal logistic regression predictor
+Input: Decomposition models, architecture metrics and architectural decision recommendations
+Output: Conformance verdicts or predictions by detection strategy"
+H097,Madamanchi2025,C,DevSecOps and pipeline automation,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models",Yes,"SAST/DAST scanners, OWASP, SonarQube, CI/CD rules",Explicit knowledge / documentation / metrics or models,"Scanners, controls, and pipeline policy results","AD, VR, and RS phases, scanning tools, and Docker/Kubernetes/Ansible orchestration","Knowledge source: SAST/DAST scanners, OWASP, SonarQube, CI/CD rules
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Scanners, controls, and pipeline policy results
+Computational method: AD, VR, and RS phases, scanning tools, and Docker/Kubernetes/Ansible orchestration
+Input: Code, middleware configurations, scan reports and CI/CD events
+Output: Deployments, remediation, rollback on failure and test results"
+H014,Hnaini2024,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models",Yes,44 articles used for knowledge acquisition; cybersecurity experts; domain guidelines/standards; SCORE ontology,"30 security criteria, mechanisms, domains, and relationships between criteria","OWL 2.0 (SCORE) Ontology, Protégé; priority relationships; access via Apache Jena/SPARQL",Ontological reasoning/query; SPARQL; criterion and mechanism suggestions,"Knowledge source: 44 articles used for knowledge acquisition; cybersecurity experts; domain guidelines/standards; SCORE ontology
+Knowledge type: 30 security criteria, mechanisms, domains, and relationships between criteria
+Knowledge representation: OWL 2.0 (SCORE) Ontology, Protégé; priority relationships; access via Apache Jena/SPARQL
+Computational method: Ontological reasoning/query; SPARQL; criterion and mechanism suggestions
+Input: System domain and initial security criterion
+Output: Prioritized additional criteria, security mechanisms and additional requirements"
+H098,Yulianto2024,C,Statistical methods and machine learning,Operational observations and measurements,"Statistical features, sequences, and multimodal data",Yes,CNN/LSTM/autoencoder models and security logs,Partial or operational data,"Security event logs, CNN/LSTM networks, and autoencoders","Threat detection framework with CNN, LSTM, and autoencoder","Knowledge source: CNN/LSTM/autoencoder models and security logs
+Knowledge type: Partial or operational data
+Knowledge representation: Security event logs, CNN/LSTM networks, and autoencoders
+Computational method: Threat detection framework with CNN, LSTM, and autoencoder
+Input: 8,000 monitoring events, including 15% security incidents
+Output: Threat classification and detection, and response decisions"
+H052,Su2025,C,Retrieval and language-model-based methods,"Documents, repositories, and case records; Expert input, annotations, or domain datasets","Indexed text, retrieved context, embeddings, and prompts; Statistical features, sequences, and multimodal data",Yes,Multimodal distributed health data; unimodal RAG results; provider freshness/quality information,"Multimodal medical knowledge, data freshness, information quality, and sharing policies/incentives",Multimodal RAG repositories + filtered retrieved results + cross-chain/hierarchical blockchain structure,Hybrid multimodal RAG + multimodal metrics + MLLM + Age of Information + contract theory + generative diffusion model,"Knowledge source: Multimodal distributed health data; unimodal RAG results; provider freshness/quality information
+Knowledge type: Multimodal medical knowledge, data freshness, information quality, and sharing policies/incentives
+Knowledge representation: Multimodal RAG repositories + filtered retrieved results + cross-chain/hierarchical blockchain structure
+Computational method: Hybrid multimodal RAG + multimodal metrics + MLLM + Age of Information + contract theory + generative diffusion model
+Input: Medical queries and tasks, multimodal data, provider states and data freshness
+Output: Filtered RAG context, multimodal LLM results, and data-sharing contracts and incentives"
+H099,Somayajula2025,C,DevSecOps and pipeline automation,Operational observations and measurements,"Rules, policies, patterns, and explicit decision models; Statistical features, sequences, and multimodal data",Yes,LLM more analytical Big Data on logs and telemetry,Partial or operational data,"Telemetry, big data analytics, and policies",LLM for contextual correlation + stream analytics and multicloud orchestration,"Knowledge source: LLM more analytical Big Data on logs and telemetry
+Knowledge type: Partial or operational data
+Knowledge representation: Telemetry, big data analytics, and policies
+Computational method: LLM for contextual correlation + stream analytics and multicloud orchestration
+Input: Logs, traces and security alerts from AWS, Azure and GCP
+Output: Recommendations, remediation actions and compliance alerts"
+H017,Ghazal2020,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models; Rules, policies, patterns, and explicit decision models",Yes,Standard Occupational Classification (SOC); organizational policies; unstructured text; WordNet; RBAC knowledge,"Semantic roles, tasks, users, permissions, actions, objects, and access policies",Core I-RBAC ontology + learned organizational ontology + formal RBAC model,Intelligent agents; WordNet; BiLSTM for ontology population; ontological matching and dynamic role assignment,"Knowledge source: Standard Occupational Classification (SOC); organizational policies; unstructured text; WordNet; RBAC knowledge
+Knowledge type: Semantic roles, tasks, users, permissions, actions, objects, and access policies
+Knowledge representation: Core I-RBAC ontology + learned organizational ontology + formal RBAC model
+Computational method: Intelligent agents; WordNet; BiLSTM for ontology population; ontological matching and dynamic role assignment
+Input: Unstructured policies, user and task profiles, SOC roles and context
+Output: Unified semantic roles, role assignments, access decisions and permissions"
+H019,Hosseini2025,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs",Yes,IEC 62443-3-3; formal ontology of ICS architecture and security requirements; domain experts,"ICS Architecture, security requirements, security levels, controls, permissions, channels, roles, firewalls, authentication",OWL Ontology + RDF Knowledge Graph + classes/instances/relationships + sentence templates,LLM + KG; zero-shot class selection; closeness centrality; SPARQL retrieval; triple-to-text templates; cosine similarity,"Knowledge source: IEC 62443-3-3; formal ontology of ICS architecture and security requirements; domain experts
+Knowledge type: ICS Architecture, security requirements, security levels, controls, permissions, channels, roles, firewalls, authentication
+Knowledge representation: OWL Ontology + RDF Knowledge Graph + classes/instances/relationships + sentence templates
+Computational method: LLM + KG; zero-shot class selection; closeness centrality; SPARQL retrieval; triple-to-text templates; cosine similarity
+Input: Ontology of system architecture and IEC 62443 requirements, and a natural-language question
+Output: Grounded natural-language answer, validation of applicable requirements and compliance documentation"
+H021,MarianPasca2025,F,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records; Operational observations and measurements","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,OWASP API Security/BOLA; OpenAPI/API fragments; test history and errors in vector database,"Endpoint knowledge, authentication/authorization, BOLA patterns, and historical results",Vector database + RAG context; OAS fragments; test history/errors,LLMs + RAG + Karate DSL generation + syntax/compatibility verifier + iterative execution and refinement,"Knowledge source: OWASP API Security/BOLA; OpenAPI/API fragments; test history and errors in vector database
+Knowledge type: Endpoint knowledge, authentication/authorization, BOLA patterns, and historical results
+Knowledge representation: Vector database + RAG context; OAS fragments; test history/errors
+Computational method: LLMs + RAG + Karate DSL generation + syntax/compatibility verifier + iterative execution and refinement
+Input: API or OpenAPI specification, retrieved context, prior tests and errors
+Output: Refined Karate DSL tests and execution results"
+H025,Chaplia2025,C,Retrieval and language-model-based methods,"Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts",Yes,Privately retrieved documents via RAG; local context; knowledge contained in documents,Private document knowledge for LLM grounding,Embeddings/vector store ChromaDB + RAG; encrypted local storage,Pipeline RAG + LLaMA 3.2 1B/MLX-LM; local microservice,"Knowledge source: Privately retrieved documents via RAG; local context; knowledge contained in documents
+Knowledge type: Private document knowledge for LLM grounding
+Knowledge representation: Embeddings/vector store ChromaDB + RAG; encrypted local storage
+Computational method: Pipeline RAG + LLaMA 3.2 1B/MLX-LM; local microservice
+Input: Private documents and user queries
+Output: Locally generated contextual answers"
+H027,Sheng2026,F,Statistical methods and machine learning,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models",Yes,Functional/non-functional requirements; system threat model; OWASP Top 10; role/attribute policies; educational knowledge graph,Educational and learning knowledge; security/privacy requirements; access policies and web threats,Knowledge graph for learning paths; RBAC/ABAC rules; cryptographic and privacy controls; no unified security KB exists,"Microservices + collaborative filtering + knowledge graph traversal + deep learning; OAuth 2.0/JWT, AES-256, differential privacy, RBAC/ABAC; OWASP penetration testing","Knowledge source: Functional/non-functional requirements; system threat model; OWASP Top 10; role/attribute policies; educational knowledge graph
+Knowledge type: Educational and learning knowledge; security/privacy requirements; access policies and web threats
+Knowledge representation: Knowledge graph for learning paths; RBAC/ABAC rules; cryptographic and privacy controls; no unified security KB exists
+Computational method: Microservices + collaborative filtering + knowledge graph traversal + deep learning; OAuth 2.0/JWT, AES-256, differential privacy, RBAC/ABAC; OWASP penetration testing
+Input: Learning profiles and data, knowledge graph, system requirements, roles and access attributes
+Output: Personalized pathways, assessments, deployed services, and security and privacy controls"
+H075,VergaraVargas2024,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,"NVD/NIST; MITRE CWE and CAPEC; CVE; architecture, tactics, and patterns literature","Risks, threats, weaknesses, attacks, countermeasures, CIA properties, tactics, and architectural patterns",Sarch architecture model + Sarch-Knows knowledge graph in Neo4j; nodes/relationships and Cypher queries,Cypher queries and six-step checker on architecture + KG; pattern/tactic conformance,"Knowledge source: NVD/NIST; MITRE CWE and CAPEC; CVE; architecture, tactics, and patterns literature
+Knowledge type: Risks, threats, weaknesses, attacks, countermeasures, CIA properties, tactics, and architectural patterns
+Knowledge representation: Sarch architecture model + Sarch-Knows knowledge graph in Neo4j; nodes/relationships and Cypher queries
+Computational method: Cypher queries and six-step checker on architecture + KG; pattern/tactic conformance
+Input: Architecture description in Sarch and a CIA property to check
+Output: Guarantee verdict, weaknesses and vulnerabilities, and suggested countermeasures, tactics and patterns"
+H100,Casola2024Secure,F,DevSecOps and pipeline automation,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,"Threat model, countermeasures, and security test plans",Explicit knowledge / documentation / metrics or models,"Threat model, countermeasures, and existing threats","Model-driven SecDevOps methodology; threat-oriented security testing, static/dynamic verification","Knowledge source: Threat model, countermeasures, and security test plans
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Threat model, countermeasures, and existing threats
+Computational method: Model-driven SecDevOps methodology; threat-oriented security testing, static/dynamic verification
+Input: Application model, threat inventory and planned controls
+Output: Selected countermeasures and targeted test plans"
+H028,Jung2023,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models",Yes,MITRE ATT&CK; CAPEC; CWE; CVE; Security Technical Implementation Guide (ST.IG); historical APT cases; security experts,Attack groups/tactics/techniques/patterns; vulnerabilities/weaknesses; assets/risk; CIA objectives; security requirements; domains and cases,Case-Based Problem Domain Ontology (CB-PDO) Implemented in Protégé; Classes/Instances/Relations + Case Base + Utilization Value,Case-Based Reasoning (Retrieve-Reuse-Revise-Retain); Jaccard Similarity + Similarity Rules/Weights; Scenario Analysis; Goal/Risk Reasoning,"Knowledge source: MITRE ATT&CK; CAPEC; CWE; CVE; Security Technical Implementation Guide (ST.IG); historical APT cases; security experts
+Knowledge type: Attack groups/tactics/techniques/patterns; vulnerabilities/weaknesses; assets/risk; CIA objectives; security requirements; domains and cases
+Knowledge representation: Case-Based Problem Domain Ontology (CB-PDO) Implemented in Protégé; Classes/Instances/Relations + Case Base + Utilization Value
+Computational method: Case-Based Reasoning (Retrieve-Reuse-Revise-Retain); Jaccard Similarity + Similarity Rules/Weights; Scenario Analysis; Goal/Risk Reasoning
+Input: APT attack scenario structured using an attack template and a CB-PDO case base
+Output: Similar cases, attack analysis, recommended or revised security requirements, and a new case retained in the ontology"
+H101,Zhao2024,C,Static and information-flow analysis,"Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,Data flow patterns in JavaScript scripts and static analysis,Partial or operational data,Browser API Characteristics and JavaScript Flow Relationships,FProbe: context-sensitive static analysis and browser attribute inspection,"Knowledge source: Data flow patterns in JavaScript scripts and static analysis
+Knowledge type: Partial or operational data
+Knowledge representation: Browser API Characteristics and JavaScript Flow Relationships
+Computational method: FProbe: context-sensitive static analysis and browser attribute inspection
+Input: JavaScript scripts and browser attribute values
+Output: Classification and detection of fingerprinting behavior"
+H011,Kim2020,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models",Yes,Subject Matter Experts; Common Criteria; ISMS; legislation; CWE; CVE; CAPEC; CPE; threat reports; enterprise architecture; system architecture; platform information; asset classification; risk models,"General security knowledge + domain-specific knowledge: assets, threats, vulnerabilities, risks, stakeholders, security goals, malicious goals, attack vectors, countermeasures, and security requirements","Problem Domain Ontology (PDO) formed by General Purpose Knowledge Base (GPK) + Domain Specific Knowledge Base (DSK); concept hierarchies, ontological relationships, instances, and databases",Ontology-based reasoning; SPARQL queries; goal-oriented modeling; threat analysis using i*/Attack Goal Based Model; rule-based risk evaluation; countermeasure retrieval/recommendation,"Knowledge source: Subject Matter Experts; Common Criteria; ISMS; legislation; CWE; CVE; CAPEC; CPE; threat reports; enterprise architecture; system architecture; platform information; asset classification; risk models
+Knowledge type: General security knowledge + domain-specific knowledge: assets, threats, vulnerabilities, risks, stakeholders, security goals, malicious goals, attack vectors, countermeasures, and security requirements
+Knowledge representation: Problem Domain Ontology (PDO) formed by General Purpose Knowledge Base (GPK) + Domain Specific Knowledge Base (DSK); concept hierarchies, ontological relationships, instances, and databases
+Computational method: Ontology-based reasoning; SPARQL queries; goal-oriented modeling; threat analysis using i*/Attack Goal Based Model; rule-based risk evaluation; countermeasure retrieval/recommendation
+Input: System and enterprise architecture, assets, stakeholders, platform, threats, vulnerabilities, existing controls and standard security sources
+Output: Recommended security requirements, countermeasures, SPIC diagram, structured requirements template and domain-specific PDO"
+H103,Genfer2025Understanding,F,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Statistical features, sequences, and multimodal data; Software models, code, and structured specifications",Yes,Software decomposition models annotated with tactics and metrics,Explicit knowledge / documentation / metrics or models,"Decomposition models with security annotations, metrics",Semi-automatic component diagram generation and security annotations,"Knowledge source: Software decomposition models annotated with tactics and metrics
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Decomposition models with security annotations, metrics
+Computational method: Semi-automatic component diagram generation and security annotations
+Input: Code and models from two reference systems and tasks for analyzing tactics
+Output: Annotated decomposition models and measurements of security understanding"
+H038,Awadid2025,T,Retrieval and language-model-based methods,"Engineering artifacts, models, and specifications; Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,Established and validated ITS reference architectures; domain documents/diagrams,"Patterns, components, services, interfaces, and architectural constraints ITS","Documents with metadata, chunks/embeddings, and VLM-described diagrams; structured filters",RAG with retrieval-by-filtering; metadata extraction via LLM; 8 open-source LLMs; Ollama; 4-bit quantization,"Knowledge source: Established and validated ITS reference architectures; domain documents/diagrams
+Knowledge type: Patterns, components, services, interfaces, and architectural constraints ITS
+Knowledge representation: Documents with metadata, chunks/embeddings, and VLM-described diagrams; structured filters
+Computational method: RAG with retrieval-by-filtering; metadata extraction via LLM; 8 open-source LLMs; Ollama; 4-bit quantization
+Input: Designer query and knowledge base of reference architectures
+Output: Relevant documents and diagrams and varying levels of architectural design assistance"
+H039,Mohammed2022,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Partial,Formal definition of the circular dependency smell; GRL model structure,Rules/quality patterns and cyclic dependencies,Graph/objective and propagation constraint model,Simulated annealing with pruning and pairing,"Knowledge source: Formal definition of the circular dependency smell; GRL model structure
+Knowledge type: Rules/quality patterns and cyclic dependencies
+Knowledge representation: Graph/objective and propagation constraint model
+Computational method: Simulated annealing with pruning and pairing
+Input: GRL model and evaluation strategy
+Output: Detected cycles and circular dependencies"
+H006,Hadjichristofi2026,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,FR/NFR and SRS requirements; architectural materials from academic books and curated web sources used via RAG,"Requirements knowledge, architectural patterns, design principles, and microservice rules","Structured text, SRS documents, semantic chunks, embeddings/vector store, and RAG-retrieved architectural materials","Multi-LLM generation; RAG implemented with LangChain, Chroma, embeddings, and top-k retrieval; Diagram-as-Code generation","Knowledge source: FR/NFR and SRS requirements; architectural materials from academic books and curated web sources used via RAG
+Knowledge type: Requirements knowledge, architectural patterns, design principles, and microservice rules
+Knowledge representation: Structured text, SRS documents, semantic chunks, embeddings/vector store, and RAG-retrieved architectural materials
+Computational method: Multi-LLM generation; RAG implemented with LangChain, Chroma, embeddings, and top-k retrieval; Diagram-as-Code generation
+Input: Textual functional and nonfunctional requirements or an SRS, requested architectural pattern and optional architectural context retrieved with RAG
+Output: UML architecture diagrams in PlantUML and structural metrics calculated by the LLMs"
+H041,Hu2024,T,Graph-based and causal analysis,"Documents, repositories, and case records; Operational observations and measurements","Knowledge, dependency, and causal graphs",Partial,"Logs, metrics, user activities, sensors, failure history, and maintenance records","Operational state, service-error relationships, failure patterns, configuration, and maintenance","Database knowledge graph with component entities/relations, errors, and states",NLP/NER + LSTM + BERT/GPT-3 + knowledge graph analysis and time series,"Knowledge source: Logs, metrics, user activities, sensors, failure history, and maintenance records
+Knowledge type: Operational state, service-error relationships, failure patterns, configuration, and maintenance
+Knowledge representation: Database knowledge graph with component entities/relations, errors, and states
+Computational method: NLP/NER + LSTM + BERT/GPT-3 + knowledge graph analysis and time series
+Input: Real-time and historical data, logs, CPU and memory metrics, and events
+Output: Failure predictions, alerts, diagnoses and allocation and maintenance recommendations"
+H043,Xu2025,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Knowledge, dependency, and causal graphs; Indexed text, retrieved context, embeddings, and prompts",Yes,"Scenario requirements; externally selected datasets for fine-tuning/RAG; documents, databases, knowledge graphs, web","Domain knowledge, updatable/removable data, and user context","Vector DB, knowledge graph, SQL/SPARQL, documents/chunks, metadata","Suitability evaluation + systematic design process for retrieval sources, retriever, query generator, reranker, context constructor, and generator","Knowledge source: Scenario requirements; externally selected datasets for fine-tuning/RAG; documents, databases, knowledge graphs, web
+Knowledge type: Domain knowledge, updatable/removable data, and user context
+Knowledge representation: Vector DB, knowledge graph, SQL/SPARQL, documents/chunks, metadata
+Computational method: Suitability evaluation + systematic design process for retrieval sources, retriever, query generator, reranker, context constructor, and generator
+Input: Scenario requirements, quality attributes, and data and knowledge sources
+Output: RAG architecture and configuration with justified design decisions"
+H044,Oliveira2022,T,Statistical methods and machine learning,"Expert input, annotations, or domain datasets","Rules, policies, patterns, and explicit decision models; Statistical features, sequences, and multimodal data",Yes,Labels and perceptions of 63 developers on 10 smells,Expert/subjective knowledge of what constitutes a smell in each context,Developer-labeled dataset + rules learned by J48/JRip/OneRule,"7 ML techniques; decision trees/rules, SVM, Random Forest, Naive Bayes, etc.","Knowledge source: Labels and perceptions of 63 developers on 10 smells
+Knowledge type: Expert/subjective knowledge of what constitutes a smell in each context
+Knowledge representation: Developer-labeled dataset + rules learned by J48/JRip/OneRule
+Computational method: 7 ML techniques; decision trees/rules, SVM, Random Forest, Naive Bayes, etc.
+Input: Code fragments and individual labels indicating the presence or absence of a smell
+Output: Personalized smell detection and classification rules"
+H045,Tao2024,T,Graph-based and causal analysis,"Documents, repositories, and case records; Operational observations and measurements","Knowledge, dependency, and causal graphs",Partial,"Dynamic invocations, calls, and metrics; experience with hundreds of real incidents",Causal relationships/call propagation between microservices,Heterogeneous propagation graph,Graph construction + Heterogeneity-Oriented Random Walk (HORW),"Knowledge source: Dynamic invocations, calls, and metrics; experience with hundreds of real incidents
+Knowledge type: Causal relationships/call propagation between microservices
+Knowledge representation: Heterogeneous propagation graph
+Computational method: Graph construction + Heterogeneity-Oriented Random Walk (HORW)
+Input: Traces, invocations and incident metrics
+Output: Ranking of microservices by likelihood of being the root cause"
+H047,William2025,T,Retrieval and language-model-based methods,"Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts",Partial,Externally stored documents in ChromaDB,Retrieved documental context for grounding,Embeddings/vector DB (ChromaDB),RAG + Asynchronous API; load testing; SLA/P95 analysis,"Knowledge source: Externally stored documents in ChromaDB
+Knowledge type: Retrieved documental context for grounding
+Knowledge representation: Embeddings/vector DB (ChromaDB)
+Computational method: RAG + Asynchronous API; load testing; SLA/P95 analysis
+Input: Concurrent queries from 1–30 users and a vector database
+Output: RAG responses and performance telemetry"
+H051,Zhang2025,T,Statistical methods and machine learning,"Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,"Call topology, node/edge characteristics, and execution time series",Structural dependencies and temporal evolution of services,Directed call chain graph with multi-dimensional node and edge features,Graph Convolutional Network + GRU + node and path anomaly scoring,"Knowledge source: Call topology, node/edge characteristics, and execution time series
+Knowledge type: Structural dependencies and temporal evolution of services
+Knowledge representation: Directed call chain graph with multi-dimensional node and edge features
+Computational method: Graph Convolutional Network + GRU + node and path anomaly scoring
+Input: Traces, call chains and service time series metrics
+Output: Anomaly scores, anomalous nodes and potential propagation paths"
+H050,Chen2024,T,Statistical methods and machine learning,"Documents, repositories, and case records; Operational observations and measurements; Expert input, annotations, or domain datasets","Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models",Yes,Domain prior knowledge; expert knowledge; strategy knowledge base; historical failure data,"Failure patterns, diagnosis rules/strategies, dependencies, and service interactions",Microservice graph + strategy/knowledge base/expert models + decision trees,"Ensemble learning with multiclass trees, strategy models based on KB and weighted meta-learner","Knowledge source: Domain prior knowledge; expert knowledge; strategy knowledge base; historical failure data
+Knowledge type: Failure patterns, diagnosis rules/strategies, dependencies, and service interactions
+Knowledge representation: Microservice graph + strategy/knowledge base/expert models + decision trees
+Computational method: Ensemble learning with multiclass trees, strategy models based on KB and weighted meta-learner
+Input: Service graph, metrics, features and fault observations
+Output: Ranking and localization of the microservice causing the fault"
+H016,Yang2023,T,Graph-based and causal analysis,Operational observations and measurements,"Knowledge, dependency, and causal graphs",Yes,Runtime metrics; service relationships and metrics; anomaly data,Causal and correlational operational knowledge,Anomaly knowledge graph + anomaly propagation graph,Kal: filtering; intervention recognition/causal inference; correlation analysis; graph comparison,"Knowledge source: Runtime metrics; service relationships and metrics; anomaly data
+Knowledge type: Causal and correlational operational knowledge
+Knowledge representation: Anomaly knowledge graph + anomaly propagation graph
+Computational method: Kal: filtering; intervention recognition/causal inference; correlation analysis; graph comparison
+Input: Microservice metric time series
+Output: Anomalous microservice, root metric and explanatory propagation graph"
+H056,Rincon2025,T,Retrieval and language-model-based methods,"Engineering artifacts, models, and specifications","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,"Full source code, white-box structure, API specifications/context, and designed prompts","Program/API structure, endpoints, dependencies, and coverage criteria",Textual code/context incorporated into prompts; non-formal KB,Prompt engineering + GPT-3.5 Turbo/GPT-4 Turbo/GPT-4o for test generation,"Knowledge source: Full source code, white-box structure, API specifications/context, and designed prompts
+Knowledge type: Program/API structure, endpoints, dependencies, and coverage criteria
+Knowledge representation: Textual code/context incorporated into prompts; non-formal KB
+Computational method: Prompt engineering + GPT-3.5 Turbo/GPT-4 Turbo/GPT-4o for test generation
+Input: REST API code and context, and prompt version
+Output: Executable integration tests"
+H057,Yao2023,T,Graph-based and causal analysis,"Documents, repositories, and case records; Operational observations and measurements","Knowledge, dependency, and causal graphs; Indexed text, retrieved context, embeddings, and prompts; Statistical features, sequences, and multimodal data",Yes,Historical cases of issues/feedback; feedback text and images; issue-service/root cause relationships,"Historical experience of incidents, feedback profiles, and root causes",Knowledge graph of historical cases + multimodal embeddings,BERT + Contrastive Learning Multimodal + Knowledge Graph Ranking and Link Reasoning,"Knowledge source: Historical cases of issues/feedback; feedback text and images; issue-service/root cause relationships
+Knowledge type: Historical experience of incidents, feedback profiles, and root causes
+Knowledge representation: Knowledge graph of historical cases + multimodal embeddings
+Computational method: BERT + Contrastive Learning Multimodal + Knowledge Graph Ranking and Link Reasoning
+Input: Multimodal user feedback and historical knowledge graph
+Output: Ranked potential root causes and microservices"
+H022,Li2022,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs",Yes,"Specification and design artifacts; modules, functions, domain entities, and hardware resources; AKF principle","Structural, functional, domain, and resource knowledge",Knowledge graph with 4 types of entities and 4 relationships,Automatic extraction + constrained Louvain community detection,"Knowledge source: Specification and design artifacts; modules, functions, domain entities, and hardware resources; AKF principle
+Knowledge type: Structural, functional, domain, and resource knowledge
+Knowledge representation: Knowledge graph with 4 types of entities and 4 relationships
+Computational method: Automatic extraction + constrained Louvain community detection
+Input: Monolith specification and design artifacts, and hardware resources
+Output: Candidate microservices and service boundaries"
+H058,Mascia2025,T,Retrieval and language-model-based methods,Operational observations and measurements,"Knowledge, dependency, and causal graphs; Indexed text, retrieved context, embeddings, and prompts",Yes,Historical execution logs and inferred causal relationships between workload and performance/resource metrics,Configuration causal knowledge?metrics?failure/degradation,Causal graph/paths + RAG-retrieved documents/context,CALLMIT: dLiNGAM/causal discovery + RAG + LLM for generating critical workloads and tests,"Knowledge source: Historical execution logs and inferred causal relationships between workload and performance/resource metrics
+Knowledge type: Configuration causal knowledge?metrics?failure/degradation
+Knowledge representation: Causal graph/paths + RAG-retrieved documents/context
+Computational method: CALLMIT: dLiNGAM/causal discovery + RAG + LLM for generating critical workloads and tests
+Input: Execution history, causal graph, performance requirements and thresholds
+Output: Critical workload configurations and test cases"
+H059,Bacchiega2022,T,Graph-based and causal analysis,"Standards, requirements, policies, and catalogs; Operational observations and measurements","Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models",Partial,Taibi et al. microservice smells catalog; Zipkin-captured execution traces,Rules/smell patterns and dynamic service topology,Reconstructed architecture directed graph via TinkerPop; detection rules,Dynamic analysis + distributed tracing + graph algorithms/rules,"Knowledge source: Taibi et al. microservice smells catalog; Zipkin-captured execution traces
+Knowledge type: Rules/smell patterns and dynamic service topology
+Knowledge representation: Reconstructed architecture directed graph via TinkerPop; detection rules
+Computational method: Dynamic analysis + distributed tracing + graph algorithms/rules
+Input: Execution traces, API calls, services and network attributes
+Output: Reconstructed architecture and detected smells"
+H060,Gstur2024,T,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Reverse engineering and other process-generated artifacts/models + expert/developer-defined refinement rules,"Heterogeneous architectural knowledge, traceability, components/interfaces/relationships, and consistency/refinement rules",Conformal models with metamodels + entities/relationships + refinement rules in high-level language,"Model-driven composition + rule-based refinement, framework metamodel-independent","Knowledge source: Reverse engineering and other process-generated artifacts/models + expert/developer-defined refinement rules
+Knowledge type: Heterogeneous architectural knowledge, traceability, components/interfaces/relationships, and consistency/refinement rules
+Knowledge representation: Conformal models with metamodels + entities/relationships + refinement rules in high-level language
+Computational method: Model-driven composition + rule-based refinement, framework metamodel-independent
+Input: Multiple partial models and artifacts, and refinement rules
+Output: Composed and refined architectural model for quality assessment"
+H061,Chen2024b,T,Statistical methods and machine learning,"Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Partial,Monitoring metrics and microservice dependencies,Temporal/structural failure patterns,Learned graph/adjacency matrix + multi-scale temporal features,Multi-scale neural transformation + learnable graph + GCN,"Knowledge source: Monitoring metrics and microservice dependencies
+Knowledge type: Temporal/structural failure patterns
+Knowledge representation: Learned graph/adjacency matrix + multi-scale temporal features
+Computational method: Multi-scale neural transformation + learnable graph + GCN
+Input: Service monitoring metrics
+Output: Fault classification and coarse-grained diagnosis of the root cause"
+H062,Wang2025,T,Statistical methods and machine learning,Operational observations and measurements,"Statistical features, sequences, and multimodal data",Partial,Microservice runtime logs and metrics,Normal behavior/anomaly patterns and multi-source correlations,Fused log and metric feature vectors via attention; no explicit knowledge base,Multi-factor feature extraction + multi-scale CNN + multi-level attention fusion,"Knowledge source: Microservice runtime logs and metrics
+Knowledge type: Normal behavior/anomaly patterns and multi-source correlations
+Knowledge representation: Fused log and metric feature vectors via attention; no explicit knowledge base
+Computational method: Multi-factor feature extraction + multi-scale CNN + multi-level attention fusion
+Input: Logs and metrics
+Output: Anomaly score and classification"
+H026,Rejithkumar2024,T,Retrieval and language-model-based methods,"Engineering artifacts, models, and specifications; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,SRS of the PURE dataset; knowledge contained in the S. RS; few-shot examples; architects' prior experience materialized in PQ-flows,"Architecturally significant requirements, local/global context of SRS, and survey questions",Requirements text + embeddings/vector retrieval + prompts few-shot/RAG + PQ-A pairs,RAG; LLM prompting; cosine similarity; ChatGPT and Mistral-7B; ASR/PQ classification/filtering,"Knowledge source: SRS of the PURE dataset; knowledge contained in the S. RS; few-shot examples; architects' prior experience materialized in PQ-flows
+Knowledge type: Architecturally significant requirements, local/global context of SRS, and survey questions
+Knowledge representation: Requirements text + embeddings/vector retrieval + prompts few-shot/RAG + PQ-A pairs
+Computational method: RAG; LLM prompting; cosine similarity; ChatGPT and Mistral-7B; ASR/PQ classification/filtering
+Input: Requirement or SRS, sample questions and context retrieved from the SRS
+Output: Identified architecturally significant requirements, probing questions, question–answer pairs and a filtered set of unanswered probing questions"
+H066,Bacchiega2024,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Expert input, annotations, or domain datasets","Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,Architectural smells catalog; developer experience; project analysis using Arcan,"Architectural smells, dependencies, quality/debt and possible refactorings",Architecture/model generated by Arcan + smell catalog,Architectural smell detection with Arcan + manual/expert refactoring and ripple effects analysis,"Knowledge source: Architectural smells catalog; developer experience; project analysis using Arcan
+Knowledge type: Architectural smells, dependencies, quality/debt and possible refactorings
+Knowledge representation: Architecture/model generated by Arcan + smell catalog
+Computational method: Architectural smell detection with Arcan + manual/expert refactoring and ripple effects analysis
+Input: Microservice project code and architectural dependencies
+Output: Detected smells, refactoring proposals and potential new microservices"
+H068,Gao2021,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs",Yes,"Communication data, network modules/entities, and data block relationships",Data/topology relationships and operational knowledge of the network,Knowledge graph ('knowledge map') as entity container/relationship,Microservice architecture + graph-based knowledge organization/relationship prediction,"Knowledge source: Communication data, network modules/entities, and data block relationships
+Knowledge type: Data/topology relationships and operational knowledge of the network
+Knowledge representation: Knowledge graph ('knowledge map') as entity container/relationship
+Computational method: Microservice architecture + graph-based knowledge organization/relationship prediction
+Input: Communication management system data and modules
+Output: Hierarchical data organization and support for communication and management"
+H071,Chuang2024,T,Retrieval and language-model-based methods,"Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts",Yes,Private/biz documents used as knowledge repository,Up-to-date and contextual private document knowledge,Indexed/embedded documents in a vector database; private repository,RAG + Kubernetes for cross-cloud scheduling + vector retrieval + LLM,"Knowledge source: Private/biz documents used as knowledge repository
+Knowledge type: Up-to-date and contextual private document knowledge
+Knowledge representation: Indexed/embedded documents in a vector database; private repository
+Computational method: RAG + Kubernetes for cross-cloud scheduling + vector retrieval + LLM
+Input: Query and indexed private documents
+Output: Grounded answer with sensitive documents retained on private infrastructure"
+H073,Yang2022,T,Statistical methods and machine learning,Operational observations and measurements,"Statistical features, sequences, and multimodal data",Yes,Invocation relationships and historical/current behavior of elements; no external expert knowledge base,"Operational state, invocation patterns, anomaly severity and persistence",Invocation relationship feature vectors and heterogeneous element groups,"WinG: warping for state comparison, invocation grouping, duration/frequency filtering, and anomaly ranking","Knowledge source: Invocation relationships and historical/current behavior of elements; no external expert knowledge base
+Knowledge type: Operational state, invocation patterns, anomaly severity and persistence
+Knowledge representation: Invocation relationship feature vectors and heterogeneous element groups
+Computational method: WinG: warping for state comparison, invocation grouping, duration/frequency filtering, and anomaly ranking
+Input: Component invocation and state data
+Output: Root cause and ranking of anomalous components"
+H074,Zhang2023,T,Statistical methods and machine learning,"Engineering artifacts, models, and specifications; Documents, repositories, and case records; Operational observations and measurements","Knowledge, dependency, and causal graphs; Indexed text, retrieved context, embeddings, and prompts; Statistical features, sequences, and multimodal data",Yes,"Historical cases labeled by operators; traces, logs, metrics; deployment data","Historical failure patterns, propagation across instances, multimodal symptoms, and failure types",Unified event embeddings + event sequences + dependency graph,DiagFusion: preprocessing/embedding + data augmentation + dependency graph + GNN + joint learning and ranking,"Knowledge source: Historical cases labeled by operators; traces, logs, metrics; deployment data
+Knowledge type: Historical failure patterns, propagation across instances, multimodal symptoms, and failure types
+Knowledge representation: Unified event embeddings + event sequences + dependency graph
+Computational method: DiagFusion: preprocessing/embedding + data augmentation + dependency graph + GNN + joint learning and ranking
+Input: Traces, logs, metrics, deployment data and labeled historical cases
+Output: Root cause instance and failure type"
+H029,Salem2026,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models; Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,"Full source code; Javadocs, README, and architectural documents; class/method signatures; bounded contexts/domain intention; architectural scenarios","Structural, semantic, hierarchical, and domain intent knowledge",Weighted multimodal graph + embeddings/vector DB RAG + cluster signatures + scenarios/policies + XAI log,Many-objective evolutionary optimization + instability index/entropy + RAG/LLM semantic arbitration + memetic repair + architectural guardrails,"Knowledge source: Full source code; Javadocs, README, and architectural documents; class/method signatures; bounded contexts/domain intention; architectural scenarios
+Knowledge type: Structural, semantic, hierarchical, and domain intent knowledge
+Knowledge representation: Weighted multimodal graph + embeddings/vector DB RAG + cluster signatures + scenarios/policies + XAI log
+Computational method: Many-objective evolutionary optimization + instability index/entropy + RAG/LLM semantic arbitration + memetic repair + architectural guardrails
+Input: Monolith dependency graph, code and documentation, candidate decompositions and architectural scenario
+Output: Optimized class-to-microservice map, Pareto front, explainability log and scenario performance matrix"
+H078,Negoita2025,T,Retrieval and language-model-based methods,"Operational observations and measurements; Expert input, annotations, or domain datasets","Indexed text, retrieved context, embeddings, and prompts; Statistical features, sequences, and multimodal data",Yes,"Clinically inspired local datasets based on MIMIC-IV, AmsterdamUMCdb, and HiRID; IoT time series","Clinical notes, structured data, medications, vital signs, and IoT events",Local PostgreSQL + Synthesized Documents + Sentence Transformers/ClinicalBERT Embeddings + FAISS + Metadata,Federated RAG; semantic search API; FAISS; central orchestration; LLaMA 3/Mistral via Ollama,"Knowledge source: Clinically inspired local datasets based on MIMIC-IV, AmsterdamUMCdb, and HiRID; IoT time series
+Knowledge type: Clinical notes, structured data, medications, vital signs, and IoT events
+Knowledge representation: Local PostgreSQL + Synthesized Documents + Sentence Transformers/ClinicalBERT Embeddings + FAISS + Metadata
+Computational method: Federated RAG; semantic search API; FAISS; central orchestration; LLaMA 3/Mistral via Ollama
+Input: Clinical query, local sources at each hospital and IoT signals
+Output: Synthesized answer using evidence from multiple hospitals without sharing raw data"
+H079,Zhang2025b,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications; Operational observations and measurements","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,"Microservice logs, metrics, and traces; Kubernetes resources/events; system logs, file changes, and physical metrics; power semantic models","Temporal topology, cross-layer IT/OT dependencies, events, configuration, operational state, and evolution",Multi-dimensional temporal knowledge graph; semantic model; temporal quadruples; incremental snapshots/history,Semantic integration + cross-layer temporal alignment + Kafka event streaming + incremental KG update + graph reasoning,"Knowledge source: Microservice logs, metrics, and traces; Kubernetes resources/events; system logs, file changes, and physical metrics; power semantic models
+Knowledge type: Temporal topology, cross-layer IT/OT dependencies, events, configuration, operational state, and evolution
+Knowledge representation: Multi-dimensional temporal knowledge graph; semantic model; temporal quadruples; incremental snapshots/history
+Computational method: Semantic integration + cross-layer temporal alignment + Kafka event streaming + incremental KG update + graph reasoning
+Input: Events, logs, metrics and traces from three layers, and CurrentSnapshot
+Output: Updated temporal knowledge graph and snapshots, unified state, and support for monitoring, fault tracing and decisions"
+H018,Vodyaho2022,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Current and historical state of CPS; telemetry; context; architecture models,Operational and architectural state knowledge,Knowledge graphs + multilevel operational automaton,Automatic model synthesis; state machines; knowledge graphs; selection/change of architectural states,"Knowledge source: Current and historical state of CPS; telemetry; context; architecture models
+Knowledge type: Operational and architectural state knowledge
+Knowledge representation: Knowledge graphs + multilevel operational automaton
+Computational method: Automatic model synthesis; state machines; knowledge graphs; selection/change of architectural states
+Input: Sensor and state data and CPS context
+Output: State and architecture models, historical knowledge and reconfiguration support"
+H083,Ding2024,T,Statistical methods and machine learning,Operational observations and measurements,"Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,"Historical traces; small quantity of labels; invocation structure, sequence, and metrics","Normal/topology, sequence, and performance anomalies",Service invocation graph + invocation sequence + graph-level representation,TraceGSAD: TransformerEncoder message-passing/GGNN + deep semi-supervised anomaly detection/hypersphere,"Knowledge source: Historical traces; small quantity of labels; invocation structure, sequence, and metrics
+Knowledge type: Normal/topology, sequence, and performance anomalies
+Knowledge representation: Service invocation graph + invocation sequence + graph-level representation
+Computational method: TraceGSAD: TransformerEncoder message-passing/GGNN + deep semi-supervised anomaly detection/hypersphere
+Input: Spans and traces with structure, sequence and metrics
+Output: Anomaly score and trace classification"
+H084,Sun2025,T,Statistical methods and machine learning,"Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Operational observations and measurements; Expert input, annotations, or domain datasets","Knowledge, dependency, and causal graphs; Indexed text, retrieved context, embeddings, and prompts; Statistical features, sequences, and multimodal data",Yes,"Metrics, logs, traces; industry expert-labeled incident cases; prompts/constraints RGCIE","Numerical/textual operational state, failure patterns, semantic error evidence, and root-cause evidence",Time-series matrix + service topology graph + filtered logs/traces + textual summaries + structured reasoning evidence,Transformer+GRU+GraphSage numerical expert; LLM summarizers/textual expert; LLM Incident Expert with weighted collaborative reasoning/RGCIE prompts,"Knowledge source: Metrics, logs, traces; industry expert-labeled incident cases; prompts/constraints RGCIE
+Knowledge type: Numerical/textual operational state, failure patterns, semantic error evidence, and root-cause evidence
+Knowledge representation: Time-series matrix + service topology graph + filtered logs/traces + textual summaries + structured reasoning evidence
+Computational method: Transformer+GRU+GraphSage numerical expert; LLM summarizers/textual expert; LLM Incident Expert with weighted collaborative reasoning/RGCIE prompts
+Input: Multimodal incident metrics, logs and traces
+Output: Anomaly detection, failure type, root cause and supporting reasoning"
+H102,Ren2023,T,Statistical methods and machine learning,Operational observations and measurements,"Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,"Service traces, metrics, and logs represented as a dependency graph with node features",Partial or operational data,Trace dependency relationships and log feature metrics,Triple: graph and spatiotemporal temporal graph (STGCN); Deep SVDD and result interpreter,"Knowledge source: Service traces, metrics, and logs represented as a dependency graph with node features
+Knowledge type: Partial or operational data
+Knowledge representation: Trace dependency relationships and log feature metrics
+Computational method: Triple: graph and spatiotemporal temporal graph (STGCN); Deep SVDD and result interpreter
+Input: Microservice traces, metrics and logs
+Output: Anomaly results and interpretations for operators"
+H086,Xu2024,T,Statistical methods and machine learning,Operational observations and measurements,"Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,Runtime traces and metrics; call structure/relationships,"Temporal/space normal patterns, graph structure, and resource consumption",Multi-source fused graph + latent VAE/VGAE representations + hypersphere,Multi-source fusion + Variational Graph Autoencoder + two-layer temporal/spatial VAE + global hypersphere,"Knowledge source: Runtime traces and metrics; call structure/relationships
+Knowledge type: Temporal/space normal patterns, graph structure, and resource consumption
+Knowledge representation: Multi-source fused graph + latent VAE/VGAE representations + hypersphere
+Computational method: Multi-source fusion + Variational Graph Autoencoder + two-layer temporal/spatial VAE + global hypersphere
+Input: Microservice traces and metrics
+Output: Anomaly score and classification"
+H087,Wang2020,T,Statistical methods and machine learning,Operational observations and measurements,"Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,Historical execution traces; learned trace patterns as baselines; workflow information,"Normal behavior by workflow, invocation sequence, and response time stability",Calling trees + trace clusters/patterns + baseline representative trees + response time statistics,Online incremental clustering + tree edit distance + coefficient of variation + PCA,"Knowledge source: Historical execution traces; learned trace patterns as baselines; workflow information
+Knowledge type: Normal behavior by workflow, invocation sequence, and response time stability
+Knowledge representation: Calling trees + trace clusters/patterns + baseline representative trees + response time statistics
+Computational method: Online incremental clustering + tree edit distance + coefficient of variation + PCA
+Input: Traces with request and service IDs, caller, callee, order and duration
+Output: Anomaly degree, ranked suspect microservices and root cause"
+R2-P01,Bogdanovic2026,T,"Search, optimization, and model transformation","Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Software models, code, and structured specifications",Yes,BAB Ontology and CodeOntology; Java templates,,,Model transformation and generation; REST APIs,"Knowledge source: BAB Ontology and CodeOntology; Java templates
+Computational method: Model transformation and generation; REST APIs
+Input: Semantic process model
+Output: Jakarta EE code and services"
+R2-P02,Zhang2025RQone,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Operational observations and measurements","Ontologies, RDF/OWL, and semantic models; Rules, policies, patterns, and explicit decision models",Yes,OWL/SWRL Policies and Context Metadata,,,Semantic reasoning combined with QKD,"Knowledge source: OWL/SWRL Policies and Context Metadata
+Computational method: Semantic reasoning combined with QKD
+Input: Identity and operational context
+Output: Authorization and session decision"
+R2-P03,Krishnan2024,C,"Identity, trust, and access-control enforcement","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Cryptographic artifacts or runtime placement decisions",Yes,"GSMA IoT-SAFE, manifests, and integration policies",,,Validation with smart contracts and eSIM/SDN provisioning,"Knowledge source: GSMA IoT-SAFE, manifests, and integration policies
+Computational method: Validation with smart contracts and eSIM/SDN provisioning
+Input: Identity and manifest
+Output: Provisioning and verification status"
+R2-P05,Duran2025,T,Scenario-based or comparative evaluation,"Engineering artifacts, models, and specifications; Operational observations and measurements","Statistical features, sequences, and multimodal data; Software models, code, and structured specifications",Yes,12 SLM; motor/provider configurations and measurements,,,Comparative configuration experimentation,"Knowledge source: 12 SLM; motor/provider configurations and measurements
+Computational method: Comparative configuration experimentation
+Input: Models and workloads
+Output: Configuration recommendations"
+R2-P06,PerezSoler2026,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,"15 platforms; metamodel, validation rules, and platform constraints",,,Model-driven engineering and recommender,"Knowledge source: 15 platforms; metamodel, validation rules, and platform constraints
+Computational method: Model-driven engineering and recommender
+Input: Chatbot model or implementation
+Output: Diagnostics, design or migrated artifact"
+R2-P07,Lu2026,T,Scenario-based or comparative evaluation,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Scenarios and quality attributes catalog,,,Scenario-based structured analysis applied to classification and retrieval components,"Knowledge source: Scenarios and quality attributes catalog
+Computational method: Scenario-based structured analysis applied to classification and retrieval components
+Input: Architecture and scenarios
+Output: Decisions, risks and expected measures"
+R2-P08,Compagnucci2026,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Operational observations and measurements","Rules, policies, patterns, and explicit decision models; Statistical features, sequences, and multimodal data",Yes,"Round metrics, operational state, and three-pattern catalog",,,"LLM agents coordinated by voting, roles, or debate","Knowledge source: Round metrics, operational state, and three-pattern catalog
+Computational method: LLM agents coordinated by voting, roles, or debate
+Input: Training telemetry
+Output: Pattern activation or deactivation"
+R2-P10,Castiglione2025,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models",Yes,"Security directives, OASIS, and legal concepts",,,Semi-automated conversion of regulatory text to ontology,"Knowledge source: Security directives, OASIS, and legal concepts
+Computational method: Semi-automated conversion of regulatory text to ontology
+Input: Directives
+Output: Queryable classes, relationships and obligations"
+R2-P11,DAmbrosio2025,F,Graph-based and causal analysis,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,"NIST 800-53, MITRE ATT&CK, STPA-Sec, and threat graphs",,,Threat modeling and dependency analysis applied to redesign,"Knowledge source: NIST 800-53, MITRE ATT&CK, STPA-Sec, and threat graphs
+Computational method: Threat modeling and dependency analysis applied to redesign
+Input: Architecture and scenarios
+Output: Exposure, controls and modular design"
+R2-P12,Toumi2026,T,Retrieval and language-model-based methods,"Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs; Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,"Logs, architectural models, and decisions",,,"LLM, semantic search, and graph reasoning","Knowledge source: Logs, architectural models, and decisions
+Computational method: LLM, semantic search, and graph reasoning
+Input: Traces and architectural knowledge
+Output: Queries, deviations and visualization"
+R2-P13,Ramonell2023,T,"Search, optimization, and model transformation","Engineering artifacts, models, and specifications; Operational observations and measurements","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,"BIM/IFC, IoT, and Processes; Linked Ontologies",,,Graph transformation and update via microservices,"Knowledge source: BIM/IFC, IoT, and Processes; Linked Ontologies
+Computational method: Graph transformation and update via microservices
+Input: Models and signals
+Output: Integrated Neo4j graph and API queries"
+R2-P15,Abughazala2026,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,"Metamodel, architectural descriptions, and quality rules",,,Model-driven engineering and code generation,"Knowledge source: Metamodel, architectural descriptions, and quality rules
+Computational method: Model-driven engineering and code generation
+Input: DAT models
+Output: Data quality checks"
+R2-P16,Park2026,C,Static and information-flow analysis,"Engineering artifacts, models, and specifications","Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,"Application code, database artifacts and CLDG dependencies",,,Neuro-symbolic analysis with deterministic graph and LLM,"Knowledge source: Application code, database artifacts and CLDG dependencies
+Computational method: Neuro-symbolic analysis with deterministic graph and LLM
+Input: Code changes and dependencies
+Output: Findings and verifiable explanations"
+R2-P18,GallofreOcana2023,T,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models",Yes,"Patterns, projects, prototypes, and linked knowledge",,,"Composition of recovery, analysis, and semantic representation modules","Knowledge source: Patterns, projects, prototypes, and linked knowledge
+Computational method: Composition of recovery, analysis, and semantic representation modules
+Input: Text resources and knowledge bases
+Output: Integrated platforms"
+R2-P19,Wermann2025,T,Runtime orchestration and resource routing,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Open twin models and infrastructure rules,,,Kubernetes Operators and Event-Based Scaling,"Knowledge source: Open twin models and infrastructure rules
+Computational method: Kubernetes Operators and Event-Based Scaling
+Input: Models and parameters
+Output: Services, resources and scaling policies"
+R2-P20,Kosse2025,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Software models, code, and structured specifications",Yes,"AAS, linked submodels and information containers",,,Composition of modules and semantic integration,"Knowledge source: AAS, linked submodels and information containers
+Computational method: Composition of modules and semantic integration
+Input: Manufacturing models and data
+Output: Interoperable architecture and prototype"
+R2-P21,Luschi2026,T,Statistical methods and machine learning,"Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Operational observations and measurements","Statistical features, sequences, and multimodal data",Yes,FDA MAUDE and literature taxonomy,,,"Supervised NLP, K-modes clustering, and labeling","Knowledge source: FDA MAUDE and literature taxonomy
+Computational method: Supervised NLP, K-modes clustering, and labeling
+Input: 1,048 annotated records
+Output: Software failure categories"
+R2-P23,Fernandes2026,T,Retrieval and language-model-based methods,"Engineering artifacts, models, and specifications; Documents, repositories, and case records; Operational observations and measurements","Software models, code, and structured specifications",Yes,"Documentation, APIs, and blockchain event streams",,,"LLM, MCP, and execution with LangGraph/Gemini Live","Knowledge source: Documentation, APIs, and blockchain event streams
+Computational method: LLM, MCP, and execution with LangGraph/Gemini Live
+Input: Question
+Output: Tool query and traceable answer"
+R2-P24,Zagar2025,C,Runtime orchestration and resource routing,Operational observations and measurements,Cryptographic artifacts or runtime placement decisions,Yes,"Execution context, resources, and data sensitivity",,,Edge/fog inference routing and SpeziLLM,"Knowledge source: Execution context, resources, and data sensitivity
+Computational method: Edge/fog inference routing and SpeziLLM
+Input: Inference request and resources
+Output: Placement and response"
+R2-P25,Chen2025,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,Ontologies and Interactive Annotations,,,YARRRML generation and RDF transformation,"Knowledge source: Ontologies and Interactive Annotations
+Computational method: YARRRML generation and RDF transformation
+Input: Tables and annotations
+Output: Reusable mappings"
+R2-P26,Blanco2023,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,"ENISA, OWASP y modeled requirements",,,Ontology and Automated Reasoning,"Knowledge source: ENISA, OWASP y modeled requirements
+Computational method: Ontology and Automated Reasoning
+Input: CPS requirements
+Output: Inconsistencies and verification results"
+R2-P27,Bilenchi2025,T,"Ontologies, rules, and semantic reasoning","Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models",Yes,"OWL 2, RDF, and ontology corpus",,,Optimized ontology processing in C,"Knowledge source: OWL 2, RDF, and ontology corpus
+Computational method: Optimized ontology processing in C
+Input: Ontologies
+Output: Representation and queries with lower resource consumption"
+R2-P28,Stein2026,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,"Reference requirements, instructions, and case context",,,Comparison of LLMs and prompting strategies across five phases,"Knowledge source: Reference requirements, instructions, and case context
+Computational method: Comparison of LLMs and prompting strategies across five phases
+Input: Documents and prompts
+Output: Requirements and assessments"
+R2-P29,Lamp2021,C,Graph-based and causal analysis,"Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs",Yes,"Interdependencies, assets, and impact metrics",,,Dependency graph and risk calculation ExSol,"Knowledge source: Interdependencies, assets, and impact metrics
+Computational method: Dependency graph and risk calculation ExSol
+Input: Scenario and infrastructure
+Output: Risk assessment"
+R2-P30,Huang2022,T,"Ontologies, rules, and semantic reasoning",Operational observations and measurements,"Knowledge, dependency, and causal graphs",Yes,Dynamic graph context of devices and services,,,Natural language interpretation with graph context,"Knowledge source: Dynamic graph context of devices and services
+Computational method: Natural language interpretation with graph context
+Input: Instructions and state
+Output: Actions and services"
+R2-P34,Lin2025,T,"Search, optimization, and model transformation","Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs",Yes,"Semantic task graph, resources, and network state",,,A* with graph and policy gradient,"Knowledge source: Semantic task graph, resources, and network state
+Computational method: A* with graph and policy gradient
+Input: Tasks and capacities
+Output: Allocation and knowledge update"
+R2-P35,Ma2025,C,"Search, optimization, and model transformation","Engineering artifacts, models, and specifications; Operational observations and measurements","Knowledge, dependency, and causal graphs",Yes,"Function metadata, knowledge graph, and digital twin state",,,"Semantic matching, RL and blockchain controls","Knowledge source: Function metadata, knowledge graph, and digital twin state
+Computational method: Semantic matching, RL and blockchain controls
+Input: Request and modules
+Output: Composition and usage controls"
+R2-P36,Carvalho2026,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Documents, repositories, and case records","Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,Patterns and decision knowledge; Trello context,,,LLM with RAG for hypothesis and planning,"Knowledge source: Patterns and decision knowledge; Trello context
+Computational method: LLM with RAG for hypothesis and planning
+Input: Architecture context
+Output: Hypotheses, plans and decision links"
+R2-P37,Qiu2020,T,Graph-based and causal analysis,Operational observations and measurements,"Knowledge, dependency, and causal graphs; Statistical features, sequences, and multimodal data",Yes,Operational metrics and causal dependencies,,,"Causal mining, graph, and root cause analysis","Knowledge source: Operational metrics and causal dependencies
+Computational method: Causal mining, graph, and root cause analysis
+Input: Telemetry and anomaly
+Output: Probable causes"
+R2-P38,Krauss2021,T,DevSecOps and pipeline automation,"Standards, requirements, policies, and catalogs","Ontologies, RDF/OWL, and semantic models; Software models, code, and structured specifications",Yes,SPHN terminology and conversion rules,,,Semantic automated conversion and CI/CD pipeline,"Knowledge source: SPHN terminology and conversion rules
+Computational method: Semantic automated conversion and CI/CD pipeline
+Input: Vocabulary versions
+Output: Deployable RDF packages"
+R2-P39,Wen2026,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Documents, repositories, and case records; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models; Rules, policies, patterns, and explicit decision models",Yes,"SACO, regulatory profile, provenance, and explicit states",,,Ontology and Gap-Governed Validation,"Knowledge source: SACO, regulatory profile, provenance, and explicit states
+Computational method: Ontology and Gap-Governed Validation
+Input: Incomplete evidence
+Output: Gap, validation record and updated context"
+R2-P40,Feidakis2021,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications; Operational observations and measurements","Ontologies, RDF/OWL, and semantic models; Statistical features, sequences, and multimodal data",Yes,"Events, BLE signals, participant data, and semantic models",,,"Semantic reasoning, event exchange, and IoT localization","Knowledge source: Events, BLE signals, participant data, and semantic models
+Computational method: Semantic reasoning, event exchange, and IoT localization
+Input: Reports and signals
+Output: Localization and alert management"
+R2-P41,Spyropoulos2025,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs",Yes,Narrative reports and entity vocabularies,,,Extraction with LLM and RDF conversion,"Knowledge source: Narrative reports and entity vocabularies
+Computational method: Extraction with LLM and RDF conversion
+Input: Domain reports
+Output: Queryable graph"
+R2-P42,Masri2026,T,Retrieval and language-model-based methods,"Documents, repositories, and case records; Operational observations and measurements","Indexed text, retrieved context, embeddings, and prompts; Statistical features, sequences, and multimodal data",Yes,journalctl and examples for recovery,,,"SLM/SRLM with zero-shot, few-shot, and RAG","Knowledge source: journalctl and examples for recovery
+Computational method: SLM/SRLM with zero-shot, few-shot, and RAG
+Input: Logs
+Output: Estimated severity"
+R2-P43,Soma2026,T,Retrieval and language-model-based methods,"Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Indexed text, retrieved context, embeddings, and prompts; Software models, code, and structured specifications",Yes,"Process, request, template, and routing rule context",,,LLMFlow and Microsoft Power Platform,"Knowledge source: Process, request, template, and routing rule context
+Computational method: LLMFlow and Microsoft Power Platform
+Input: Requests and context
+Output: Workflow actions and validated responses"
+R2-P44,Cedillo2024,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,FOGAAL domain model and transformation rules,,,DSL in model-driven engineering,"Knowledge source: FOGAAL domain model and transformation rules
+Computational method: DSL in model-driven engineering
+Input: Specifications
+Output: Application and deployment artifacts"
+R2-P45,Park2026b,C,Scenario-based or comparative evaluation,"Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,"Assets, dependencies, and risk evidence",,,Multi-perspective models and criticality/risk assessment,"Knowledge source: Assets, dependencies, and risk evidence
+Computational method: Multi-perspective models and criticality/risk assessment
+Input: System description and evidence
+Output: Risk estimates"
+R2-P46,Hosseini2025RQone,C,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,"IEC 62443, ontology, zones, and conduits",,,Ontological reasoning and requirement verification,"Knowledge source: IEC 62443, ontology, zones, and conduits
+Computational method: Ontological reasoning and requirement verification
+Input: Architecture model and target level
+Output: Requirements and compliance checks"
+R2-P47,Cao2020,T,"Search, optimization, and model transformation","Engineering artifacts, models, and specifications","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Formal functional models and physical-software flows,,,Functional representation and coordinated decomposition,"Knowledge source: Formal functional models and physical-software flows
+Computational method: Functional representation and coordinated decomposition
+Input: Functions and constraints
+Output: Coordinated subsystem design"
+R2-P48,Michael2024,T,"Search, optimization, and model transformation","Standards, requirements, policies, and catalogs; Engineering artifacts, models, and specifications; Operational observations and measurements","Rules, policies, patterns, and explicit decision models; Software models, code, and structured specifications",Yes,Common functional requirements and running models,,,Model-based and reusable components architecture,"Knowledge source: Common functional requirements and running models
+Computational method: Model-based and reusable components architecture
+Input: Requirements and model
+Output: Components, flows and case design"
+R2-P49,Gil2025,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,"Co-simulation configurations, physical structure, and ontology",,,Semantic elevation and model queries,"Knowledge source: Co-simulation configurations, physical structure, and ontology
+Computational method: Semantic elevation and model queries
+Input: Configuration and structure
+Output: Graph and consistency results"
+R2-P51,Aggour2024,T,"Ontologies, rules, and semantic reasoning","Documents, repositories, and case records","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs",Yes,Material Ontologies and Federated Data Graphs,,,SADL/SemTK and queries on the semantic layer,"Knowledge source: Material Ontologies and Federated Data Graphs
+Computational method: SADL/SemTK and queries on the semantic layer
+Input: Data from multiple repositories
+Output: Federated access and answers"
+R2-P52,Greco2025,T,"Ontologies, rules, and semantic reasoning","Engineering artifacts, models, and specifications","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Software models, code, and structured specifications",Yes,Platform entity ontology and metadata,,,Platform representation as graphs with Data Platform Shaper,"Knowledge source: Platform entity ontology and metadata
+Computational method: Platform representation as graphs with Data Platform Shaper
+Input: Models and metadata
+Output: Extensible catalog"
+R2-P53,Yin2022,T,"Search, optimization, and model transformation","Engineering artifacts, models, and specifications; Operational observations and measurements","Statistical features, sequences, and multimodal data; Software models, code, and structured specifications",Yes,"Data models, queries, and resource usage monitoring",,,Multimodal engine and elastic assignment algorithm,"Knowledge source: Data models, queries, and resource usage monitoring
+Computational method: Multimodal engine and elastic assignment algorithm
+Input: Queries and workload
+Output: Execution and resource reallocation"
+R2-P54,Rohith2026,C,"Identity, trust, and access-control enforcement","Standards, requirements, policies, and catalogs; Operational observations and measurements","Rules, policies, patterns, and explicit decision models; Cryptographic artifacts or runtime placement decisions",Yes,"MITRE D3FEND, network context, and Zero Trust policies",,,Microsegmentation and blockchain-based trust evaluation,"Knowledge source: MITRE D3FEND, network context, and Zero Trust policies
+Computational method: Microsegmentation and blockchain-based trust evaluation
+Input: Telemetry and context
+Output: Security decisions and alerts"
+R2-P55,Liu2026,T,"Ontologies, rules, and semantic reasoning","Standards, requirements, policies, and catalogs; Expert input, annotations, or domain datasets","Ontologies, RDF/OWL, and semantic models; Knowledge, dependency, and causal graphs; Rules, policies, patterns, and explicit decision models",Yes,"Watershed ontologies, heterogeneous sources, and alignment rules",,,"Graph, weighted fusion, and middleware synchronization","Knowledge source: Watershed ontologies, heterogeneous sources, and alignment rules
+Computational method: Graph, weighted fusion, and middleware synchronization
+Input: Source data
+Output: Aligned entities and synchronized data"
+R2-P56,Albalwy2026,C,"Identity, trust, and access-control enforcement","Standards, requirements, policies, and catalogs","Rules, policies, patterns, and explicit decision models; Cryptographic artifacts or runtime placement decisions",Yes,"Role-Based Policies, Credentials, and Authorization Constraints",,,"zk-SNARK tests, smart contracts, and encrypted storage","Knowledge source: Role-Based Policies, Credentials, and Authorization Constraints
+Computational method: zk-SNARK tests, smart contracts, and encrypted storage
+Input: Credentials and policy
+Output: Proof and access decision"

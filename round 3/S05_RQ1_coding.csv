@@ -1,0 +1,1526 @@
+﻿ID,Citation_key,Evidence_stratum,Context,Lifecycle,RQ1_source,System_type,Architectural_activity,Input,Output,P_population,I_intervention,O_outcomes
+H003,Chis2026,C,General software architecture and development,"Design, generation, and re-architecting",Yes,"New or existing enterprise information systems, with a generic approach to architecture","Secure design modeling, flow analysis, threat identification, mitigation selection/linking, and auditing","BPMN models, data flow diagrams, threat and mitigation diagrams, semantic annotations and natural-language queries","RDF knowledge graphs, threat–mitigation links, process-to-threat traceability, exposure scores and GraphRAG answers","System type: New or existing enterprise information systems, with a generic approach to architecture
+Architectural activity: Secure design modeling, flow analysis, threat identification, mitigation selection/linking, and auditing","Knowledge source: BPMN, Data Flow Diagrams (DFD), Threat Modeling Methodologies such as STRIDE and LINDDUN, Threat/Mitigation Taxonomies, Literature, and Stakeholder Knowledge
+Knowledge type: Threat knowledge, mitigations, data flows, business processes, trust boundaries, controls, and semantic relationships
+Knowledge representation: Hybrid DSML: BPMN--DFD--Threat Modeling, ontology, RDF, knowledge graphs, and triplestores
+Computational method: Model-driven engineering, model transformation to RDF, SPARQL queries, GraphRAG, ontology-guided multi-hop retrieval
+Input: BPMN models, data flow diagrams, threat and mitigation diagrams, semantic annotations and natural-language queries
+Output: RDF knowledge graphs, threat–mitigation links, process-to-threat traceability, exposure scores and GraphRAG answers","Security property or objective: Security by design, threat mitigation, traceability, auditing, confidentiality, integrity, availability, authentication and non-repudiation
+Threat or vulnerability: STRIDE: Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege; also supports LINDDUN and custom taxonomies
+Verification mechanism: Competency SPARQL queries, threat exposure scoring, mitigation coverage verification, trust boundary analysis, and GraphRAG evaluation with ground truth
+Criteria or rules checked: Process--DFD--threat--mitigation relationships; susceptible threats; applied mitigations; trust boundary crossings; mitigation coverage and scoring; semantic traceability
+Evaluation design: Design Science Research + AMME; demonstration and evaluation through controlled scenarios, semantic queries, and two RAG/GraphRAG experiments
+Metrics: Faithfulness, answer relevancy, context precision, context recall, F1 retrieval, F1 generation, percentage of correct/partially correct/incorrect responses, time and cost
+Main results: In the e-commerce experiment, Ontology Traversal obtained 73.94% correct responses. Compared with OWASP Threat Dragon, 2 Hops achieved 82.54% correct and 0% incorrect, with a generation F1 of 0.957, context recall of 0.984 and context precision of 1.000
+Refinement mechanism: Iterative DSR--AMME feedback for modifying syntax, semantics, notation, and model-driven behavior; refinement of retrieval and SPARQL generation strategies
+Feedback type: Competency evaluation, RAGAS metrics, LLM-as-judge results, and feedback from previous iterations
+Traceability: Yes, explicit and central: links between BPMN, DFD, threats, mitigations, trust zones, and RDF graphs
+Explainability: Yes/partial. Semantic relationships and graph paths enable inspection of retrieved evidence; not evaluated as an autonomous explainability metric"
+H091,Miao2026,C,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice architectures and QoS data,Risk classification based on execution indicators,"Service QoS metrics, historical data and quadratic features","Interpretable low-, medium- and high-risk clusters","System type: Microservice architectures and QoS data
+Architectural activity: Risk classification based on execution indicators","Knowledge source: Historical QoS metrics, normalization, and Gaussian mixture
+Knowledge type: Partial or operational data
+Knowledge representation: QoS indicator vectors and historical distribution normalization
+Computational method: Gaussian Mixture Models, PCA, and historical rank-based normalization
+Input: Service QoS metrics, historical data and quadratic features
+Output: Interpretable low-, medium- and high-risk clusters","Security property or objective: QoS risk classification
+Threat or vulnerability: Inferred risk of data exchange and service metrics; does not confirm exploitation
+Verification mechanism: Statistical risk classification without authorization tests or vulnerabilities
+Criteria or rules checked: Three-level GMM classification; no security architectural rule executed
+Evaluation design: GMM variant evaluation on Quality Web Services (QWS)
+Metrics: Silhouette score 0.5236 for the best configuration
+Main results: Unsupervised risk classification with silhouette 0.5236 in QWS
+Refinement mechanism: Does not report remediation and re-verification after classification
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H093,Solaimalai2025,C,Microservice architectures and migration,"Integration, deployment, and DevSecOps",Yes,DevSecOps for containerized cloud-native microservice software,Threat prediction and mitigation during CI/CD,Attack data and cloud-native deployment events,"Threat alerts, risk scores and corrective actions","System type: DevSecOps for containerized cloud-native microservice software
+Architectural activity: Threat prediction and mitigation during CI/CD","Knowledge source: Cloud attack data, machine learning models, DevSecOps
+Knowledge type: Partial or operational data
+Knowledge representation: Attack patterns and ML models for risk
+Computational method: ML-assisted DevSecOps architecture for detection, risk assessment, and response
+Input: Attack data and cloud-native deployment events
+Output: Threat alerts, risk scores and corrective actions","Security property or objective: Detection of threats, vulnerabilities and controls in pipelines
+Threat or vulnerability: Attacks and Vulnerabilities in Cloud-Native Software and APIs
+Verification mechanism: Threat detection and integration with vulnerability analysis
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Experimental evaluation reported for DevSecOps ML architecture
+Metrics: Reported Precision 94.7%; 33.3% Reduction in Vulnerability Exposure; 72.2% Reduction in Response
+Main results: Reported Precision 94.7% and 33.3% Reduction in Vulnerability Exposure
+Refinement mechanism: Mentions automatic actions without verifying the complete security architectural loop.
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H092,Mittal2025,F,Microservice architectures and migration,"Integration, deployment, and DevSecOps",Yes,Cloud-native microservices on Kubernetes and serverless functions,DevSecOps with automated detection and CI/CD gates,"Security events, scanner results and deployment states","Alerts, automated responses and pipeline decisions","System type: Cloud-native microservices on Kubernetes and serverless functions
+Architectural activity: DevSecOps with automated detection and CI/CD gates","Knowledge source: Telemetry, LSTM models, pipeline rules, SAST/DAST tools
+Knowledge type: Partial or operational data
+Knowledge representation: Event telemetry, ML/LSTM detectors, security rules
+Computational method: Jenkins Pipeline, SAST/DAST, LSTM, Prometheus, Kubernetes, and policy enforcement
+Input: Security events, scanner results and deployment states
+Output: Alerts, automated responses and pipeline decisions","Security property or objective: Detection of threats, vulnerabilities and controls in pipelines
+Threat or vulnerability: Cloud-native intrusion patterns and threats
+Verification mechanism: SAST/DAST and ML detection; do not equate IDS precision with architectural tactic verification
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Validation in Kubernetes + AWS Lambda with attack datasets
+Metrics: 95% detection rate with latency less than 2 s at 10,005 events per second
+Main results: 95% attack detection rate as per the article, integrated into CI/CD
+Refinement mechanism: Automated response; no complete architectural repair and re-verification cycle
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H004,Khadem2025Aligning,F,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Microservice architectures and cloud-native DevOps platforms,"Decision support, alignment of operational practices with architectural principles and transformation planning","DevOps or MSA concept, normalized vocabulary, definitions, mappings and literature evidence",Bidirectional DevOps–MSA recommendations with evidence-based explanations,"System type: Microservice architectures and cloud-native DevOps platforms
+Architectural activity: Decision support, alignment of operational practices with architectural principles and transformation planning","Knowledge source: 84 publications, manually extracted DevOps–MSA pairs, existing taxonomies, empirical and conceptual evidence
+Knowledge type: Architectural, operational, DevOps practices knowledge, MSA principles, security, and governance
+Knowledge representation: Dataset of more than  200 DevOps?MSA pairs, controlled vocabulary/Ontology v1.0, five-category taxonomy, evidence labels, and source citations
+Computational method: RAG with all-MiniLM-L6-v2 embeddings, FAISS index, and GPT-3.5-turbo reasoning; semantic retrieval and generative synthesis
+Input: DevOps or MSA concept, normalized vocabulary, definitions, mappings and literature evidence
+Output: Bidirectional DevOps–MSA recommendations with evidence-based explanations","Security property or objective: Security and governance constitute one of five categories, covering DevSecOps, traceability, compliance and governance controls
+Threat or vulnerability: Does not address a specific structural vulnerability; security is treated as an architectural-operational dimension
+Verification mechanism: No formal verification of security properties is implemented. Quality and relevance of recommendations are evaluated by experts and IR metrics
+Criteria or rules checked: Semantic relevance of DevOps--MSA associations and consistency with bibliographic evidence; no formal security rules are verified
+Evaluation design: 50 queries across five categories, human annotation, comparison with BM25, embedding-based retrieval, and industrial studies
+Metrics: Precision@k, nDCG@k, RAE@k, Cohen's Kappa, Expert Relevance; Additionally, operational results are considered in industrial cases
+Main results: RAG achieved P@5=0.82 versus 0.63 for Embed-only and 0.55 for BM25; nDCG@5=0.86 versus 0.72; RAE@5=1.27. The greatest improvements were observed in Security & Governance (+0.27 P@5).
+Refinement mechanism: RAG recommendations are used to guide changes in automation, observability, configuration, and governance; traceability between recommendation, change, and result is maintained
+Feedback type: Human validation and observation of results post-implementation; no automatic architectural regeneration loop
+Traceability: Yes. Each mapping preserves sources and evidence labels; recommendations include citations and traceability from mapping ? change ? outcome is proposed
+Explainability: Yes. The LLM generates brief justifications based on retrieved evidence"
+H088,Gharib2020,C,General software architecture and development,Requirements engineering and analysis,Yes,Software and systems that manage privacy requirements,Privacy requirements engineering and ontology,Literature and documented privacy requirements,Ontology and vocabulary for requirements modeling and analysis,"System type: Software and systems that manage privacy requirements
+Architectural activity: Privacy requirements engineering and ontology","Knowledge source: Privacy requirements ontology extracted from systematic review
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Concepts and privacy relationships ontology
+Computational method: Ontology construction from systematic review and requirement conceptualization
+Input: Literature and documented privacy requirements
+Output: Ontology and vocabulary for requirements modeling and analysis","Security property or objective: Privacy, protection requirements and data control
+Threat or vulnerability: Privacy risks and unintended personal information exposure risks
+Verification mechanism: Does not execute software security testing; it is a knowledge representation
+Criteria or rules checked: Privacy taxonomy and relationships; non-executable compliance criteria
+Evaluation design: Construction/conceptualization; do not assume execution control evaluation
+Metrics: NR: vulnerability detection rates are not credited
+Main results: Privacy requirements classification and conceptualization
+Refinement mechanism: Does not document software artifact modification and re-verification
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H008,Li2020,C,General software architecture and development,Requirements engineering and analysis,Yes,Automated prototype for identifying and classifying natural-language security requirements,No direct architectural activity is performed. Security requirements identified subsequently could influence architectural design,Natural-language requirements specifications,"Classification of each requirement as security-related or otherwise, linguistic features and a trained classifier","System type: Automated prototype for identifying and classifying natural-language security requirements
+Architectural activity: No direct architectural activity is performed. Security requirements identified subsequently could influence architectural design","Knowledge source: Ontologies and Prior Security Requirement Taxonomies; Security Standards; IT-Grundschutz; Linguistic Knowledge; WordNet
+Knowledge type: Assets, security properties, threats, countermeasures, security mechanisms, security constraints, and semantic relationships among these concepts
+Knowledge representation: Formal Ontology in Description Logic (DL), compatible/reusable with OWL; linguistic rules; key terms; syntactic patterns
+Computational method: Knowledge-guided hybrid approach: ontology + PLN + TF-IDF mining + syntactic analysis + rule/pattern matching + machine learning. J48 was selected as the primary classifier
+Input: Natural-language requirements specifications
+Output: Classification of each requirement as security-related or otherwise, linguistic features and a trained classifier","Security property or objective: Confidentiality, integrity, availability, authentication, authorization, identification, anonymity, privacy, non-repudiation, accountability and continuity, among others
+Threat or vulnerability: Threats and related concepts such as vulnerability, risk, attack, malware, intrusion, leakage, unauthorized access, spoofing, insecure connection/configuration, etc.
+Verification mechanism: Experimental evaluation of classification capability using labeled datasets and cross-validation; does not verify security properties of an architecture
+Criteria or rules checked: Ontological definitions DL + 8 atomic linguistic rules + 35 composite rules + keyword and syntactic pattern matching
+Evaluation design: Four experiments: algorithm comparison; comparison with existing approach; domain generalization; effect of the quality/experience with which requirements were written
+Metrics: Precision, Recall, F1-Score; k-Fold Cross-Validation, Primarily k=10
+Main results: Within the same domain classification achieves a mean F1 ?0.78, although the baseline reaches ?0.88. Cross-domain classification shows substantial improvement: F1=0.63 versus 0.44 of the baseline. J48 achieves the most stable results. The quality with which requirements are drafted significantly affects performance
+Refinement mechanism: No architectural refinement exists. Automatic discovery, correction, and reclassification cycles are not implemented
+Feedback type: No automatic feedback exists. Experimental results are used manually to improve keywords, rules, and linguistic features
+Traceability: Partial: there is an explicit ontology chain ? concepts ? rules/key terms ? characteristics ? classification. There is no traceability to architectural decisions
+Explainability: Partial/moderate: the rules, concepts, and key terms are explicit and interpretable; the work does not implement a specific mechanism for explaining each decision of the classifier"
+H009,Paneque2024,C,General software architecture and development,"Design, generation, and re-architecting",Yes,Graph-oriented NoSQL databases implemented in Neo4j and OrientDB and integrated with TITAN,"Secure design, generation, and verification of database design/implementation artifacts",Graph database structural model and high-level security policies or model,RDF knowledge graph and concrete security policies and rules for Neo4j and OrientDB,"System type: Graph-oriented NoSQL databases implemented in Neo4j and OrientDB and integrated with TITAN
+Architectural activity: Secure design, generation, and verification of database design/implementation artifacts","Knowledge source: BIGOWL Ontology; structural graph database metamodels; security policy and access control models; RBAC concepts; designer-defined requirements/policies
+Knowledge type: Structural database knowledge + security knowledge: users, roles, privileges, rules, authorization, hierarchies, and access conditions
+Knowledge representation: OWL 2 Ontology + Description Logic + RDF Knowledge Graph + axioms/constraints + SPARQL queries
+Computational method: Ontological reasoning; XMI?RDF model transformation; Knowledge Graph construction; SPARQL queries; automatic transformations via Python/Docker to specific DBMS policies
+Input: Graph database structural model and high-level security policies or model
+Output: RDF knowledge graph and concrete security policies and rules for Neo4j and OrientDB","Security property or objective: Access control, authorization, protection and confidentiality of sensitive information, and security policy consistency
+Threat or vulnerability: Unauthorized access; information leakage; improper data exposure; inconsistencies in security rules. Does not employ a formal catalog of vulnerabilities
+Verification mechanism: OWL/DL reasoning for detecting inconsistencies, rule validation, and Knowledge Graph queries; verification of generated policies in target technologies
+Criteria or rules checked: Domain/range constraints; disjoint classes; role hierarchies; transitivity; consistency between rule type and element/field; Grant/Deny privileges; access conditions
+Evaluation design: Case study applied in the healthcare domain + implementation on Neo4J and OrientDB + ontological reasoning checks + FAIR ontology evaluation
+Metrics: No Precision/Recall or other security metrics are presented. FOOPS! evaluates FAIR: maximum score of 17 out of 24 tests
+Main results: Allows representing structure and security at a high level, verifying inconsistencies through reasoning, automatically generating specific policies, and maintaining the design relatively independent of the target technology
+Refinement mechanism: Partial/manual. The inconsistencies detected may lead the designer to correct the model before regenerating the implementation; there is no complete automatic cycle of repair/regeneration
+Feedback type: Reasoner findings — rule inconsistencies — and target technology constraints/capabilities
+Traceability: Alta: design model ? individual/ontological rule ? Knowledge Graph ? query/mapping ? concrete DBMS policy
+Explainability: High at the rule level: concepts, axioms, relationships, and transformations are explicit and inspectable; does not depend on a black box model"
+H094,Sharma2025,C,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,IoT and multicloud applications with AI data flows,Compliance and Security Automation within DevSecOps,"IoT data flows, operational events, HIPAA, GDPR and ISO 27001 rules",Compliance deviation alerts and policy adjustments,"System type: IoT and multicloud applications with AI data flows
+Architectural activity: Compliance and Security Automation within DevSecOps","Knowledge source: HIPAA/GDPR/ISO 2:7001 rules and ML services across multiple clouds
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Normative compliance rules and IoT/ML metrics
+Computational method: Orchestration of compliance in AWS/GCP/Azure with ML anomaly detection and policies
+Input: IoT data flows, operational events, HIPAA, GDPR and ISO 27001 rules
+Output: Compliance deviation alerts and policy adjustments","Security property or objective: Detection of threats, vulnerabilities and controls in pipelines
+Threat or vulnerability: Regulatory non-compliance and poor configurations
+Verification mechanism: Compliance rule monitoring; does not constitute a standalone demonstration of code security
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Experimental evaluation reported in multi-cloud IoT flow scenarios
+Metrics: Reports reductions without complete verified quantities in the summary.
+Main results: Multicloud IoT compliance and anomaly monitoring
+Refinement mechanism: Dynamic security policy adjustment; software re-verification not demonstrated
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H010,Sabaliauskaite2026,C,General software architecture and development,Requirements engineering and analysis,Yes,Dual-use AI system for detecting espionage or unauthorized photography,Security/compliance requirements specification and mapping to components and system architecture decisions. Does not generate a complete architecture,"Civil and defense regulations, deployment context, lifecycle phase and system components or features","Structured regulatory requirements, civil and defense modules, a knowledge graph, crosswalk matrices, SPARQL queries and traceable requirements and subrequirements","System type: Dual-use AI system for detecting espionage or unauthorized photography
+Architectural activity: Security/compliance requirements specification and mapping to components and system architecture decisions. Does not generate a complete architecture","Knowledge source: Regulations, legislation, policies, and standards: GDPR, NIS2, AI Act, national legislation, NATO Information Assurance Policy, NATO Security Policy, NATO Cyber Defence Policy, and others
+Knowledge type: Regulatory/normative; legal obligations; privacy requirements; cybersecurity requirements; security controls; accreditation requirements
+Knowledge representation: Ontology + Knowledge Graph RDF/Turtle + classes, properties, instances, hierarchies, semantic relationships, and constraints
+Computational method: Ontology-Based Requirements Engineering; semantic reasoning; SPARQL queries; domain analysis; semantic validation; hierarchical requirement decomposition
+Input: Civil and defense regulations, deployment context, lifecycle phase and system components or features
+Output: Structured regulatory requirements, civil and defense modules, a knowledge graph, crosswalk matrices, SPARQL queries and traceable requirements and subrequirements","Security property or objective: Privacy, confidentiality, access control, encryption, cybersecurity, robustness, accountability, traceability, logging, incident management and security by design
+Threat or vulnerability: Unauthorized access; unauthorized information capture; information leakage/exposure; technical vulnerabilities; data breaches; regulatory non-compliance
+Verification mechanism: Structural validation via SPARQL, typing, domain, life cycle phase associations, and regulatory provenance; semantic reasoning. SHACL appears as an automation/validation mechanism that requires deeper exploration
+Criteria or rules checked: Correct requirement classification; appliesToDomain; lifecycle associations; derivedFrom; privacy/security category; regulatory reference presence; structural consistency and completeness
+Evaluation design: Case study applied to a civil/military espionage detection system + validation queries and domain comparisons
+Metrics: No standard metrics such as Precision/Recall/F1 are presented. Evaluation is primarily based on structural completeness, query results, traceability, and cross-domain comparison capability
+Main results: The framework enables integration of civil and defense obligations, organizing them by domain/phase/category, tracking requirements to regulations and components, detecting domain discrepancies, and producing reusable information for compliance planning
+Refinement mechanism: Yes, at ontology/requirements level: query results allow correction of missing or malformed values, addition of cross-references, and improvement of requirement decomposition
+Feedback type: Iterative based on validation: SPARQL results ? identification of incompletenesses/inconsistencies ? correction/refinement of the ontology ? new validation
+Traceability: Alta: regulation/article ? requirement ? domain ? phase ? category ? system component/decision
+Explainability: High at the semantic/regulatory level: requirements retain identifier, normative source, article, legal basis, domain, and category"
+H090,Schneider2026Automatic,F,Microservice architectures and migration,"Testing, verification, and evaluation",Yes,Microservice architecture models and data flow diagrams,Architectural security rule verification,Data flow models extracted from microservices and source artifacts,"Rule results, stepwise evidence and traceability links to code","System type: Microservice architecture models and data flow diagrams
+Architectural activity: Architectural security rule verification","Knowledge source: 25 encoded architectural security rules and data flow models
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: 25 best practice rules and model queries
+Computational method: MicroCertiSec: data model queries with explainable verdicts and source code tracing
+Input: Data flow models extracted from microservices and source artifacts
+Output: Rule results, stepwise evidence and traceability links to code","Security property or objective: Conformance to architectural security rules and traceability of verdicts
+Threat or vulnerability: Non-compliance with security tactics, rules, and architectural controls
+Verification mechanism: Automated verification of models; experimentally validated verdicts
+Criteria or rules checked: Security Rules Library of 25 Rules; also supports custom rules
+Evaluation design: 25 rules across 16 application flow diagrams; study with nine expert/academic participants
+Metrics: Precision 0.98; Recall 1.00; 9 Participants in Utility Evaluation
+Main results: Checking 25 rules in 16 microservice diagrams; precision 0.98 and recall 1.0
+Refinement mechanism: The tool verifies and explains; the article does not demonstrate automatic regeneration upon failure
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Yes: code ↔ model ↔ rule ↔ verdict and explanation
+Explainability: Yes: step-by-step comprehensible evidence of verdicts"
+H089,Shaked2025,C,General software architecture and development,Requirements engineering and analysis,Yes,Systems engineering and software security engineering,Security and system co-engineering through models,"System, security and vulnerability models",Enriched model and communication of vulnerabilities across roles,"System type: Systems engineering and software security engineering
+Architectural activity: Security and system co-engineering through models","Knowledge source: Threat models and knowledge between security engineering and systems
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Threat, vulnerability, and system component knowledge model
+Computational method: BridgeSec expands TRADES with vulnerability management concepts and representation
+Input: System, security and vulnerability models
+Output: Enriched model and communication of vulnerabilities across roles","Security property or objective: Security requirements and vulnerability management
+Threat or vulnerability: Design vulnerabilities and communication issues between security engineering and systems
+Verification mechanism: Vulnerability analysis/modeling; evaluate effective control tests separately
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Methodological Design and Illustrated Prototype
+Metrics: NR: do not attribute quantitative values without verifying evaluation
+Main results: Method for integration and communication between disciplines
+Refinement mechanism: Design changes with vulnerability information; automatic closure is not certified
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H013,Zoi2026,C,General software architecture and development,"Design, generation, and re-architecting",Yes,Consent management platform for systems processing personal data,Design of a Consent Management Software Architecture; Does Not Automatically Generate the Architecture,"Processing context and purpose, data flows, preferences, regulatory texts and consent queries","Consent forms, compliance assessments, explanations and audit and revocation records","System type: Consent management platform for systems processing personal data
+Architectural activity: Design of a Consent Management Software Architecture; Does Not Automatically Generate the Architecture","Knowledge source: Regulatory texts and legal updates (e.g., GDPR) retrieved via RAG; experts; user preferences and context
+Knowledge type: Regulatory, privacy, consent, compliance, and policies knowledge
+Knowledge representation: RAG/vectorial corpus + specialized prompts/models; blockchain records; XAI; does not currently use formal ontology as core
+Computational method: Specialized LLMs with expert routing; RAG; compliance evaluation; XAI; blockchain for auditing
+Input: Processing context and purpose, data flows, preferences, regulatory texts and consent queries
+Output: Consent forms, compliance assessments, explanations and audit and revocation records","Security property or objective: Privacy, traceability, auditability, consent integrity, revocability and compliance
+Threat or vulnerability: Regulatory non-compliance; misuse/abuse of consent; prompt injection considered in adversarial testing
+Verification mechanism: Compliance scoring against GDPR articles; independent verification; XAI; human-in-the-loop; blockchain hashing/revocation logging
+Criteria or rules checked: Form consistency and compliance; alignment with regulatory obligations; need for human review in sensitive decisions
+Evaluation design: 250 test cases + consent pilot for clinical trial with 20 engineers and lawyers
+Metrics: Consistency, conciseness, factual accuracy, fluency, relevance; time and effort; compliance score; latency
+Main results: Reduces manual effort and generates transparent and auditable compliance evaluations; promising results in the pilot
+Refinement mechanism: Partial: dynamic update of the regulatory corpus and regeneration of forms; human review; does not automatically refine the architecture
+Feedback type: Regulatory updates + compliance evaluations + human-in-the-loop
+Traceability: Alta: legal source requirement? generated content? evaluation? explanation? blockchain registration
+Explainability: High via XAI and RAG traceability/auditing"
+H095,Liu2025Detecting,F,Microservice architectures and migration,"Testing, verification, and evaluation",Yes,Web applications distributed across microservices,Cross-service vulnerability detection,"Java code, gateway configurations and interservice calls","Taint findings, entry points and propagation chains","System type: Web applications distributed across microservices
+Architectural activity: Cross-service vulnerability detection","Knowledge source: Gateway configuration and dependency graph between services
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Service dependency model, gateway/route knowledge
+Computational method: MScan: LLM for gateway interpretation + dependency graph + distance-guided taint analysis
+Input: Java code, gateway configurations and interservice calls
+Output: Taint findings, entry points and propagation chains","Security property or objective: Cross-service tainted data flows and vulnerabilities
+Threat or vulnerability: Taint-style vulnerabilities and malicious flows between services
+Verification mechanism: Context-sensitive taint analysis between services and finding verification
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Application over 25 open projects and 5 industrial
+Metrics: 59 high-risk 0-day vulnerabilities; 31 CVE identifiers issued
+Main results: MScan detected 59 high-risk vulnerabilities in 30 applications; 31 CVEs assigned
+Refinement mechanism: Responsible disclosure of vulnerabilities; no automated modification and new gate
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H096,Zdun2024Detection,F,Microservice architectures and migration,"Testing, verification, and evaluation",Yes,Microservice architectures and decomposition models,Compliance check with security tactics,"Decomposition models, architecture metrics and architectural decision recommendations",Conformance verdicts or predictions by detection strategy,"System type: Microservice architectures and decomposition models
+Architectural activity: Compliance check with security tactics","Knowledge source: Security architectural decisions (ADD) and encoded security tactics
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: ADD and tactical architectural recommendations
+Computational method: Metric-based detection and ordinal logistic regression predictor
+Input: Decomposition models, architecture metrics and architectural decision recommendations
+Output: Conformance verdicts or predictions by detection strategy","Security property or objective: Conformance to security tactics for access management and communication
+Threat or vulnerability: Non-compliance with access tactics, traffic control, and plain-text sensitive data
+Verification mechanism: Predictive compliance rules for tactics on models
+Criteria or rules checked: Four security ADDs in access controls, traffic, and sensitive data
+Evaluation design: 10 open-source microservice systems and 20 variants; comparison with experts
+Metrics: Low bias and predictive error, high correlation (according to article)
+Main results: Detection of 4 ADD compliance across 10 systems and 20 variants
+Refinement mechanism: Automated detection; post-repair integration not included
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H097,Madamanchi2025,C,APIs and middleware,"Integration, deployment, and DevSecOps",Yes,"Middleware, connected services and containerized deployments","DevSecOps Automation: Deployment, Vulnerability Analysis, Remediation, and Rollback","Code, middleware configurations, scan reports and CI/CD events","Deployments, remediation, rollback on failure and test results","System type: Middleware, connected services and containerized deployments
+Architectural activity: DevSecOps Automation: Deployment, Vulnerability Analysis, Remediation, and Rollback","Knowledge source: SAST/DAST scanners, OWASP, SonarQube, CI/CD rules
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Scanners, controls, and pipeline policy results
+Computational method: AD, VR, and RS phases, scanning tools, and Docker/Kubernetes/Ansible orchestration
+Input: Code, middleware configurations, scan reports and CI/CD events
+Output: Deployments, remediation, rollback on failure and test results","Security property or objective: Detection of threats, vulnerabilities and controls in pipelines
+Threat or vulnerability: Middleware vulnerabilities and incorrect deployments
+Verification mechanism: Vulnerability scanning in pipeline, along with remediation and rollback
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Deployment experiments and security validation according to results sections
+Metrics: Reported time/complexity reduction of 40%
+Main results: Middleware remediation and rollback pipeline; reduction in reported temporal complexity
+Refinement mechanism: Rollback in the event of failures; does not necessarily equate to changing rules and re-verifying architectural requirements
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H014,Hnaini2024,C,General software architecture and development,Requirements engineering and analysis,Yes,Web application for specifying and analyzing security requirements,Supports requirements that can feed architecture/design; does not generate architecture,System domain and initial security criterion,"Prioritized additional criteria, security mechanisms and additional requirements","System type: Web application for specifying and analyzing security requirements
+Architectural activity: Supports requirements that can feed architecture/design; does not generate architecture","Knowledge source: 44 articles used for knowledge acquisition; cybersecurity experts; domain guidelines/standards; SCORE ontology
+Knowledge type: 30 security criteria, mechanisms, domains, and relationships between criteria
+Knowledge representation: OWL 2.0 (SCORE) Ontology, Protégé; priority relationships; access via Apache Jena/SPARQL
+Computational method: Ontological reasoning/query; SPARQL; criterion and mechanism suggestions
+Input: System domain and initial security criterion
+Output: Prioritized additional criteria, security mechanisms and additional requirements","Security property or objective: Confidentiality, integrity, availability, accountability, privacy and other criteria
+Threat or vulnerability: General risks and threats; does not focus on specific vulnerabilities
+Verification mechanism: Ontology pre-validation by 9 experts; OWL/SPARQL queries and reasoning
+Criteria or rules checked: Ontology consensus, completeness, and correctness; Ensures/IsAppliedBy/Precedes/Provides relationships
+Evaluation design: Validation of ontology + illustrative banking example
+Metrics: Number of additional criteria/requirements; qualitative expert evaluation
+Main results: Expand requirement coverage; the example generates multiple additional requirements from an initial one
+Refinement mechanism: NR; no architectural refinement cycle
+Feedback type: System suggestions and ontology editing/extension
+Traceability: High within the ontology criterion?relationship?mechanism; not up to architectural decisions
+Explainability: High at the ontological level"
+H098,Yulianto2024,C,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,DevSecOps pipelines in a cryptoasset exchange organization,ML threat detection and responses within secure development,"8,000 monitoring events, including 15% security incidents","Threat classification and detection, and response decisions","System type: DevSecOps pipelines in a cryptoasset exchange organization
+Architectural activity: ML threat detection and responses within secure development","Knowledge source: CNN/LSTM/autoencoder models and security logs
+Knowledge type: Partial or operational data
+Knowledge representation: Security event logs, CNN/LSTM networks, and autoencoders
+Computational method: Threat detection framework with CNN, LSTM, and autoencoder
+Input: 8,000 monitoring events, including 15% security incidents
+Output: Threat classification and detection, and response decisions","Security property or objective: Detection of threats, vulnerabilities and controls in pipelines
+Threat or vulnerability: Security incidents and malicious patterns in logs
+Verification mechanism: ML malicious event detection; does not necessarily verify architectural controls
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Experiment involving cryptocurrency exchange and a set of 8,000 events
+Metrics: F1 mean 0.92; reported improvement in accuracy by 25% compared to rules
+Main results: 8,000 events; F1=0.92 and reported improvement in detection
+Refinement mechanism: Automated response; secure reintegration of code and unverified re-verification
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H052,Su2025,C,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Internet of Medical Things with multimodal data sources and a multimodal LLM,Design of Secure Data Management/Share Framework for IoMT and MLLM Grounding,"Medical queries and tasks, multimodal data, provider states and data freshness","Filtered RAG context, multimodal LLM results, and data-sharing contracts and incentives","System type: Internet of Medical Things with multimodal data sources and a multimodal LLM
+Architectural activity: Design of Secure Data Management/Share Framework for IoMT and MLLM Grounding","Knowledge source: Multimodal distributed health data; unimodal RAG results; provider freshness/quality information
+Knowledge type: Multimodal medical knowledge, data freshness, information quality, and sharing policies/incentives
+Knowledge representation: Multimodal RAG repositories + filtered retrieved results + cross-chain/hierarchical blockchain structure
+Computational method: Hybrid multimodal RAG + multimodal metrics + MLLM + Age of Information + contract theory + generative diffusion model
+Input: Medical queries and tasks, multimodal data, provider states and data freshness
+Output: Filtered RAG context, multimodal LLM results, and data-sharing contracts and incentives","Security property or objective: Confidentiality, integrity, privacy, availability and reduction of single points of failure
+Threat or vulnerability: Data breaches/incorrect use of health data, centralization, obsolete data, and inaccurate MLLM results
+Verification mechanism: Retrieval/MLLM quality evaluation, Responsible AI metrics, and contractual mechanism simulation/comparison
+Criteria or rules checked: Result semantics quality, freshness AoI, exchange security, and participant utility/incentives
+Evaluation design: Comparative experiments and simulations
+Metrics: Semantic similarity/quality metrics, Responsible AI metrics, AoI, utility/social welfare, and contract performance
+Main results: Hybrid RAG improves output quality, and the generative contract mechanism reports a performance improvement of ~20.35% compared to DRL schemes
+Refinement mechanism: Partial: multimodal filtering refines evidence before generation; AoI and incentives favor updates with fresher data
+Feedback type: Data quality/freshness and contractual utility influence selection and subsequent sharing
+Traceability: High/Partial: source/modality?retrieval?filter?MLLM; blockchain provides exchange record
+Explainability: Partial: metrics and logs are explicit; MLLM/diffusion remain complex models"
+H099,Somayajula2025,C,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Multicloud enterprise software and services,"DevSecOps with LLM for telemetry, compliance, and response","Logs, traces and security alerts from AWS, Azure and GCP","Recommendations, remediation actions and compliance alerts","System type: Multicloud enterprise software and services
+Architectural activity: DevSecOps with LLM for telemetry, compliance, and response","Knowledge source: LLM more analytical Big Data on logs and telemetry
+Knowledge type: Partial or operational data
+Knowledge representation: Telemetry, big data analytics, and policies
+Computational method: LLM for contextual correlation + stream analytics and multicloud orchestration
+Input: Logs, traces and security alerts from AWS, Azure and GCP
+Output: Recommendations, remediation actions and compliance alerts","Security property or objective: Detection of threats, vulnerabilities and controls in pipelines
+Threat or vulnerability: Dynamic threats and multi-cloud compliance deviations
+Verification mechanism: Threat detection and adaptive enforcement; unverified architectural verification
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Experimental evaluation of multicloud workflows/adaptations reported
+Metrics: Reported improvement of 18% in detection and reduction of 27% in remediation latency
+Main results: Reported improvements in multi-cloud detection and remediation
+Refinement mechanism: Adaptive remediation described; no requirement-traceability-gate-reverification proof
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H017,Ghazal2020,C,General software architecture and development,"Design, generation, and re-architecting",Yes,Multi-agent access control framework,Multi-domain access security architecture; no software architecture generation,"Unstructured policies, user and task profiles, SOC roles and context","Unified semantic roles, role assignments, access decisions and permissions","System type: Multi-agent access control framework
+Architectural activity: Multi-domain access security architecture; no software architecture generation","Knowledge source: Standard Occupational Classification (SOC); organizational policies; unstructured text; WordNet; RBAC knowledge
+Knowledge type: Semantic roles, tasks, users, permissions, actions, objects, and access policies
+Knowledge representation: Core I-RBAC ontology + learned organizational ontology + formal RBAC model
+Computational method: Intelligent agents; WordNet; BiLSTM for ontology population; ontological matching and dynamic role assignment
+Input: Unstructured policies, user and task profiles, SOC roles and context
+Output: Unified semantic roles, role assignments, access decisions and permissions","Security property or objective: Authorization, access control, least privilege and protection against unauthorized modification or access
+Threat or vulnerability: Unauthorized access and modification
+Verification mechanism: Policies/roles evaluation and dynamic enforcement; performance validation of assignments and queries
+Criteria or rules checked: User-role-task-permission-action-object rules; activation/deactivation dependent on task
+Evaluation design: Scalability/runtime deployment experiments
+Metrics: Runtime; complexity O(n); time with permission assignments and concurrent queries
+Main results: Linear runtime even with a large number of assignments; framework supports dynamic semantic roles
+Refinement mechanism: Partial: organizational ontology can be updated and roles reassigned dynamically; no architectural refinement
+Feedback type: Policy/context changes update active states and roles
+Traceability: High for policy?role?task?permission?decision
+Explainability: High/Partial: explicit rules and ontologies; BiLSTM introduces a less transparent component"
+H019,Hosseini2025,C,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Automation and industrial control systems,Validation of ICS designs against security requirements; security decision support,"Ontology of system architecture and IEC 62443 requirements, and a natural-language question","Grounded natural-language answer, validation of applicable requirements and compliance documentation","System type: Automation and industrial control systems
+Architectural activity: Validation of ICS designs against security requirements; security decision support","Knowledge source: IEC 62443-3-3; formal ontology of ICS architecture and security requirements; domain experts
+Knowledge type: ICS Architecture, security requirements, security levels, controls, permissions, channels, roles, firewalls, authentication
+Knowledge representation: OWL Ontology + RDF Knowledge Graph + classes/instances/relationships + sentence templates
+Computational method: LLM + KG; zero-shot class selection; closeness centrality; SPARQL retrieval; triple-to-text templates; cosine similarity
+Input: Ontology of system architecture and IEC 62443 requirements, and a natural-language question
+Output: Grounded natural-language answer, validation of applicable requirements and compliance documentation","Security property or objective: IEC 62443 compliance, authentication, authorization, segmentation, confidentiality, integrity and security level
+Threat or vulnerability: Non-compliance with requirements; insecure design; risks from poor decisions/hallucinations
+Verification mechanism: Q&A grounded in knowledge graphs; comparison with expert responses; baseline SPARQL; cross-check of the LLM with KG
+Criteria or rules checked: IEC 6243-3-3 applicable design requirements; factual and semantic consistency; architecture-requirement alignment
+Evaluation design: 30 expert questions with answers + two scenarios + usability study with 5 users
+Metrics: Accuracy 90% (closed/MC); factual consistency 79%; semantic similarity : 84%; exact phrasing 32%; length similarity 69%; usability
+Main results: The framework automates security analysis and compliance; users report 83% higher ease and 78% more significant responses than SPARQL
+Refinement mechanism: Partial: changing requirements and iterative architecture can be reevaluated; does not implement automatic design repair
+Feedback type: Grounded results and validation can guide architect changes
+Traceability: Alta: IEC requirement? KG entity? architectural element? response/evidence
+Explainability: High: KG as factual foundation; reproducible responses and traceable reasons"
+H021,MarianPasca2025,F,APIs and middleware,"Testing, verification, and evaluation",Yes,Monolithic and microservice APIs and web services,Dynamic API verification; non-architectural generation,"API or OpenAPI specification, retrieved context, prior tests and errors",Refined Karate DSL tests and execution results,"System type: Monolithic and microservice APIs and web services
+Architectural activity: Dynamic API verification; non-architectural generation","Knowledge source: OWASP API Security/BOLA; OpenAPI/API fragments; test history and errors in vector database
+Knowledge type: Endpoint knowledge, authentication/authorization, BOLA patterns, and historical results
+Knowledge representation: Vector database + RAG context; OAS fragments; test history/errors
+Computational method: LLMs + RAG + Karate DSL generation + syntax/compatibility verifier + iterative execution and refinement
+Input: API or OpenAPI specification, retrieved context, prior tests and errors
+Output: Refined Karate DSL tests and execution results","Security property or objective: Correct object-level authorization and API resilience and security
+Threat or vulnerability: Broken Object Level Authorization (BOLA)
+Verification mechanism: Security test execution; syntax/compatibility verifier; Karate results; refinement after errors
+Criteria or rules checked: Karate Syntax; authentication; assertions; specific coverage of BOLA; compatibility/interoperability
+Evaluation design: Experiments in 3 vulnerable APIs + 15 production APIs; multiple LLMs/CPU-GPU
+Metrics: Accuracy, Complexity, Interoperability; time; tokens; GPU speedup; refinement evaluation
+Main results: Llama 3 8B: Accuracy ?3.1–3.4, Interoperability ?3.7–4.3; GPU 20–25x faster; refinement improves quality
+Refinement mechanism: Yes: loop generate?verify?execute?extract errors?update vector DB?regenerate until error-free or maximum n
+Feedback type: Execution errors and metrics update context for the next iteration
+Traceability: High in the test pipeline: API fragment?context?test?result/error?new iteration
+Explainability: Partial: context and rules are visible, but LLM generation is not fully explainable"
+H025,Chaplia2025,C,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Local RAG and LLM microservice on Apple Silicon,Design and Implementation of Privacy-Oriented Microservices Architecture,Private documents and user queries,Locally generated contextual answers,"System type: Local RAG and LLM microservice on Apple Silicon
+Architectural activity: Design and Implementation of Privacy-Oriented Microservices Architecture","Knowledge source: Privately retrieved documents via RAG; local context; knowledge contained in documents
+Knowledge type: Private document knowledge for LLM grounding
+Knowledge representation: Embeddings/vector store ChromaDB + RAG; encrypted local storage
+Computational method: Pipeline RAG + LLaMA 3.2 1B/MLX-LM; local microservice
+Input: Private documents and user queries
+Output: Locally generated contextual answers","Security property or objective: Confidentiality, privacy, availability and data isolation
+Threat or vulnerability: Data exposure to cloud; data leakage; storage/inference external risks
+Verification mechanism: Performance/resource tests and local confinement; no formal security verification
+Criteria or rules checked: Data remains local/ciphered; capacity under load; no formal security rules
+Evaluation design: Ingestion, inference, memory, latency, and local load evaluation
+Metrics: Ingestion/response time; token throughput; CPU/memory; availability
+Main results: Viable to execute private local RAG; ?1.6 GB peak memory during inference and stable performance; avoids external exposure by design
+Refinement mechanism: NR; no security refinement cycle
+Feedback type: RAG updates document context, not verification feedback
+Traceability: Partial: query?document retrieved?response; no traceable security controls
+Explainability: Partial: documentary grounding; no formal explanation"
+H027,Sheng2026,F,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,"Educational system with seven microservices, an API gateway, Consul, Docker and multi-tier storage",Design and Implementation of Microservices Architecture with Security and Privacy Mechanisms,"Learning profiles and data, knowledge graph, system requirements, roles and access attributes","Personalized pathways, assessments, deployed services, and security and privacy controls","System type: Educational system with seven microservices, an API gateway, Consul, Docker and multi-tier storage
+Architectural activity: Design and Implementation of Microservices Architecture with Security and Privacy Mechanisms","Knowledge source: Functional/non-functional requirements; system threat model; OWASP Top 10; role/attribute policies; educational knowledge graph
+Knowledge type: Educational and learning knowledge; security/privacy requirements; access policies and web threats
+Knowledge representation: Knowledge graph for learning paths; RBAC/ABAC rules; cryptographic and privacy controls; no unified security KB exists
+Computational method: Microservices + collaborative filtering + knowledge graph traversal + deep learning; OAuth 2.0/JWT, AES-256, differential privacy, RBAC/ABAC; OWASP penetration testing
+Input: Learning profiles and data, knowledge graph, system requirements, roles and access attributes
+Output: Personalized pathways, assessments, deployed services, and security and privacy controls","Security property or objective: Confidentiality, privacy, authentication, authorization, availability and data integrity
+Threat or vulnerability: SQL injection, XSS, CSRF; risk of re-identification and unauthorized access
+Verification mechanism: Penetration testing with OWASP Top 1: functional tests, integration, availability, monitoring, and anomalies
+Criteria or rules checked: Protection against SQLi/XSS/CSRF; token/permission validity; data isolation; availability and performance objectives
+Evaluation design: Experimental evaluation of system + security testing + six-month controlled educational experiment
+Metrics: Recommendation accuracy; expert consistency; availability; response time; throughput; SUS; defect density; educational results; privacy metrics
+Main results: Architecture achieved 99.95% availability; recommendation 87.3%; 82.6% consistency with experts; SUS 78.5; tests report protection against SQLi/XSS/CSRF; significant educational improvements
+Refinement mechanism: Partial operational: CI/CD, monitoring, alerts, and defect correction; no architecture refinement guided by security findings
+Feedback type: Monitoring/anomalies and defects feed operations and maintenance; quarterly feedback proposed
+Traceability: Partial: requirements/controls can be traced to modules and policies, but no formal traceability chain is described
+Explainability: Partial: RBAC/ABAC rules are explicit; educational KG does not explain security decisions"
+H075,VergaraVargas2024,C,General software architecture and development,"Testing, verification, and evaluation",Yes,"Component-and-connector software architectures, with Apache Airflow as the case study",Design security verification and architectural decision/refinement support,Architecture description in Sarch and a CIA property to check,"Guarantee verdict, weaknesses and vulnerabilities, and suggested countermeasures, tactics and patterns","System type: Component-and-connector software architectures, with Apache Airflow as the case study
+Architectural activity: Design security verification and architectural decision/refinement support","Knowledge source: NVD/NIST; MITRE CWE and CAPEC; CVE; architecture, tactics, and patterns literature
+Knowledge type: Risks, threats, weaknesses, attacks, countermeasures, CIA properties, tactics, and architectural patterns
+Knowledge representation: Sarch architecture model + Sarch-Knows knowledge graph in Neo4j; nodes/relationships and Cypher queries
+Computational method: Cypher queries and six-step checker on architecture + KG; pattern/tactic conformance
+Input: Architecture description in Sarch and a CIA property to check
+Output: Guarantee verdict, weaknesses and vulnerabilities, and suggested countermeasures, tactics and patterns","Security property or objective: Confidentiality, integrity, availability and security by design
+Threat or vulnerability: CVE/CWE/CAPEC; improper authentication, missing authorization, excessive privileges, and other architectural weaknesses
+Verification mechanism: Identify elements? Consult weaknesses? Analyze context? Retrieve tactics? Verify pattern/countermeasure presence? Report
+Criteria or rules checked: If the context implements a pattern that materializes the recommended tactic/countermovement for the weakness and CIA property
+Evaluation design: Case Study on Officially Reported Real Vulnerability
+Metrics: Qualitative validation/vulnerability correspondence; does not report statistical classification metrics
+Main results: Identifies officially reported vulnerabilities and additionally highlights potential weaknesses; produces evidence of presence/absence of countermeasures
+Refinement mechanism: Partial: reported tactics/patterns guide design modifications; repair does not apply automatically
+Feedback type: Checker?architect?application tactic/pattern?possible new verification results
+Traceability: Alta: knowledge source NVD/MITRE?weakness/attack?architectural element?tactic/pattern?verdict
+Explainability: Alta: subgraphs, relationships, and rules/patterns justify each finding"
+H100,Casola2024Secure,F,Microservice architectures and migration,"Testing, verification, and evaluation",Yes,Secure development of a containerized microservice application,Threat modeling and security test plan generation,"Application model, threat inventory and planned controls",Selected countermeasures and targeted test plans,"System type: Secure development of a containerized microservice application
+Architectural activity: Threat modeling and security test plan generation","Knowledge source: Threat model, countermeasures, and security test plans
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Threat model, countermeasures, and existing threats
+Computational method: Model-driven SecDevOps methodology; threat-oriented security testing, static/dynamic verification
+Input: Application model, threat inventory and planned controls
+Output: Selected countermeasures and targeted test plans","Security property or objective: Threat-driven security testing
+Threat or vulnerability: Containerized application threats and web vulnerabilities
+Verification mechanism: Security-specific mitigation verification via static analysis and targeted security testing
+Criteria or rules checked: Selected mitigations according to threats derived from the model
+Evaluation design: Guided Case in Microservices and Vulnerable Web Application for Threat/Testing
+Metrics: Vulnerability identification results and plan coverage; consult tables in the article
+Main results: Model-driven methodology with system-oriented security testing and microservices case studies
+Refinement mechanism: Design/test iteration proposed; automation level of the repair cycle requires additional evidence
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H028,Jung2023,C,General software architecture and development,Requirements engineering and analysis,Yes,Software systems and organizations exposed to advanced persistent threats,Security requirements elicitation/recommendation that can inform design; does not directly generate architecture,APT attack scenario structured using an attack template and a CB-PDO case base,"Similar cases, attack analysis, recommended or revised security requirements, and a new case retained in the ontology","System type: Software systems and organizations exposed to advanced persistent threats
+Architectural activity: Security requirements elicitation/recommendation that can inform design; does not directly generate architecture","Knowledge source: MITRE ATT&CK; CAPEC; CWE; CVE; Security Technical Implementation Guide (ST.IG); historical APT cases; security experts
+Knowledge type: Attack groups/tactics/techniques/patterns; vulnerabilities/weaknesses; assets/risk; CIA objectives; security requirements; domains and cases
+Knowledge representation: Case-Based Problem Domain Ontology (CB-PDO) Implemented in Protégé; Classes/Instances/Relations + Case Base + Utilization Value
+Computational method: Case-Based Reasoning (Retrieve-Reuse-Revise-Retain); Jaccard Similarity + Similarity Rules/Weights; Scenario Analysis; Goal/Risk Reasoning
+Input: APT attack scenario structured using an attack template and a CB-PDO case base
+Output: Similar cases, attack analysis, recommended or revised security requirements, and a new case retained in the ontology","Security property or objective: Confidentiality, integrity, availability, APT prevention and asset protection
+Threat or vulnerability: APT, MITRE techniques and tactics; CAPEC; CVE; CWE; unauthorized access, exposure/modification/destruction
+Verification mechanism: Expert Validation Case Retrieval/Reuse/Revision; Case Study; Expert-Based Survey Based on ISO 9126
+Criteria or rules checked: Similarity between cases; rules of tactical/platform correspondence; suitability of reused requirements; correctness before case retention
+Evaluation design: Case Study + Verification/Validation by 3 Security Experts
+Metrics: Jaccard/weighted similarity; 25-item questionnaire scale 0–10; process averages/quality
+Main results: Weighting retrieves cases more coherent with APT characteristics; experts particularly value reliability/usability/coexistence; case retention enables cumulative learning
+Refinement mechanism: Yes: reusability? Difference analysis? Requirements review? Expert validation? Retention of solved problem as new case
+Feedback type: Expert judgment and differences between new/recovered cases modify requirements; future utilization updates case value and enables KB maintenance
+Traceability: Alta: scenario?elements ATT&CK/CAPEC/CVE/CWE?similar case?requirement?review?retained case
+Explainability: Alta: ontological relationships, retrieved cases, differences, and reasons for reusability/review are inspectable"
+H101,Zhao2024,C,General software architecture and development,"Testing, verification, and evaluation",Yes,JavaScript code in web applications,Detection of fingerprinting behaviors via data flow,JavaScript scripts and browser attribute values,Classification and detection of fingerprinting behavior,"System type: JavaScript code in web applications
+Architectural activity: Detection of fingerprinting behaviors via data flow","Knowledge source: Data flow patterns in JavaScript scripts and static analysis
+Knowledge type: Partial or operational data
+Knowledge representation: Browser API Characteristics and JavaScript Flow Relationships
+Computational method: FProbe: context-sensitive static analysis and browser attribute inspection
+Input: JavaScript scripts and browser attribute values
+Output: Classification and detection of fingerprinting behavior","Security property or objective: Privacy protection against browser fingerprinting
+Threat or vulnerability: Unauthorized tracking via browser fingerprints
+Verification mechanism: Static data flow analysis and empirical detection evaluations
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: 4,296 fingerprinting scripts and 2,335,317 JavaScript scripts across 988,220 sites
+Metrics: F-measure 97.81% and 96.31% according to experimental sets
+Main results: FProbe identifies fingerprinting in code and compares F-measure
+Refinement mechanism: Tracking detection; does not generate code repairs and new verification
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H011,Kim2020,C,General software architecture and development,Requirements engineering and analysis,Yes,"Sociotechnical systems, illustrated by a software development company and an attack scenario","Architectural information analysis as input to identify assets, platforms, and controls. Does not generate or automatically transform a software architecture","System and enterprise architecture, assets, stakeholders, platform, threats, vulnerabilities, existing controls and standard security sources","Recommended security requirements, countermeasures, SPIC diagram, structured requirements template and domain-specific PDO","System type: Sociotechnical systems, illustrated by a software development company and an attack scenario
+Architectural activity: Architectural information analysis as input to identify assets, platforms, and controls. Does not generate or automatically transform a software architecture","Knowledge source: Subject Matter Experts; Common Criteria; ISMS; legislation; CWE; CVE; CAPEC; CPE; threat reports; enterprise architecture; system architecture; platform information; asset classification; risk models
+Knowledge type: General security knowledge + domain-specific knowledge: assets, threats, vulnerabilities, risks, stakeholders, security goals, malicious goals, attack vectors, countermeasures, and security requirements
+Knowledge representation: Problem Domain Ontology (PDO) formed by General Purpose Knowledge Base (GPK) + Domain Specific Knowledge Base (DSK); concept hierarchies, ontological relationships, instances, and databases
+Computational method: Ontology-based reasoning; SPARQL queries; goal-oriented modeling; threat analysis using i*/Attack Goal Based Model; rule-based risk evaluation; countermeasure retrieval/recommendation
+Input: System and enterprise architecture, assets, stakeholders, platform, threats, vulnerabilities, existing controls and standard security sources
+Output: Recommended security requirements, countermeasures, SPIC diagram, structured requirements template and domain-specific PDO","Security property or objective: Confidentiality, integrity, availability and asset-specific security objectives
+Threat or vulnerability: APT threats; log attacks; vulnerabilities and weaknesses represented by CVE/CWE; attack patterns via CAPEC; weak configurations
+Verification mechanism: Knowledge-guided risk evaluation; comparison between required controls and operational controls; analytical validation via case study and comparison with existing methodologies
+Criteria or rules checked: Existence of risk; security required by active; availability/absence/weakness of control; CIA versus Exposure/Modification/Destruction; potential loss and risk probability
+Evaluation design: Case Study + Analytical Validation via General/Specific Propositions + Comparison with Other Security Requirements Methodologies
+Metrics: Number of security representations; number/diversity of knowledge sources; degree of automation of activities. Does not report Precision, Recall, F1, or statistical performance evaluation
+Main results: Integrates more types of knowledge and security elements than several compared methods; enables domain-specific knowledge construction and automates part of risk analysis, countermeasure recommendations, and requirement specification
+Refinement mechanism: Partial at the KB level. GPK, DSK, and PDO can be maintained and expanded with new knowledge; no automatic verification ? modification cycle ? new verification
+Feedback type: Manual/expert updates of GPK and DSK; incorporation of new threat, vulnerability, architecture, and control information
+Traceability: Alta: knowledge source ? concept PDO ? asset/threat/vulnerability ? risk ? countermeasure ? security requirement
+Explainability: High at the knowledge/rules level, because recommendations can be traced via explicit concepts, relationships, risks, and countermeasures"
+H103,Genfer2025Understanding,F,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Microservice APIs and annotated software models,Supports understanding security tactics from models,Code and models from two reference systems and tasks for analyzing tactics,Annotated decomposition models and measurements of security understanding,"System type: Microservice APIs and annotated software models
+Architectural activity: Supports understanding security tactics from models","Knowledge source: Software decomposition models annotated with tactics and metrics
+Knowledge type: Explicit knowledge / documentation / metrics or models
+Knowledge representation: Decomposition models with security annotations, metrics
+Computational method: Semi-automatic component diagram generation and security annotations
+Input: Code and models from two reference systems and tasks for analyzing tactics
+Output: Annotated decomposition models and measurements of security understanding","Security property or objective: Conformance to security tactics for access management and communication
+Threat or vulnerability: Risk of misinterpreting security tactics and recommendations
+Verification mechanism: Measures human understanding of tactics; does not demonstrate the absence of vulnerabilities by itself.
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Controlled experiment with students and experts on two microservices systems
+Metrics: 60 students and 10 experts; answer correction and resolution time
+Main results: Controlled experiment: 60 students and 10 experts evaluated tactic comprehension
+Refinement mechanism: Does not implement post-failure automatic modification of a security rule
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H038,Awadid2025,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Intelligent transportation systems and transportation software and cyber-physical systems,Decision Support and ITS Architecture Development,Designer query and knowledge base of reference architectures,Relevant documents and diagrams and varying levels of architectural design assistance,"System type: Intelligent transportation systems and transportation software and cyber-physical systems
+Architectural activity: Decision Support and ITS Architecture Development","Knowledge source: Established and validated ITS reference architectures; domain documents/diagrams
+Knowledge type: Patterns, components, services, interfaces, and architectural constraints ITS
+Knowledge representation: Documents with metadata, chunks/embeddings, and VLM-described diagrams; structured filters
+Computational method: RAG with retrieval-by-filtering; metadata extraction via LLM; 8 open-source LLMs; Ollama; 4-bit quantization
+Input: Designer query and knowledge base of reference architectures
+Output: Relevant documents and diagrams and varying levels of architectural design assistance","Security property or objective: Reliability of assistance and transportation safety. Cybersecurity was not directly evaluated.
+Threat or vulnerability: Hallucinations and retrieval of irrelevant references that may lead to incorrect decisions
+Verification mechanism: Metadata extraction/retrieval evaluation; repeated 30 times; comparison with expert query ground truth
+Criteria or rules checked: Accuracy, precision, recall, F1, AUC, and search relevance
+Evaluation design: Experimental evaluation of 8 small LLMs on 7 real expert-suggested queries
+Metrics: Accuracy, precision, recall, F1, ROC-AUC; filter-based retrieval performance
+Main results: Mistral Small 3 achieves the best overall performance; the method filters the knowledge base based on extracted metadata and reduces irrelevant context
+Refinement mechanism: Partial: filters/metadata enable dynamic adjustment of retrieval; no automatic architecture correction loop
+Feedback type: Expert retrieval and query evaluation results
+Traceability: Alta: query?metadata/filter?document?reference architecture
+Explainability: High/Partial: filter and retrieved document are inspectable"
+H039,Mohammed2022,T,General software architecture and development,Requirements engineering and analysis,Yes,Goal-oriented GRL models,Requirements model verification; transferable prerequisite to architectural verification,GRL model and evaluation strategy,Detected cycles and circular dependencies,"System type: Goal-oriented GRL models
+Architectural activity: Requirements model verification; transferable prerequisite to architectural verification","Knowledge source: Formal definition of the circular dependency smell; GRL model structure
+Knowledge type: Rules/quality patterns and cyclic dependencies
+Knowledge representation: Graph/objective and propagation constraint model
+Computational method: Simulated annealing with pruning and pairing
+Input: GRL model and evaluation strategy
+Output: Detected cycles and circular dependencies","Security property or objective: Model quality and consistency without a specific security objective
+Threat or vulnerability: Circular dependency bad smell affecting propagation/satisfaction analysis
+Verification mechanism: Automatic cycle detection using SA and variants
+Criteria or rules checked: Existence of circular dependency and coverage of real cycles
+Evaluation design: Empirical study with synthetic models and a real case
+Metrics: Recall, computation time, and iterations
+Main results: SA with pruning+pairing is the most effective variant; pruning and pairing improve accuracy/recall and time
+Refinement mechanism: No repair is implemented; detection identifies opportunities for correction
+Feedback type: Manual model review detector findings
+Traceability: High at the element/link level involved in the cycle
+Explainability: Alta: the smell and the cycle are explicit"
+H006,Hadjichristofi2026,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Software applications explicitly including microservice architecture,Architecture synthesis and evaluation,"Textual functional and nonfunctional requirements or an SRS, requested architectural pattern and optional architectural context retrieved with RAG",UML architecture diagrams in PlantUML and structural metrics calculated by the LLMs,"System type: Software applications explicitly including microservice architecture
+Architectural activity: Architecture synthesis and evaluation","Knowledge source: FR/NFR and SRS requirements; architectural materials from academic books and curated web sources used via RAG
+Knowledge type: Requirements knowledge, architectural patterns, design principles, and microservice rules
+Knowledge representation: Structured text, SRS documents, semantic chunks, embeddings/vector store, and RAG-retrieved architectural materials
+Computational method: Multi-LLM generation; RAG implemented with LangChain, Chroma, embeddings, and top-k retrieval; Diagram-as-Code generation
+Input: Textual functional and nonfunctional requirements or an SRS, requested architectural pattern and optional architectural context retrieved with RAG
+Output: UML architecture diagrams in PlantUML and structural metrics calculated by the LLMs","Security property or objective: No specific security property evaluated
+Threat or vulnerability: Does not apply
+Verification mechanism: Independent evaluation by four experts and manual/extrinsic calculation of structural metrics for comparison with LLM-generated metrics
+Criteria or rules checked: Pattern adherence, correct relationships, cohesion/coupling, requirement coverage; for microservices: bounded contexts, deployment independence, cohesion, data property, consistency, communication, and non-functional requirements
+Evaluation design: Controlled experimental study in two phases: DCC for client-server, 3-tier, and MVC; MyCharts for microservices; model, requirement format, and RAG comparison
+Metrics: Qualitative scale 0--5; inter-evaluator reliability; Statelessness Index (SI), Data Ownership Coverage (DOC), Service Transaction Share (SST), Service Interface Complexity (SIC), Afferent Service Coupling (AIS), and Efferent Service Couability (ADS)
+Main results: LLMs generate simple patterns adequately, but quality decreases with complexity. Larger models maintain structure better. Requirement representation influences results. RAG often improves local models, especially with semantic chunks and pattern-specific sources, though the effect is not uniform.
+Refinement mechanism: Not implemented. The study uses single-execution generation without iterative refinement or post-correction
+Feedback type: Does not apply during generation; evaluation occurs afterward and does not feed back to the LLM
+Traceability: Partial; requirements, configuration, prompt, RAG material, and generated artifacts are preserved and published for reproducibility
+Explainability: Partial; the generated architecture is inspectable via PlantUML, but no explicit explanation of architectural decisions is provided"
+H041,Hu2024,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Enterprise microservice network,Operational monitoring and configuration/resource optimization for microservices,"Real-time and historical data, logs, CPU and memory metrics, and events","Failure predictions, alerts, diagnoses and allocation and maintenance recommendations","System type: Enterprise microservice network
+Architectural activity: Operational monitoring and configuration/resource optimization for microservices","Knowledge source: Logs, metrics, user activities, sensors, failure history, and maintenance records
+Knowledge type: Operational state, service-error relationships, failure patterns, configuration, and maintenance
+Knowledge representation: Database knowledge graph with component entities/relations, errors, and states
+Computational method: NLP/NER + LSTM + BERT/GPT-3 + knowledge graph analysis and time series
+Input: Real-time and historical data, logs, CPU and memory metrics, and events
+Output: Failure predictions, alerts, diagnoses and allocation and maintenance recommendations","Security property or objective: Availability, reliability and operational continuity, with authentication and SSL as contextual controls
+Threat or vulnerability: Failures, anomalies, bottlenecks, and resource degradation
+Verification mechanism: Anomaly prediction/evaluation and accuracy comparison of techniques
+Criteria or rules checked: Extraction/prediction accuracy, early warning, load prediction, and failure prevention accuracy
+Evaluation design: Experimental/simulated demonstration with monitoring metrics
+Metrics: NLP accuracy 85.49%; LSTM 95.67%; BERT 97.85%; fault prediction 88.74%; load prediction 92.38%; early warning 72 h
+Main results: The integrated knowledge graph with NLP/time series improves predictive monitoring, resource allocation, and failure prevention.
+Refinement mechanism: Partial: predictions/recommendations enable reconfiguration, maintenance, and dynamic resource allocation
+Feedback type: Operations and maintenance data feed the KG/models
+Traceability: High/Partial: entities and relations enable connection of error-component-state-action
+Explainability: Partial: KG is interpretable, neural models are less explainable"
+H043,Xu2025,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Complex RAG and generative AI systems,Explicit selection and design of RAG components,"Scenario requirements, quality attributes, and data and knowledge sources",RAG architecture and configuration with justified design decisions,"System type: Complex RAG and generative AI systems
+Architectural activity: Explicit selection and design of RAG components","Knowledge source: Scenario requirements; externally selected datasets for fine-tuning/RAG; documents, databases, knowledge graphs, web
+Knowledge type: Domain knowledge, updatable/removable data, and user context
+Knowledge representation: Vector DB, knowledge graph, SQL/SPARQL, documents/chunks, metadata
+Computational method: Suitability evaluation + systematic design process for retrieval sources, retriever, query generator, reranker, context constructor, and generator
+Input: Scenario requirements, quality attributes, and data and knowledge sources
+Output: RAG architecture and configuration with justified design decisions","Security property or objective: Privacy, copyright, traceability, quality and the ability to remove or update knowledge
+Threat or vulnerability: Hallucination, obsolete/non-removable knowledge, untraceable reasoning, and exposure of sensitive data
+Verification mechanism: Suitability analysis and feasibility study; attribute trade-off evaluation
+Criteria or rules checked: Need for external knowledge, timeliness, removability, privacy, precision, latency, and quality
+Evaluation design: Tax chatbot feasibility study
+Metrics: Primarily qualitative evaluation/feasibility; specific metrics depend on component
+Main results: Provides an explicit process for deciding if RAG is appropriate and designing sources, structure, granularity, metadata, retrieval, reranking, and context
+Refinement mechanism: Partial: the case refines the profile/reranker based on interactions; the process allows iterating decisions
+Feedback type: Interactions/requirements/quality attributes and personalization
+Traceability: Alta: requirement? design decision? component/source
+Explainability: Alta: decisions and trade-offs are explicit"
+H044,Oliveira2022,T,General software architecture and development,"Observability, diagnosis, and evolution",Yes,General software and source code,Detection of debt/inefficient design; not specifically microservices,Code fragments and individual labels indicating the presence or absence of a smell,Personalized smell detection and classification rules,"System type: General software and source code
+Architectural activity: Detection of debt/inefficient design; not specifically microservices","Knowledge source: Labels and perceptions of 63 developers on 10 smells
+Knowledge type: Expert/subjective knowledge of what constitutes a smell in each context
+Knowledge representation: Developer-labeled dataset + rules learned by J48/JRip/OneRule
+Computational method: 7 ML techniques; decision trees/rules, SVM, Random Forest, Naive Bayes, etc.
+Input: Code fragments and individual labels indicating the presence or absence of a smell
+Output: Personalized smell detection and classification rules","Security property or objective: Quality and maintainability, without a security focus
+Threat or vulnerability: Code smells and bias due to developer disagreement/experience
+Verification mechanism: ML evaluation against individual labels
+Criteria or rules checked: Presence/absence of 10 types of smells according to perception
+Evaluation design: Empirical study with 63 developers and 7 classifiers
+Metrics: F-measure, accuracy/efficiency, developer dispersion and training size
+Main results: Five of seven techniques demonstrate statistically similar behavior; F-measure depends on agreement and type of smell; developer values may oscillate 0–1.
+Refinement mechanism: Models can adapt to new developers' preferences with few instances
+Feedback type: Developer's new labels/perceptions
+Traceability: Partial: prediction can relate to rules/metrics, especially symbolic models
+Explainability: Partial/High for J48/JRip/OneRule; lower for other models"
+H045,Tao2024,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Large-scale microservices,Microservices architecture operational diagnosis,"Traces, invocations and incident metrics",Ranking of microservices by likelihood of being the root cause,"System type: Large-scale microservices
+Architectural activity: Microservices architecture operational diagnosis","Knowledge source: Dynamic invocations, calls, and metrics; experience with hundreds of real incidents
+Knowledge type: Causal relationships/call propagation between microservices
+Knowledge representation: Heterogeneous propagation graph
+Computational method: Graph construction + Heterogeneity-Oriented Random Walk (HORW)
+Input: Traces, invocations and incident metrics
+Output: Ranking of microservices by likelihood of being the root cause","Security property or objective: Availability and reliability without a cybersecurity objective
+Threat or vulnerability: Performance issues and anomaly propagation
+Verification mechanism: Validation of root cause against labeled incidents
+Criteria or rules checked: Causal correspondence called?service and position of the root cause in ranking
+Evaluation design: Industrial experiments + open benchmark + banking system
+Metrics: Top-k accuracy and diagnostic time/efficiency
+Main results: Top-3 accuracy 94.1%, 85.5%, and 93.8%; on Tencent, diagnostic time reduces from 30–60 minutes to less than 1 minute.
+Refinement mechanism: No architecture is refined automatically; diagnosis guides correction/operation
+Feedback type: Incident? Root cause ranking? Operator action?
+Traceability: Alta: propagation graph allows tracking relationships between calls and services
+Explainability: High/Partial via paths/graph; random walk produces ranking"
+H047,William2025,T,APIs and middleware,"Testing, verification, and evaluation",Yes,"LangChain RAG API with GPT-4o-mini, ChromaDB and FastAPI",Architecture deployment RAG evaluation and optimization,Concurrent queries from 1–30 users and a vector database,RAG responses and performance telemetry,"System type: LangChain RAG API with GPT-4o-mini, ChromaDB and FastAPI
+Architectural activity: Architecture deployment RAG evaluation and optimization","Knowledge source: Externally stored documents in ChromaDB
+Knowledge type: Retrieved documental context for grounding
+Knowledge representation: Embeddings/vector DB (ChromaDB)
+Computational method: RAG + Asynchronous API; load testing; SLA/P95 analysis
+Input: Concurrent queries from 1–30 users and a vector database
+Output: RAG responses and performance telemetry","Security property or objective: Availability, reliability and SLA performance without a cybersecurity objective
+Threat or vulnerability: Bottleneuses, timeouts, and degradation under concurrency
+Verification mechanism: Load testing with 60/300s timeouts and structured logging
+Criteria or rules checked: P95?10 s as SLA, completion rate, error rate, response-time distribution
+Evaluation design: Controlled load experiment
+Metrics: Average/P90/P9.5 Latency, Completion/Success Rate, Timeouts, Error Logs, and SLA Compliance
+Main results: With 60 s, P95 increases from 7.8 s (4 users) to 33.6 s (10) and 47.9 s (14); at 30 users, complete SLA failure occurs. Architectural improvements are proposed.
+Refinement mechanism: Yes, partial: performance results guide optimizations for concurrency, caching, batching/routing, and timeout configuration
+Feedback type: Telemetry/SLA? Architectural optimization decisions
+Traceability: High for request?latency/error/configuration
+Explainability: High for measured infrastructure bottlenecks"
+H051,Zhang2025,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice architectures and call chains,Microservice architectural operational verification,"Traces, call chains and service time series metrics","Anomaly scores, anomalous nodes and potential propagation paths","System type: Microservice architectures and call chains
+Architectural activity: Microservice architectural operational verification","Knowledge source: Call topology, node/edge characteristics, and execution time series
+Knowledge type: Structural dependencies and temporal evolution of services
+Knowledge representation: Directed call chain graph with multi-dimensional node and edge features
+Computational method: Graph Convolutional Network + GRU + node and path anomaly scoring
+Input: Traces, call chains and service time series metrics
+Output: Anomaly scores, anomalous nodes and potential propagation paths","Security property or objective: Reliability, availability and operational stability
+Threat or vulnerability: Anomalies and failures in services/call chains; not cybersecurity vulnerabilities
+Verification mechanism: Supervised anomaly detection and route reconstruction compared with baselines
+Criteria or rules checked: Correct anomaly classification and localization of anomalous nodes/routes
+Evaluation design: Experiments and sensitivity analysis
+Metrics: AUC, Accuracy, Recall, F1-score
+Main results: The method reports AUC?0.951, ACC?0.904, Recall?0.889 and F1?0.896, outperforming baselines in detection.
+Refinement mechanism: Does not refine the architecture; findings may guide maintenance
+Feedback type: Anomaly/root cause results for operators
+Traceability: Partial: graph and propagation path link services with anomalies
+Explainability: Partial: reconstructed path is interpretable, but the neural model is opaque"
+H050,Chen2024,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice application modeled as a graph of services and interactions,Microservices dependency operational diagnosis; maintenance support,"Service graph, metrics, features and fault observations",Ranking and localization of the microservice causing the fault,"System type: Microservice application modeled as a graph of services and interactions
+Architectural activity: Microservices dependency operational diagnosis; maintenance support","Knowledge source: Domain prior knowledge; expert knowledge; strategy knowledge base; historical failure data
+Knowledge type: Failure patterns, diagnosis rules/strategies, dependencies, and service interactions
+Knowledge representation: Microservice graph + strategy/knowledge base/expert models + decision trees
+Computational method: Ensemble learning with multiclass trees, strategy models based on KB and weighted meta-learner
+Input: Service graph, metrics, features and fault observations
+Output: Ranking and localization of the microservice causing the fault","Security property or objective: Reliability, availability and operational resilience without an explicit cybersecurity objective
+Threat or vulnerability: Anomalies and propagation of failures between services
+Verification mechanism: Localized service comparison against known root cause in failure data
+Criteria or rules checked: Correct identification of the root cause in Top-k and robustness against failure patterns
+Evaluation design: Experiment on microservices benchmark with injected/historical failures
+Metrics: P@1, P@2, P@3
+Main results: The method achieves approximately P@1=0.99 and P@2/P@ 3=1.00, outperforming MicroEGRCL and other baselines.
+Refinement mechanism: Partial: the meta-learner corrects/weights outputs of base models; does not modify the architecture
+Feedback type: Base model outputs and prior knowledge combine to adjust the final decision
+Traceability: High/Partial: service?interaction?diagnostic pattern/model?ranking
+Explainability: Partial: the graph, trees, and strategy models are inspectable; the meta-learner adds weights"
+H016,Yang2023,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice systems,Operational diagnosis; no design/generation of architecture,Microservice metric time series,"Anomalous microservice, root metric and explanatory propagation graph","System type: Microservice systems
+Architectural activity: Operational diagnosis; no design/generation of architecture","Knowledge source: Runtime metrics; service relationships and metrics; anomaly data
+Knowledge type: Causal and correlational operational knowledge
+Knowledge representation: Anomaly knowledge graph + anomaly propagation graph
+Computational method: Kal: filtering; intervention recognition/causal inference; correlation analysis; graph comparison
+Input: Microservice metric time series
+Output: Anomalous microservice, root metric and explanatory propagation graph","Security property or objective: Reliability and operability without an explicit security property
+Threat or vulnerability: Performance/operational anomalies, not security vulnerabilities
+Verification mechanism: NA for security; diagnostic validation via labeled dataset
+Criteria or rules checked: Root cause localization and propagation explanation
+Evaluation design: Experiments with open-source AIOps dataset
+Metrics: Mean Average Precision; Top-k precision/accuracy
+Main results: ?90% mAP and Top-3 improvements of 5%–38% over the best baseline according to the dataset
+Refinement mechanism: NA for security
+Feedback type: Diagnostic and explanatory graph for operators
+Traceability: High for causality/propagation; not security
+Explainability: High for symptom explanation via propagation graph"
+H056,Rincon2025,T,APIs and middleware,"Testing, verification, and evaluation",Yes,Applications with REST APIs,API interface integration verification; non-architectural generation,"REST API code and context, and prompt version",Executable integration tests,"System type: Applications with REST APIs
+Architectural activity: API interface integration verification; non-architectural generation","Knowledge source: Full source code, white-box structure, API specifications/context, and designed prompts
+Knowledge type: Program/API structure, endpoints, dependencies, and coverage criteria
+Knowledge representation: Textual code/context incorporated into prompts; non-formal KB
+Computational method: Prompt engineering + GPT-3.5 Turbo/GPT-4 Turbo/GPT-4o for test generation
+Input: REST API code and context, and prompt version
+Output: Executable integration tests","Security property or objective: Functional correctness and robustness. Security was not specifically evaluated.
+Threat or vulnerability: Integration failures and uncovered behavior
+Verification mechanism: Security test execution and coverage measurement
+Criteria or rules checked: Code coverage and endpoints validation
+Evaluation design: Factorial experiment with 4 prompts × 3 models and comparison with EvoMaster
+Metrics: Code coverage, tokens, execution time, and financial cost
+Main results: Prompts/models achieve up to ~90% coverage; the union of tests reaches ~96% in some cases and is comparable/superior to EvoMaster
+Refinement mechanism: Partial: successive prompt versions incorporate more knowledge/context; no automatic repair loop exists
+Feedback type: Coverage/cost results guiding prompt improvement
+Traceability: Partial: prompt/code?test?coverage
+Explainability: Partial"
+H057,Yao2023,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Production microservice systems,Cause localization and diagnosis in microservices architecture,Multimodal user feedback and historical knowledge graph,Ranked potential root causes and microservices,"System type: Production microservice systems
+Architectural activity: Cause localization and diagnosis in microservices architecture","Knowledge source: Historical cases of issues/feedback; feedback text and images; issue-service/root cause relationships
+Knowledge type: Historical experience of incidents, feedback profiles, and root causes
+Knowledge representation: Knowledge graph of historical cases + multimodal embeddings
+Computational method: BERT + Contrastive Learning Multimodal + Knowledge Graph Ranking and Link Reasoning
+Input: Multimodal user feedback and historical knowledge graph
+Output: Ranked potential root causes and microservices","Security property or objective: Operational reliability and availability without an explicit security objective
+Threat or vulnerability: Issues/failures reported by users and distributed causes difficult to locate
+Verification mechanism: Ranked root cause comparison with known real cause
+Criteria or rules checked: Correct localization/ranking and coverage of cases
+Evaluation design: Experiment against baselines + deployment in production
+Metrics: MRR, Hits@n; Top-3 hit ratio and production coverage
+Main results: Outperforms baselines in MRR/Hits@n; at Ant Group achieves Top-3 hit ratio 75% and coverage 81.8%
+Refinement mechanism: Partial: new cases/feedback can expand historical KG; does not automatically refine architecture
+Feedback type: Solved cases and production feedback enrich historical knowledge
+Traceability: Alta: feedback?entities/relations KG?candidate root cause
+Explainability: High/Partial via paths/relations of the KG"
+H022,Li2022,T,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Monolithic applications migrated to microservices,Microservice architecture generation/extraction,"Monolith specification and design artifacts, and hardware resources",Candidate microservices and service boundaries,"System type: Monolithic applications migrated to microservices
+Architectural activity: Microservice architecture generation/extraction","Knowledge source: Specification and design artifacts; modules, functions, domain entities, and hardware resources; AKF principle
+Knowledge type: Structural, functional, domain, and resource knowledge
+Knowledge representation: Knowledge graph with 4 types of entities and 4 relationships
+Computational method: Automatic extraction + constrained Louvain community detection
+Input: Monolith specification and design artifacts, and hardware resources
+Output: Candidate microservices and service boundaries","Security property or objective: Security falls outside the method's scope
+Verification mechanism: NA for security
+Criteria or rules checked: Clustering constraints and architectural metrics, no security rules
+Evaluation design: Two open-source cases compared with three methods
+Metrics: Team-size reduction, cohesion, coupling, code redundancy, performance percentiles
+Main results: Good performance in most metrics and reduced human experience dependency; detects design defects
+Refinement mechanism: NA for security
+Feedback type: Clustering results enable service boundary review
+Traceability: High for artifacts?KG?cluster?microservice
+Explainability: High for grouping by relationships, not security"
+H058,Mascia2025,T,Microservice architectures and migration,"Testing, verification, and evaluation",Yes,Microservice applications,Microservice behavior under load verification; deployment/capacity decision support,"Execution history, causal graph, performance requirements and thresholds",Critical workload configurations and test cases,"System type: Microservice applications
+Architectural activity: Microservice behavior under load verification; deployment/capacity decision support","Knowledge source: Historical execution logs and inferred causal relationships between workload and performance/resource metrics
+Knowledge type: Configuration causal knowledge?metrics?failure/degradation
+Knowledge representation: Causal graph/paths + RAG-retrieved documents/context
+Computational method: CALLMIT: dLiNGAM/causal discovery + RAG + LLM for generating critical workloads and tests
+Input: Execution history, causal graph, performance requirements and thresholds
+Output: Critical workload configurations and test cases","Security property or objective: Performance, robustness and availability without a cybersecurity objective
+Threat or vulnerability: Performance failures and critical load configurations
+Verification mechanism: Execution of generated workloads and comparison with real deviation from requirements
+Criteria or rules checked: Ability to identify configurations that violate thresholds/performance requirements
+Evaluation design: Experiment on three microservices systems and comparison with conventional RAG
+Metrics: Precision, Recall, and F1
+Main results: Incorporating causal paths into the context improves LLM identification of critical configurations compared to conventional RAG.
+Refinement mechanism: Partial: causal retrieval/pruning selects relevant evidence and guides the generation of new tests
+Feedback type: Test/historical results feed causal models and context selection
+Traceability: Alta: workload? causal path? metric/threshold? generated test
+Explainability: High/Partial: causal paths make the critical workload reason explicit"
+H059,Bacchiega2022,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice architectures,Architectural quality reconstruction and verification,"Execution traces, API calls, services and network attributes",Reconstructed architecture and detected smells,"System type: Microservice architectures
+Architectural activity: Architectural quality reconstruction and verification","Knowledge source: Taibi et al. microservice smells catalog; Zipkin-captured execution traces
+Knowledge type: Rules/smell patterns and dynamic service topology
+Knowledge representation: Reconstructed architecture directed graph via TinkerPop; detection rules
+Computational method: Dynamic analysis + distributed tracing + graph algorithms/rules
+Input: Execution traces, API calls, services and network attributes
+Output: Reconstructed architecture and detected smells","Security property or objective: Quality, maintainability and technical debt reduction without an explicit security objective
+Threat or vulnerability: No API Gateway, Shared Persistence, and Cyclic Dependency
+Verification mechanism: Smell detection rules executed on the reconstructed graph + manual validation
+Criteria or rules checked: Presence of the three smells implemented in the catalog by Aroma
+Evaluation design: Preliminary experimentation in open-source and synthetic projects
+Metrics: Smell counts, detection results, and manual agreement/validation
+Main results: Aroma reconstructs architecture from traces and automatically detects the three implemented smells
+Refinement mechanism: Partial/future: smells identify refactorings; automatic call graph remodeling is proposed
+Feedback type: Detected smell? developer action/refactoring
+Traceability: Alta: trace? edge? service? rule? smell
+Explainability: Alta: each smell is associated with an explicit topology/rule"
+H060,Gstur2024,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Software architecture models instantiated with the Palladio Component Model (PCM),"Automatic composition, enrichment, and refinement of architectural models","Multiple partial models and artifacts, and refinement rules",Composed and refined architectural model for quality assessment,"System type: Software architecture models instantiated with the Palladio Component Model (PCM)
+Architectural activity: Automatic composition, enrichment, and refinement of architectural models","Knowledge source: Reverse engineering and other process-generated artifacts/models + expert/developer-defined refinement rules
+Knowledge type: Heterogeneous architectural knowledge, traceability, components/interfaces/relationships, and consistency/refinement rules
+Knowledge representation: Conformal models with metamodels + entities/relationships + refinement rules in high-level language
+Computational method: Model-driven composition + rule-based refinement, framework metamodel-independent
+Input: Multiple partial models and artifacts, and refinement rules
+Output: Composed and refined architectural model for quality assessment","Security property or objective: Architectural quality and consistency. Security is mentioned as a possible quality characteristic without specific validation.
+Threat or vulnerability: Knowledge erosion, inconsistencies, missing or dispersed information among artifacts
+Verification mechanism: Lossless composition verification and compliance/correct application of rules
+Criteria or rules checked: Eight refinement rules for PCM instantiation and information preservation
+Evaluation design: Six case studies on PCM instantiation
+Metrics: Precision, Recall, and F-Score; F-Score = 1.0 for the eight evaluated rules
+Main results: Demonstrates composition without loss and model-independent refinement; instantiation achieves F-score 1.0 by applying eight rules
+Refinement mechanism: Yes: rules detect, add, or correct modeled knowledge until producing an enriched model
+Feedback type: Composition and consistency rules results update the architectural model
+Traceability: Alta: maintains relationships between source artifacts, composite model, and refined knowledge
+Explainability: High: each change originates from an explicit rule"
+H061,Chen2024b,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Sock Shop microservice application,Operational verification/diagnostic,Service monitoring metrics,Fault classification and coarse-grained diagnosis of the root cause,"System type: Sock Shop microservice application
+Architectural activity: Operational verification/diagnostic","Knowledge source: Monitoring metrics and microservice dependencies
+Knowledge type: Temporal/structural failure patterns
+Knowledge representation: Learned graph/adjacency matrix + multi-scale temporal features
+Computational method: Multi-scale neural transformation + learnable graph + GCN
+Input: Service monitoring metrics
+Output: Fault classification and coarse-grained diagnosis of the root cause","Security property or objective: Reliability and availability without a cybersecurity objective
+Threat or vulnerability: CPU overhead, memory leaks, and network delays
+Verification mechanism: Failure classification and comparison against labels/baselines
+Criteria or rules checked: Correct detection/classification of injected faults
+Evaluation design: Experiment in Sock Shop benchmark
+Metrics: Macro F1 and classification metrics
+Main results: The macro-F1 average improves by 14.05% compared to the compared baselines.
+Refinement mechanism: No architecture is refined; diagnosis may guide manual repair
+Feedback type: Diagnostic results for operation/maintenance
+Traceability: Partial: learned graph links services/metrics, but relationships are not explicit semantic rules
+Explainability: Partial: presented as interpretable through the graph, though GCN remains complex"
+H062,Wang2025,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,TrainTicket microservices on Kubernetes,Operational verification/monitoring,Logs and metrics,Anomaly score and classification,"System type: TrainTicket microservices on Kubernetes
+Architectural activity: Operational verification/monitoring","Knowledge source: Microservice runtime logs and metrics
+Knowledge type: Normal behavior/anomaly patterns and multi-source correlations
+Knowledge representation: Fused log and metric feature vectors via attention; no explicit knowledge base
+Computational method: Multi-factor feature extraction + multi-scale CNN + multi-level attention fusion
+Input: Logs and metrics
+Output: Anomaly score and classification","Security property or objective: Reliability and availability. Security appears incidentally in anomaly examples.
+Threat or vulnerability: Operational failures/anomalies; the method is not specifically designed for SQLi/XSS or other vulnerabilities
+Verification mechanism: Normal/anomalous classification against data with injected failures
+Criteria or rules checked: Correct anomaly detection across multiple sources
+Evaluation design: Experiment in benchmark with fault injection using ChaosMesh
+Metrics: Precision, Recall, F1 and Reported Classification Metrics
+Main results: Fusing logs and metrics with attention improves anomaly identification compared to alternative methods
+Refinement mechanism: No architecture is refined; detection feeds operation/root-cause analysis
+Feedback type: Alerts/anomalies for operators
+Traceability: Low/Partial: Result Relates to Features, Not Explicit Knowledge
+Explainability: Low/Partial"
+H026,Rejithkumar2024,T,General software architecture and development,Requirements engineering and analysis,Yes,"Software systems described by requirements specifications, without a microservice-specific focus",Information elicitation that feeds architectural decisions; does not generate the architecture,"Requirement or SRS, sample questions and context retrieved from the SRS","Identified architecturally significant requirements, probing questions, question–answer pairs and a filtered set of unanswered probing questions","System type: Software systems described by requirements specifications, without a microservice-specific focus
+Architectural activity: Information elicitation that feeds architectural decisions; does not generate the architecture","Knowledge source: SRS of the PURE dataset; knowledge contained in the S. RS; few-shot examples; architects' prior experience materialized in PQ-flows
+Knowledge type: Architecturally significant requirements, local/global context of SRS, and survey questions
+Knowledge representation: Requirements text + embeddings/vector retrieval + prompts few-shot/RAG + PQ-A pairs
+Computational method: RAG; LLM prompting; cosine similarity; ChatGPT and Mistral-7B; ASR/PQ classification/filtering
+Input: Requirement or SRS, sample questions and context retrieved from the SRS
+Output: Identified architecturally significant requirements, probing questions, question–answer pairs and a filtered set of unanswered probing questions","Security property or objective: Security may appear incidentally in some PQs and is outside the study objective
+Verification mechanism: Verification of whether candidate PQs are addressed in the SRS via RAG; human quality assessment of PQs
+Criteria or rules checked: PQ-evidence correspondence of the SRS; relevance; search for new information; utility; non-redundancy
+Evaluation design: Experiments on SRS + human evaluation by two software architects
+Metrics: Precision, Recall, F2 for ASR; RAG Module Accuracy; Relevance, Seeking New Information, Usefulness, Redundancy
+Main results: ChatGPT: ASR P=0.87, R=0.79, F2=0.81; RAG accuracy=0.88; PQ quality 0.78/0.83/0.76/0.05. Mistral: P=0.50, R=0.96, F2=0.81; RAG=0.82; quality 0.74/0.76/0.71/0.02
+Refinement mechanism: Partial: the system filters already answered PQs using global context; does not refine the architecture or security artifacts
+Feedback type: Retrieval results enable elimination of already resolved questions and retain only information gaps
+Traceability: High at the requirement level?PQ?retrieved fragment/PQ-A; not security
+Explainability: Partial: SRS evidence supports filtering, but LLM generation remains probabilistic"
+H066,Bacchiega2024,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Industrial microservice project,Architectural debt verification and refinement/refactoring,Microservice project code and architectural dependencies,"Detected smells, refactoring proposals and potential new microservices","System type: Industrial microservice project
+Architectural activity: Architectural debt verification and refinement/refactoring","Knowledge source: Architectural smells catalog; developer experience; project analysis using Arcan
+Knowledge type: Architectural smells, dependencies, quality/debt and possible refactorings
+Knowledge representation: Architecture/model generated by Arcan + smell catalog
+Computational method: Architectural smell detection with Arcan + manual/expert refactoring and ripple effects analysis
+Input: Microservice project code and architectural dependencies
+Output: Detected smells, refactoring proposals and potential new microservices","Security property or objective: Quality, modularity, maintainability and debt reduction without a security focus
+Threat or vulnerability: Hub-Like Dependency, Unstable Dependency, God Component, Feature Concentration, Scattered Functionality, Ambiguous Interface, and other smells
+Verification mechanism: Automated smell detection and developer review of results/refactorings
+Criteria or rules checked: Rules/smell catalog and change effects on other smells/dependencies
+Evaluation design: Study/experience on an industrial project
+Metrics: Number/type of smells, affected dependencies, and ripple effects analysis
+Main results: Evidence that smell detection can guide refactoring and new microservice identification, but correction may introduce new effects/smells
+Refinement mechanism: Yes: detected smell? Proposed refactoring? Reanalysis of dependencies/smells and ripple effects
+Feedback type: Smell detection results and expert review condition the next refactoring decision
+Traceability: Alta: smell? components/dependencies? refactoring? side effects
+Explainability: Alta: smell rules and refactoring justification are explicit"
+H068,Gao2021,T,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Microservice-based 5G network management system,Design of a Knowledge Graph (KG)-Supported Microservices Architecture for Data Management,Communication management system data and modules,Hierarchical data organization and support for communication and management,"System type: Microservice-based 5G network management system
+Architectural activity: Design of a Knowledge Graph (KG)-Supported Microservices Architecture for Data Management","Knowledge source: Communication data, network modules/entities, and data block relationships
+Knowledge type: Data/topology relationships and operational knowledge of the network
+Knowledge representation: Knowledge graph ('knowledge map') as entity container/relationship
+Computational method: Microservice architecture + graph-based knowledge organization/relationship prediction
+Input: Communication management system data and modules
+Output: Hierarchical data organization and support for communication and management","Security property or objective: Safe and stable network operation, availability and fault tolerance without cybersecurity verification
+Threat or vulnerability: Dispersed/redundant data, maintenance difficulty, and operational failures
+Verification mechanism: Experimental evaluation of system benchmarks/datasets; security rule details NR
+Criteria or rules checked: Performance, stability, and quality of relationships/data management
+Evaluation design: Comparative experiment reported by the study
+Metrics: Reported performance/stability metrics; complete NR values in extraction
+Main results: Reports improved performance and stability by combining microservices with knowledge graphs to organize data relationships.
+Refinement mechanism: Partial: KG helps reorganize relationships/data and support maintenance; no explicit cycle of verification?repair
+Feedback type: Operational data and relationships update system knowledge
+Traceability: Partial: KG entities/relationships connect data blocks
+Explainability: Partial/High at the graph relationship level"
+H071,Chuang2024,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Hybrid public and private cloud architecture with Kubernetes and RAG,Design of Hybrid Architecture for Knowledge Base Systems and Secure Workload Distribution,Query and indexed private documents,Grounded answer with sensitive documents retained on private infrastructure,"System type: Hybrid public and private cloud architecture with Kubernetes and RAG
+Architectural activity: Design of Hybrid Architecture for Knowledge Base Systems and Secure Workload Distribution","Knowledge source: Private/biz documents used as knowledge repository
+Knowledge type: Up-to-date and contextual private document knowledge
+Knowledge representation: Indexed/embedded documents in a vector database; private repository
+Computational method: RAG + Kubernetes for cross-cloud scheduling + vector retrieval + LLM
+Input: Query and indexed private documents
+Output: Grounded answer with sensitive documents retained on private infrastructure","Security property or objective: Document privacy and confidentiality, transmission security, scalability and availability
+Threat or vulnerability: Sensitive data exposure in public cloud, hallucination, and high computational cost
+Verification mechanism: Implementation/prototype and feasibility demonstration of the architecture
+Criteria or rules checked: Public/private separation, document access, RAG operation, and secure connectivity
+Evaluation design: Demonstration/prototype of hybrid architecture
+Metrics: NR
+Main results: Implementation demonstrates feasibility, privacy/flexibility, and public scalability without hosting sensitive documents in the public cloud
+Refinement mechanism: NR; Kubernetes redistributes workloads, but there is no architectural refinement cycle?refinement
+Feedback type: Operation and Load Orchestration
+Traceability: Partial: retrieved documents justify the response
+Explainability: Partial"
+H073,Yang2022,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,"Microservice architectures with virtual machines, operating systems, containers and services",Microservices architecture operational diagnosis,Component invocation and state data,Root cause and ranking of anomalous components,"System type: Microservice architectures with virtual machines, operating systems, containers and services
+Architectural activity: Microservices architecture operational diagnosis","Knowledge source: Invocation relationships and historical/current behavior of elements; no external expert knowledge base
+Knowledge type: Operational state, invocation patterns, anomaly severity and persistence
+Knowledge representation: Invocation relationship feature vectors and heterogeneous element groups
+Computational method: WinG: warping for state comparison, invocation grouping, duration/frequency filtering, and anomaly ranking
+Input: Component invocation and state data
+Output: Root cause and ranking of anomalous components","Security property or objective: Reliability, performance and availability without a cybersecurity objective
+Threat or vulnerability: Performance degradation and failures propagating through dependencies
+Verification mechanism: Root cause localization compared with labeled cases
+Criteria or rules checked: Correct identification of the causative element and reduction of false alarms
+Evaluation design: Experiment on public diagnostic dataset
+Metrics: Root-Cause Localization Precision
+Main results: WinG achieves 87% precision; improves average by 34% compared to the champion method in 78 cases
+Refinement mechanism: No architecture is refined; false positives are filtered and state interpretation is adjusted
+Feedback type: Diagnostic results orienting operation/maintenance
+Traceability: Partial: invocation relationships connect symptoms with elements
+Explainability: Partial"
+H074,Zhang2023,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Production and simulated microservice systems,Operational dependency diagnosis/verification for microservices,"Traces, logs, metrics, deployment data and labeled historical cases",Root cause instance and failure type,"System type: Production and simulated microservice systems
+Architectural activity: Operational dependency diagnosis/verification for microservices","Knowledge source: Historical cases labeled by operators; traces, logs, metrics; deployment data
+Knowledge type: Historical failure patterns, propagation across instances, multimodal symptoms, and failure types
+Knowledge representation: Unified event embeddings + event sequences + dependency graph
+Computational method: DiagFusion: preprocessing/embedding + data augmentation + dependency graph + GNN + joint learning and ranking
+Input: Traces, logs, metrics, deployment data and labeled historical cases
+Output: Root cause instance and failure type","Security property or objective: Reliability and availability without an explicit cybersecurity objective
+Threat or vulnerability: CPU/memory/JVM/IO failures, bugs, misconfigurations, network interruptions, access denied, missing files
+Verification mechanism: Predicted root cause/failure type comparison with incident ground truth
+Criteria or rules checked: Root cause in Top-k and correct classification of failure type
+Evaluation design: Repeated experiments on two real/simulated datasets + ablation/efficiency
+Metrics: A@k, Avg@5; weighted Precision, Recall, F1; diagnostic time
+Main results: Improvement of 20.9%–368% in root-cause localization and 11%–169% in failure type; Avg@5 >0.75 in both datasets; real-time diagnosis <10 s in example.
+Refinement mechanism: Partial: newly labeled failures/chaos engineering can enrich training; does not automatically modify architecture
+Feedback type: Operator Post-Failure Labels and New Historical Cases
+Traceability: High/Partial: modality/event?dependency graph?service group/instance?diagnosis
+Explainability: Partial: graph/ranking aid interpretation; GNN remains a learned model"
+H029,Salem2026,T,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Monolithic Java applications transformed into microservices,Automated microservice boundary generation and structural integrity validation,"Monolith dependency graph, code and documentation, candidate decompositions and architectural scenario","Optimized class-to-microservice map, Pareto front, explainability log and scenario performance matrix","System type: Monolithic Java applications transformed into microservices
+Architectural activity: Automated microservice boundary generation and structural integrity validation","Knowledge source: Full source code; Javadocs, README, and architectural documents; class/method signatures; bounded contexts/domain intention; architectural scenarios
+Knowledge type: Structural, semantic, hierarchical, and domain intent knowledge
+Knowledge representation: Weighted multimodal graph + embeddings/vector DB RAG + cluster signatures + scenarios/policies + XAI log
+Computational method: Many-objective evolutionary optimization + instability index/entropy + RAG/LLM semantic arbitration + memetic repair + architectural guardrails
+Input: Monolith dependency graph, code and documentation, candidate decompositions and architectural scenario
+Output: Optimized class-to-microservice map, Pareto front, explainability log and scenario performance matrix","Security property or objective: Cohesion, coupling, semantic coherence, deployability and explainability are the main objectives. Security is outside the scope.
+Threat or vulnerability: Anti-patterns architectural: distributed monolith, cycles, orphaned services/God Service; not security vulnerabilities
+Verification mechanism: Deterministic guardrails (cycle prevention, orphan prevention, load constraint); Hypervolume/MoJoFM; developer-defined ground truth
+Criteria or rules checked: No new cycles; minimal connectivity; size limits; coupling/cohesion/API surface; semantic alignment with ground truth
+Evaluation design: Controlled experiments: 4 open-source systems, 7 optimizers, 30 runs per combination; statistical evaluation
+Metrics: MoJoFM, Hypervolume, ?MoJo, Instability ?, LLM call count, Vargha-Delaney A12, statistical significance, cost/latency
+Main results: Semantic improvement with A12 up to 0.86; maintains/improves HV; reduces >90% LLM calls; scales to Apache Flink; produces auditable XAI logs
+Refinement mechanism: Yes: detected instability? RAG/LLM decides? Guardrails validate? Memetic repair changes assignments? New evolution/evaluation
+Feedback type: Pareto state feedback/active entropy semantic repairs; decisions rejected by guardrails return structural assignment
+Traceability: Alta: code/documentation?RAG?decision LLM?guardrail?repair?microservice + registration XAI
+Explainability: Alta: each intervention records class, scenario, decision, and justification RAG"
+H078,Negoita2025,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,"Three autonomous hospital nodes, a central orchestrator and a local LLM",Design of Federated/Privacy-Aware Architecture for Distributed Knowledge Integration,"Clinical query, local sources at each hospital and IoT signals",Synthesized answer using evidence from multiple hospitals without sharing raw data,"System type: Three autonomous hospital nodes, a central orchestrator and a local LLM
+Architectural activity: Design of Federated/Privacy-Aware Architecture for Distributed Knowledge Integration","Knowledge source: Clinically inspired local datasets based on MIMIC-IV, AmsterdamUMCdb, and HiRID; IoT time series
+Knowledge type: Clinical notes, structured data, medications, vital signs, and IoT events
+Knowledge representation: Local PostgreSQL + Synthesized Documents + Sentence Transformers/ClinicalBERT Embeddings + FAISS + Metadata
+Computational method: Federated RAG; semantic search API; FAISS; central orchestration; LLaMA 3/Mistral via Ollama
+Input: Clinical query, local sources at each hospital and IoT signals
+Output: Synthesized answer using evidence from multiple hospitals without sharing raw data","Security property or objective: Privacy, confidentiality, data locality and source traceability
+Threat or vulnerability: Centralization/exposure of sensitive clinical records and institutional fragmentation
+Verification mechanism: Functional testing, manual relevance inspection and proxy metrics; formal clinical evaluation was not reported
+Criteria or rules checked: Semantic relevance, response coherence, data isolation, and source tracking
+Evaluation design: Prototype with three synthetic hospitals and preliminary evaluation
+Metrics: L2/vector similarity and qualitative metrics/proxy; formal clinical benchmark NR
+Main results: Retrieves clinically relevant information across nodes and synthesizes consistent responses; structured? text also produces useful embeddings.
+Refinement mechanism: Partial/future: continuous FAISS updating, event triggers, and clinician-in-the-loop are proposed; no implemented refinement architecture cycle
+Feedback type: IoT real-time/event-driven and future clinician-in-the-loop
+Traceability: Alta: each snippet includes hospital source, timestamp, and metadata
+Explainability: High/Partial via source labels and retrieved evidence"
+H079,Zhang2025b,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,"Microservices, Kubernetes and physical machine layers in power systems",Operational architecture representation and microservice dependency updates,"Events, logs, metrics and traces from three layers, and CurrentSnapshot","Updated temporal knowledge graph and snapshots, unified state, and support for monitoring, fault tracing and decisions","System type: Microservices, Kubernetes and physical machine layers in power systems
+Architectural activity: Operational architecture representation and microservice dependency updates","Knowledge source: Microservice logs, metrics, and traces; Kubernetes resources/events; system logs, file changes, and physical metrics; power semantic models
+Knowledge type: Temporal topology, cross-layer IT/OT dependencies, events, configuration, operational state, and evolution
+Knowledge representation: Multi-dimensional temporal knowledge graph; semantic model; temporal quadruples; incremental snapshots/history
+Computational method: Semantic integration + cross-layer temporal alignment + Kafka event streaming + incremental KG update + graph reasoning
+Input: Events, logs, metrics and traces from three layers, and CurrentSnapshot
+Output: Updated temporal knowledge graph and snapshots, unified state, and support for monitoring, fault tracing and decisions","Security property or objective: Reliability, availability, consistency and operational traceability without an explicit cybersecurity objective
+Threat or vulnerability: Cross-layer failures, dynamic topology, fragmented/inconsistent data
+Verification mechanism: Monitoring/fault diagnosis supported by event sequences and knowledge graphs; construction/update assessment
+Criteria or rules checked: Graph consistency, New/Modified/Archived changes, temporal synchronization, and fault tracing capability
+Evaluation design: Experiments with 10,000–50,000 events and validation in electrical dispatch systems
+Metrics: Update/query efficiency and fault diagnosis/monitoring; complete NR values available in extraction
+Main results: The incremental update improves real-time efficiency and preserves history; KG unifies microservices/K8s/physical layers and facilitates fault tracing.
+Refinement mechanism: Yes on knowledge: detected events (New/Modified/Archived) incrementally update the knowledge graph and its snapshots; does not perceive software architecture
+Feedback type: Event stream?change detection?update/archive?new snapshot?posterior reasoning
+Traceability: Alta: history of snapshots, timestamps, and cross-layer relationships preserve evolution/audit
+Explainability: High/Partial: KG relations and changes are inspectable"
+H018,Vodyaho2022,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Large-scale cyber-physical systems with dynamic architectures,Architectural state variability and change management,Sensor and state data and CPS context,"State and architecture models, historical knowledge and reconfiguration support","System type: Large-scale cyber-physical systems with dynamic architectures
+Architectural activity: Architectural state variability and change management","Knowledge source: Current and historical state of CPS; telemetry; context; architecture models
+Knowledge type: Operational and architectural state knowledge
+Knowledge representation: Knowledge graphs + multilevel operational automaton
+Computational method: Automatic model synthesis; state machines; knowledge graphs; selection/change of architectural states
+Input: Sensor and state data and CPS context
+Output: State and architecture models, historical knowledge and reconfiguration support","Security property or objective: The study identifies security as future work
+Threat or vulnerability: NR
+Verification mechanism: NA for security
+Evaluation design: CPS industrial demonstration/case with cranes and fog computing
+Metrics: Response/state and operational benefits; no security metrics
+Main results: The model allows adaptation and reconfiguration; the article does not demonstrate security superiority
+Refinement mechanism: Architecture state alignment without security verification guidance
+Feedback type: System context drives reconfiguration
+Traceability: High for states and operational evolution
+Explainability: Partial: KG and automaton explicitly state the state, not security reasons"
+H083,Ding2024,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,TrainTicket deployed on Kubernetes,Microservice operational observability verification,"Spans and traces with structure, sequence and metrics",Anomaly score and trace classification,"System type: TrainTicket deployed on Kubernetes
+Architectural activity: Microservice operational observability verification","Knowledge source: Historical traces; small quantity of labels; invocation structure, sequence, and metrics
+Knowledge type: Normal/topology, sequence, and performance anomalies
+Knowledge representation: Service invocation graph + invocation sequence + graph-level representation
+Computational method: TraceGSAD: TransformerEncoder message-passing/GGNN + deep semi-supervised anomaly detection/hypersphere
+Input: Spans and traces with structure, sequence and metrics
+Output: Anomaly score and trace classification","Security property or objective: Reliability, availability and operational robustness
+Threat or vulnerability: Pod failure, CPU/memory stress, network delay/packet loss
+Verification mechanism: Anomaly score versus hypersphere + comparison with labels/fault injection
+Criteria or rules checked: Trace anomaly if representation falls outside the hypersphere; precision/recall against ground truth
+Evaluation design: Benchmark TrainTicket with ChaosMesh, Train/Validation/Test Partitioning and Baselines
+Metrics: Precision, Recall, F1; Training/Testing Time
+Main results: TraceGSAD achieves Precision 0.968, Recall 0.941, F1 0.954; testing time 78 s, superior to baselines in precision/F1
+Refinement mechanism: No architecture is refined; semi-supervised training incorporates labels to improve the model
+Feedback type: New labels/anomalies may update training
+Traceability: Partial: trace?service invocation graph?anomaly score
+Explainability: Partial/Low for neural models, though graph structure is preserved"
+H084,Sun2025,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Enterprise microservices,Operational diagnosis/verification; support for incident management lifecycle,"Multimodal incident metrics, logs and traces","Anomaly detection, failure type, root cause and supporting reasoning","System type: Enterprise microservices
+Architectural activity: Operational diagnosis/verification; support for incident management lifecycle","Knowledge source: Metrics, logs, traces; industry expert-labeled incident cases; prompts/constraints RGCIE
+Knowledge type: Numerical/textual operational state, failure patterns, semantic error evidence, and root-cause evidence
+Knowledge representation: Time-series matrix + service topology graph + filtered logs/traces + textual summaries + structured reasoning evidence
+Computational method: Transformer+GRU+GraphSage numerical expert; LLM summarizers/textual expert; LLM Incident Expert with weighted collaborative reasoning/RGCIE prompts
+Input: Multimodal incident metrics, logs and traces
+Output: Anomaly detection, failure type, root cause and supporting reasoning","Security property or objective: Reliability, availability, interpretability and trust without an explicit cybersecurity objective
+Threat or vulnerability: Microservice failures, cascades/outages, LLM hallucination in trust-critical context
+Verification mechanism: AD/FT/RCL compared with expert labels; structured evidence; ablations and production deployment
+Criteria or rules checked: Incident detection, correct type, top-k root cause, and reasoning coherence/evidence
+Evaluation design: Two datasets + six baselines + ablations + Lenovo deployment
+Metrics: AD/FT Precision, Recall, F1; RCL Top@1, Top@3, Avg@5; time
+Main results: D1: AD F1 0.924, FT F1 0.807, RCL Top@1 0.651/Top@3 0.778; D2: 0.909, 0.767, 0.550/0.775; improvements AD 4.7–57.7%, FT 2.1–40.6%, RCL 1.6–163.1%
+Refinement mechanism: Partial: Incident Expert resolves contradictions and responds to evidence; incident mitigation primarily follows operators
+Feedback type: Outputs/evidence of Numerical+Textual Experts? Incident Expert; production may contribute new incidents
+Traceability: High/Partial: multimodal data?expert?evidence?diagnosis
+Explainability: Alta: produces reasoning evidence and summaries; RGCIE reduces hallucination"
+H102,Ren2023,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice applications and observability data,Interpretable operational anomaly detection,"Microservice traces, metrics and logs",Anomaly results and interpretations for operators,"System type: Microservice applications and observability data
+Architectural activity: Interpretable operational anomaly detection","Knowledge source: Service traces, metrics, and logs represented as a dependency graph with node features
+Knowledge type: Partial or operational data
+Knowledge representation: Trace dependency relationships and log feature metrics
+Computational method: Triple: graph and spatiotemporal temporal graph (STGCN); Deep SVDD and result interpreter
+Input: Microservice traces, metrics and logs
+Output: Anomaly results and interpretations for operators","Security property or objective: Methodological transfer without verification of a cybersecurity property
+Threat or vulnerability: Operational failures and anomalies; specific cyber threat is not identified
+Verification mechanism: Does not verify cybersecurity controls; objective is availability/observability
+Criteria or rules checked: Security rules or specific criteria; consult the full text for reproduction
+Evaluation design: Anomaly detection evaluation in microservice systems
+Metrics: Operational detection metrics; do not reuse them as security test
+Main results: —Existing anomaly detection approaches based on deep learning can only simultaneously extract key information from two dimensions in the traces, metrics, or logs. Additionally, they output simple binary results, which ignore the key artificial statement information in the logs. In this paper, we propose Triple, an interpretable anomaly detection approach based on deep learning for microservice systems
+Refinement mechanism: Operational response interpretation; no security loop
+Feedback type: Rule results, scans, or test outcomes when reported
+Traceability: Requirement-artifact-evidence association verification; no complete traceability assumption
+Explainability: Explanation verification when applicable"
+H086,Xu2024,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Microservice systems,Operational verification/diagnostic,Microservice traces and metrics,Anomaly score and classification,"System type: Microservice systems
+Architectural activity: Operational verification/diagnostic","Knowledge source: Runtime traces and metrics; call structure/relationships
+Knowledge type: Temporal/space normal patterns, graph structure, and resource consumption
+Knowledge representation: Multi-source fused graph + latent VAE/VGAE representations + hypersphere
+Computational method: Multi-source fusion + Variational Graph Autoencoder + two-layer temporal/spatial VAE + global hypersphere
+Input: Microservice traces and metrics
+Output: Anomaly score and classification","Security property or objective: Reliability and availability without a cybersecurity objective
+Threat or vulnerability: Persistent and propagated operational failures
+Verification mechanism: Reconstruction/anomaly score against ground truth and baseline comparison
+Criteria or rules checked: Normal/anomaly separation and precision under imbalance
+Evaluation design: Experiments in two microservices datasets
+Metrics: AUC, Precision, Recall
+Main results: TT: AUC 0.819, P 0.992, R 0.713; Squeeze: AUC 0.836, P 0.897, R 0.792; outperforms TraceAnomaly and CRISP in AUC
+Refinement mechanism: Does not repair architecture; training learns/adjusts normal representation
+Feedback type: Historical normal data for retraining/modeling
+Traceability: Partial/Low: graph preserves structure, but latent VAE is poorly interpretable
+Explainability: Low/Partial"
+H087,Wang2020,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Dynamic microservice applications,Microservice architectural operational verification/diagnostic,"Traces with request and service IDs, caller, callee, order and duration","Anomaly degree, ranked suspect microservices and root cause","System type: Dynamic microservice applications
+Architectural activity: Microservice architectural operational verification/diagnostic","Knowledge source: Historical execution traces; learned trace patterns as baselines; workflow information
+Knowledge type: Normal behavior by workflow, invocation sequence, and response time stability
+Knowledge representation: Calling trees + trace clusters/patterns + baseline representative trees + response time statistics
+Computational method: Online incremental clustering + tree edit distance + coefficient of variation + PCA
+Input: Traces with request and service IDs, caller, callee, order and duration
+Output: Anomaly degree, ranked suspect microservices and root cause","Security property or objective: Performance, reliability and availability without a cybersecurity objective
+Threat or vulnerability: Workflow faults, configuration faults, packet loss, and response-time/performance anomalies
+Verification mechanism: Current trace comparison with baseline by tree edit distance; threshold ?=0.28; CV/PCA for performance anomalies
+Criteria or rules checked: Deviation from normal workflow pattern and significant response time fluctuations
+Evaluation design: Fault injection and extensive experiments across three applications
+Metrics: Precision, Recall, F-Measure; Overhead/Complexity
+Main results: Average P=0.85, R=0.82, F1=0.83; average F-measure +15% vs PerfCompass, +17% vs LogAnalysis, and +8% vs PivotTracing
+Refinement mechanism: Partial: online incremental clustering updates trace patterns/baselines; diagnosis does not automatically repair architecture
+Feedback type: New normal traces? incremental baseline update; findings? operator action
+Traceability: High/Partial: request trace?calling tree?baseline difference/PCA?suspect microservice
+Explainability: High/Partial: differences between trees and PCA weights allow justification of suspicious services"
+R2-P01,Bogdanovic2026,T,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Cooperative enterprise systems,"Design, generation, and integration",Semantic process model,Jakarta EE code and services,"System type: Cooperative enterprise systems
+Architectural activity: Design, generation, and integration","Knowledge source: BAB Ontology and CodeOntology; Java templates
+Computational method: Model transformation and generation; REST APIs
+Input: Semantic process model
+Output: Jakarta EE code and services","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Conceptual proof logistics and sequential comparison with traditional implementation by two developers
+Main results: Table 1: more than 75% reduction in reported errors of persistence/communication
+Refinement mechanism: Does not document an evaluation cycle for modification and re-evaluation"
+R2-P02,Zhang2025RQone,C,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Distributed energy network,Design and verification of access,Identity and operational context,Authorization and session decision,"System type: Distributed energy network
+Architectural activity: Design and verification of access","Knowledge source: OWL/SWRL Policies and Context Metadata
+Computational method: Semantic reasoning combined with QKD
+Input: Identity and operational context
+Output: Authorization and session decision","Security property or objective: Session confidentiality and semantic authorization
+Verification mechanism: Authorization validation cases in simulated microgrid
+Evaluation design: Simulated microgrid; TLS/PKI comparison and access validation case studies
+Main results: 435 ms connection establishment; 42 access cases with 100% accuracy reported
+Refinement mechanism: Adaptive policies are exercised against context changes. Adaptive behavior or configuration contrast is evaluated as part of the method; guided correction by a finding is not documented"
+R2-P03,Krishnan2024,C,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,5G cellular IoT,Provisioning and identity,Identity and manifest,Provisioning and verification status,"System type: 5G cellular IoT
+Architectural activity: Provisioning and identity","Knowledge source: GSMA IoT-SAFE, manifests, and integration policies
+Computational method: Validation with smart contracts and eSIM/SDN provisioning
+Input: Identity and manifest
+Output: Provisioning and verification status","Security property or objective: Device identity and secure provisioning
+Verification mechanism: Validation of provisioning and policies in simulation and experimental bank
+Evaluation design: Simulation and experimental platform; contrast with other mechanisms
+Main results: Evidence of feasibility and characterization of secure provisioning
+Refinement mechanism: Initial validation; no reevaluated correction documented"
+R2-P05,Duran2025,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Inference service for code models,Deployment configuration selection,Models and workloads,Configuration recommendations,"System type: Inference service for code models
+Architectural activity: Deployment configuration selection","Knowledge source: 12 SLM; motor/provider configurations and measurements
+Computational method: Comparative configuration experimentation
+Input: Models and workloads
+Output: Configuration recommendations","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Experimental Design with Engine and Provider Combinations; Zenodo Package
+Main results: Energy, duration, and resource comparison; PyTorch with CUDA shows the highest reported energy savings
+Refinement mechanism: The study compares deployment alternatives"
+R2-P06,PerezSoler2026,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Task-oriented chatbots,"Design, validation, migration",Chatbot model or implementation,"Diagnostics, design or migrated artifact","System type: Task-oriented chatbots
+Architectural activity: Design, validation, migration","Knowledge source: 15 platforms; metamodel, validation rules, and platform constraints
+Computational method: Model-driven engineering and recommender
+Input: Chatbot model or implementation
+Output: Diagnostics, design or migrated artifact","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: 291 chatbots; validation, expressiveness, and Dialogflow/Rasa migration; public artifacts
+Main results: Conga detects issues and automates part of the migration; reporting losses or expressiveness constraints
+Refinement mechanism: Validation produces diagnostics and migration generates artifacts; there is no explicit repair cycle for the same findings with reevaluation"
+R2-P07,Lu2026,T,General software architecture and development,"Testing, verification, and evaluation",Yes,Luna tax agent,Architecture evaluation and decisions,Architecture and scenarios,"Decisions, risks and expected measures","System type: Luna tax agent
+Architectural activity: Architecture evaluation and decisions","Knowledge source: Scenarios and quality attributes catalog
+Computational method: Scenario-based structured analysis applied to classification and retrieval components
+Input: Architecture and scenarios
+Output: Decisions, risks and expected measures","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Qualitative Real Case with Explicit Scenarios of Accuracy, Explainability, and Privacy
+Main results: Scenario-to-decision tracing and adjustments; target scenario percentages are criteria, not measured results
+Refinement mechanism: Scenarios report architectural adjustments without documented post-measurement of the same criteria"
+R2-P08,Compagnucci2026,T,Distributed systems and domain-specific applications,"Observability, diagnosis, and evolution",Yes,Distributed federated learning,Runtime architectural reconfiguration,Training telemetry,Pattern activation or deactivation,"System type: Distributed federated learning
+Architectural activity: Runtime architectural reconfiguration","Knowledge source: Round metrics, operational state, and three-pattern catalog
+Computational method: LLM agents coordinated by voting, roles, or debate
+Input: Training telemetry
+Output: Pattern activation or deactivation","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Experimental comparison with static configurations and coordination strategies; results on Zenodo
+Main results: Performance dependent on strategy, data, and coordination cost
+Refinement mechanism: Round metrics guide pattern changes and are re-measured in subsequent rounds"
+R2-P10,Castiglione2025,C,General software architecture and development,Requirements engineering and analysis,Yes,Regulatory cybersecurity requirements engineering,Modeling and regulatory traceability,Directives,"Queryable classes, relationships and obligations","System type: Regulatory cybersecurity requirements engineering
+Architectural activity: Modeling and regulatory traceability","Knowledge source: Security directives, OASIS, and legal concepts
+Computational method: Semi-automated conversion of regulatory text to ontology
+Input: Directives
+Output: Queryable classes, relationships and obligations","Security property or objective: Formalization of requirements derived from cybersecurity directives
+Verification mechanism: Validation of obligation representation
+Evaluation design: Illustrative applications to directives; authors indicate lack of standardized metrics
+Main results: Represents obligations and directive agents as NIS 2; provides examples of transformation verification.
+Refinement mechanism: Shows initial ontology development; does not show security correction and reverification."
+R2-P11,DAmbrosio2025,F,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Microservice-based drone control,Redesign and resilience evaluation,Architecture and scenarios,"Exposure, controls and modular design","System type: Microservice-based drone control
+Architectural activity: Redesign and resilience evaluation","Knowledge source: NIST 800-53, MITRE ATT&CK, STPA-Sec, and threat graphs
+Computational method: Threat modeling and dependency analysis applied to redesign
+Input: Architecture and scenarios
+Output: Exposure, controls and modular design","Security property or objective: Resilience and isolation of UAV system components
+Verification mechanism: Resilience evaluation in test environments
+Evaluation design: Experimental Bank; Architecture and Scenario Comparison; Article Repository
+Main results: Evidence of isolation and limited resilience within tested scenarios
+Refinement mechanism: Initial design weakness diagnosis guides modularization and evaluates the resulting architecture under comparable scenarios"
+R2-P12,Toumi2026,T,General software architecture and development,"Observability, diagnosis, and evolution",Yes,Enterprise architecture,"Observability, traceability, and diagnostics",Traces and architectural knowledge,"Queries, deviations and visualization","System type: Enterprise architecture
+Architectural activity: Observability, traceability, and diagnostics","Knowledge source: Logs, architectural models, and decisions
+Computational method: LLM, semantic search, and graph reasoning
+Input: Traces and architectural knowledge
+Output: Queries, deviations and visualization","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Design Science Research and expert panel with concrete cases
+Main results: Perceived utility in governance and traceability; primarily qualitative evaluative evidence
+Refinement mechanism: Deviation guidance informs governance decisions; there is no documentation of reevaluated intervention within the same system"
+R2-P13,Ramonell2023,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Digital twins of built assets,"Design, data integration, and data updates",Models and signals,Integrated Neo4j graph and API queries,"System type: Digital twins of built assets
+Architectural activity: Design, data integration, and data updates","Knowledge source: BIM/IFC, IoT, and Processes; Linked Ontologies
+Computational method: Graph transformation and update via microservices
+Input: Models and signals
+Output: Integrated Neo4j graph and API queries","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Building and bridge demonstrators; Tables 4–8
+Main results: Links BIM, sensors, and processes; demonstrates graph update and data consumption.
+Refinement mechanism: Data updates are part of the normal flow; no guided refinement by evaluation is documented"
+R2-P15,Abughazala2026,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Data-intensive applications,Design and generation of checks,DAT models,Data quality checks,"System type: Data-intensive applications
+Architectural activity: Design and generation of checks","Knowledge source: Metamodel, architectural descriptions, and quality rules
+Computational method: Model-driven engineering and code generation
+Input: DAT models
+Output: Data quality checks","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Cases and effectiveness and time evaluation; pp. 12–15
+Main results: Repeatable validation generation; efficiency measurements are reported
+Refinement mechanism: Data checks identify data issues that guide actions; their closure is not accredited with repeated control"
+R2-P16,Park2026,C,Distributed systems and domain-specific applications,"Testing, verification, and evaluation",Yes,Industrial manufacturing execution system,Code review and CI verification,Code changes and dependencies,Findings and verifiable explanations,"System type: Industrial manufacturing execution system
+Architectural activity: Code review and CI verification","Knowledge source: Application code, database artifacts and CLDG dependencies
+Computational method: Neuro-symbolic analysis with deterministic graph and LLM
+Input: Code changes and dependencies
+Output: Findings and verifiable explanations","Security property or objective: Identification of security defects in code changes
+Verification mechanism: Defensive findings comparison in MES PR
+Evaluation design: 342 PR; comparison of SAST, LLM only, and CLDG+LL
+Main results: 12/12 SQLi findings and 8/8 detected blocks; reported accuracy of 87.0%
+Refinement mechanism: Findings and explanations support review; no reevaluation of the same security corrections"
+R2-P18,GallofreOcana2023,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Journalistic knowledge platforms,Architectural Design and Integration,Text resources and knowledge bases,Integrated platforms,"System type: Journalistic knowledge platforms
+Architectural activity: Architectural Design and Integration","Knowledge source: Patterns, projects, prototypes, and linked knowledge
+Computational method: Composition of recovery, analysis, and semantic representation modules
+Input: Text resources and knowledge bases
+Output: Integrated platforms","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Validation of reference architecture with prior projects and prototypes
+Main results: Patterns and services test coverage of capabilities in journalistic contexts
+Refinement mechanism: Validation characterizes coverage and limits"
+R2-P19,Wermann2025,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Kubernetes digital twins,Modeling and deployment,Models and parameters,"Services, resources and scaling policies","System type: Kubernetes digital twins
+Architectural activity: Modeling and deployment","Knowledge source: Open twin models and infrastructure rules
+Computational method: Kubernetes Operators and Event-Based Scaling
+Input: Models and parameters
+Output: Services, resources and scaling policies","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Smart city prototype; three scenarios with operational and cost metrics
+Main results: Reported cost savings of 60–80% under compared configurations
+Refinement mechanism: Scaling rules react to demand. Adaptive behavior or configuration contrast is evaluated as part of the method; no guided correction is documented."
+R2-P20,Kosse2025,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Semantic twins in construction,Modular Design and Integration,Manufacturing models and data,Interoperable architecture and prototype,"System type: Semantic twins in construction
+Architectural activity: Modular Design and Integration","Knowledge source: AAS, linked submodels and information containers
+Computational method: Composition of modules and semantic integration
+Input: Manufacturing models and data
+Output: Interoperable architecture and prototype","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Precast Concrete Case; Implementation and Reflection
+Main results: Evidence of composition and access to distributed data in the case
+Refinement mechanism: Reports initial implementation of the architecture."
+R2-P21,Luschi2026,T,Distributed systems and domain-specific applications,Requirements engineering and analysis,Yes,Software as a medical device,Failure analysis for risk-informed design,"1,048 annotated records",Software failure categories,"System type: Software as a medical device
+Architectural activity: Failure analysis for risk-informed design","Knowledge source: FDA MAUDE and literature taxonomy
+Computational method: Supervised NLP, K-modes clustering, and labeling
+Input: 1,048 annotated records
+Output: Software failure categories","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Classifier comparison and evaluation on reports 2022–2024
+Main results: Taxonomy and classification of failures to inform risk design and management
+Refinement mechanism: Risk classification and recommendations; software artifact is not modified or reevaluated"
+R2-P23,Fernandes2026,T,APIs and middleware,"Integration, deployment, and DevSecOps",Yes,Agent for agri-food traceability,Tool and API integration,Question,Tool query and traceable answer,"System type: Agent for agri-food traceability
+Architectural activity: Tool and API integration","Knowledge source: Documentation, APIs, and blockchain event streams
+Computational method: LLM, MCP, and execution with LangGraph/Gemini Live
+Input: Question
+Output: Tool query and traceable answer","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Conceptual proof with two backends and query scenarios
+Main results: Demonstrates access to heterogeneous sources; access control described with limited scope of evaluation.
+Refinement mechanism: Initial integration comparison; without improvement sequence and new verification"
+R2-P24,Zagar2025,C,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Medical LLM inference at the edge and in the fog,Inference and privacy architecture,Inference request and resources,Placement and response,"System type: Medical LLM inference at the edge and in the fog
+Architectural activity: Inference and privacy architecture","Knowledge source: Execution context, resources, and data sensitivity
+Computational method: Edge/fog inference routing and SpeziLLM
+Input: Inference request and resources
+Output: Placement and response","Security property or objective: Health data privacy during inference
+Verification mechanism: Evaluation measures performance and feasibility
+Evaluation design: Open reference; resource and performance comparison
+Main results: Evidence of feasibility, time, and costs; preservation of the execution environment as a privacy measure
+Refinement mechanism: Evaluates execution modes and availability; no documentation of privacy reverification"
+R2-P25,Chen2025,T,Microservice architectures and migration,"Design, generation, and re-architecting",Yes,Microservice-based semantic mapping tool,Design of Integration and Mapping Generation,Tables and annotations,Reusable mappings,"System type: Microservice-based semantic mapping tool
+Architectural activity: Design of Integration and Mapping Generation","Knowledge source: Ontologies and Interactive Annotations
+Computational method: YARRRML generation and RDF transformation
+Input: Tables and annotations
+Output: Reusable mappings","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Usage example and descriptive comparison of features
+Main results: Exports interoperable mappings; functional comparison against alternative tools
+Refinement mechanism: The user constructs mappings; without verification cycle and new evaluation"
+R2-P26,Blanco2023,C,Distributed systems and domain-specific applications,"Testing, verification, and evaluation",Yes,Industrial cyber-physical systems,Security requirement validation and diagnosis,CPS requirements,Inconsistencies and verification results,"System type: Industrial cyber-physical systems
+Architectural activity: Security requirement validation and diagnosis","Knowledge source: ENISA, OWASP y modeled requirements
+Computational method: Ontology and Automated Reasoning
+Input: CPS requirements
+Output: Inconsistencies and verification results","Security property or objective: Consistency and completeness of CPS security requirements
+Verification mechanism: Semantic requirements verification
+Evaluation design: Experimental validation with scenarios and requirement rules
+Main results: Demonstrates diagnosis of incompatibilities and missing requirements.
+Refinement mechanism: Diagnosis identifies requirements to correct; incomplete evidence of individual change re-verification"
+R2-P27,Bilenchi2025,T,APIs and middleware,"Design, generation, and re-architecting",Yes,OWL middleware for edge computing,Design and selection of component,Ontologies,Representation and queries with lower resource consumption,"System type: OWL middleware for edge computing
+Architectural activity: Design and selection of component","Knowledge source: OWL 2, RDF, and ontology corpus
+Computational method: Optimized ontology processing in C
+Input: Ontologies
+Output: Representation and queries with lower resource consumption","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Comparative Benchmark Against OWL Tools with Linked Data
+Main results: Measures memory usage and parsing times in evaluated configurations
+Refinement mechanism: Optimization and comparison of implementations; without guided evaluation loop tracing"
+R2-P28,Stein2026,T,General software architecture and development,Requirements engineering and analysis,Yes,LLM-assisted requirements engineering,Requirement extraction and evaluation,Documents and prompts,Requirements and assessments,"System type: LLM-assisted requirements engineering
+Architectural activity: Requirement extraction and evaluation","Knowledge source: Reference requirements, instructions, and case context
+Computational method: Comparison of LLMs and prompting strategies across five phases
+Input: Documents and prompts
+Output: Requirements and assessments","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Football application with 35 requirements; metrics and expert judgment
+Main results: Reports precision, exhaustiveness, and F1 scores for strategy combinations
+Refinement mechanism: Results guide strategy selection; no documentation of repeating evaluation after correcting the same artifact"
+R2-P29,Lamp2021,C,Distributed systems and domain-specific applications,"Testing, verification, and evaluation",Yes,Power distribution systems,Collaborative cyber risk assessment,Scenario and infrastructure,Risk assessment,"System type: Power distribution systems
+Architectural activity: Collaborative cyber risk assessment","Knowledge source: Interdependencies, assets, and impact metrics
+Computational method: Dependency graph and risk calculation ExSol
+Input: Scenario and infrastructure
+Output: Risk assessment","Security property or objective: Characterization of cyber risk in energy infrastructure
+Verification mechanism: Evaluates risk estimates and scenarios.
+Evaluation design: Three experiments on infrastructure changes, scenarios, and a real-world example
+Main results: Distinguishes effects of interdependencies and infrastructure changes on risk estimates
+Refinement mechanism: Risk recalculation in infrastructure configurations; limited evidence of specific correction guided by findings"
+R2-P30,Huang2022,T,Distributed systems and domain-specific applications,"Observability, diagnosis, and evolution",Yes,Smart home services,Customization and composition at runtime,Instructions and state,Actions and services,"System type: Smart home services
+Architectural activity: Customization and composition at runtime","Knowledge source: Dynamic graph context of devices and services
+Computational method: Natural language interpretation with graph context
+Input: Instructions and state
+Output: Actions and services","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Real home; comparison with rules and Almond, top-k metrics
+Main results: Improved instruction recognition under reported conditions
+Refinement mechanism: Personalization and context updates are functionality without a repair evaluation cycle"
+R2-P34,Lin2025,T,Distributed systems and domain-specific applications,"Observability, diagnosis, and evolution",Yes,Edge task scheduling,Execution assignment and adaptation,Tasks and capacities,Allocation and knowledge update,"System type: Edge task scheduling
+Architectural activity: Execution assignment and adaptation","Knowledge source: Semantic task graph, resources, and network state
+Computational method: A* with graph and policy gradient
+Input: Tasks and capacities
+Output: Allocation and knowledge update","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Python Simulation, NetworkX and NumPy; comparison by load and semantics
+Main results: 92% success rate under containment with a 40.6% reduction in queue in the reported scenario
+Refinement mechanism: Graph and policy updates use operational signals. Adaptive behavior or configuration contrast is evaluated as part of the method; no guided correction by a finding is documented."
+R2-P35,Ma2025,C,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Heterogeneous oil industry software,"Module reusability, adaptation, and protection",Request and modules,Composition and usage controls,"System type: Heterogeneous oil industry software
+Architectural activity: Module reusability, adaptation, and protection","Knowledge source: Function metadata, knowledge graph, and digital twin state
+Computational method: Semantic matching, RL and blockchain controls
+Input: Request and modules
+Output: Composition and usage controls","Security property or objective: Detection and traceability of security events
+Verification mechanism: Contextual control trials in the petroleum sector
+Evaluation design: Operations data; SOA contrast and security verification
+Main results: 42% improvement reported in reusability, 99.1% detection reported, and 100% traceability in the published scenario
+Refinement mechanism: Adapts composition and evaluates controls; no individual security correction and re-verification"
+R2-P36,Carvalho2026,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Architectural decisions on agile boards,Hypothesis formulation and evaluation,Architecture context,"Hypotheses, plans and decision links","System type: Architectural decisions on agile boards
+Architectural activity: Hypothesis formulation and evaluation","Knowledge source: Patterns and decision knowledge; Trello context
+Computational method: LLM with RAG for hypothesis and planning
+Input: Architecture context
+Output: Hypotheses, plans and decision links","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Controlled study with professionals; expert reference and usability evaluation
+Main results: Supports documentation, alignment with patterns, and hypothesis discussion
+Refinement mechanism: Hypotheses are contrasted with a reference; there is no documented architectural change cycle and new evaluation"
+R2-P37,Qiu2020,T,Microservice architectures and migration,"Observability, diagnosis, and evolution",Yes,Cloud microservice applications,Performance anomaly diagnosis,Telemetry and anomaly,Probable causes,"System type: Cloud microservice applications
+Architectural activity: Performance anomaly diagnosis","Knowledge source: Operational metrics and causal dependencies
+Computational method: Causal mining, graph, and root cause analysis
+Input: Telemetry and anomaly
+Output: Probable causes","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Cloud-Native Bank with Simulated Anomalies and Effectiveness Evaluation
+Main results: Superior precision and exhaustiveness exceeding 80% for the majority of evaluated services
+Refinement mechanism: Diagnosis of causes; without corrective intervention and documented reevaluation"
+R2-P38,Krauss2021,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Distributed health terminology service,"CI/CD, packaging, and updates",Vocabulary versions,Deployable RDF packages,"System type: Distributed health terminology service
+Architectural activity: CI/CD, packaging, and updates","Knowledge source: SPHN terminology and conversion rules
+Computational method: Semantic automated conversion and CI/CD pipeline
+Input: Vocabulary versions
+Output: Deployable RDF packages","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Operational implementation; descriptive measurement of an execution
+Main results: Versioned interoperable packages; full execution near 40 minutes
+Refinement mechanism: Automated versioning and delivery; no guided refinement based on evaluation results"
+R2-P39,Wen2026,C,General software architecture and development,"Testing, verification, and evaluation",Yes,Cloud service assurance,Security context construction and review,Incomplete evidence,"Gap, validation record and updated context","System type: Cloud service assurance
+Architectural activity: Security context construction and review","Knowledge source: SACO, regulatory profile, provenance, and explicit states
+Computational method: Ontology and Gap-Governed Validation
+Input: Incomplete evidence
+Output: Gap, validation record and updated context","Security property or objective: Admissibility of security assurance claims
+Verification mechanism: Semantic admissibility verification; illustrative scope
+Evaluation design: Illustrative Case with Descriptive Contrast Against Conventional Assurance
+Main results: Documents that the admissibility of a confidentiality statement is blocked until evidence is validated
+Refinement mechanism: Detects a context gap, incorporates verified evidence, and reevaluates the admissibility of the same statement; semantic scope."
+R2-P40,Feidakis2021,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,DESMOS IoT ecosystem,"Integration, pilot testing, and data protection",Reports and signals,Localization and alert management,"System type: DESMOS IoT ecosystem
+Architectural activity: Integration, pilot testing, and data protection","Knowledge source: Events, BLE signals, participant data, and semantic models
+Computational method: Semantic reasoning, event exchange, and IoT localization
+Input: Reports and signals
+Output: Localization and alert management","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Two pilots, operational indicators, and UEQ with trend reference
+Main results: Integrates emergency reports and localization; descriptively compares user experience with UEQ trend
+Refinement mechanism: Pilots report improved experience and accuracy; incomplete evidence of reevaluating the same corrections"
+R2-P41,Spyropoulos2025,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Semantic police records system,Semantic ETL Design and Interoperability,Domain reports,Queryable graph,"System type: Semantic police records system
+Architectural activity: Semantic ETL Design and Interoperability","Knowledge source: Narrative reports and entity vocabularies
+Computational method: Extraction with LLM and RDF conversion
+Input: Domain reports
+Output: Queryable graph","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Conceptual proof with narrative documents
+Main results: Entity and relation formalization in a triplestore
+Refinement mechanism: No documentation of artifact correction and reevaluation"
+R2-P42,Masri2026,T,General software architecture and development,"Observability, diagnosis, and evolution",Yes,Linux server observability,Automated log analysis,Logs,Estimated severity,"System type: Linux server observability
+Architectural activity: Automated log analysis","Knowledge source: journalctl and examples for recovery
+Computational method: SLM/SRLM with zero-shot, few-shot, and RAG
+Input: Logs
+Output: Estimated severity","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Nine models and three configurations on real logs
+Main results: Qwen3-4B with RAG achieves reported 95.6% accuracy
+Refinement mechanism: Configuration comparison without result-guided update cycles"
+R2-P43,Soma2026,T,General software architecture and development,"Integration, deployment, and DevSecOps",Yes,Low-code enterprise automation,Design of Integration and Orchestration,Requests and context,Workflow actions and validated responses,"System type: Low-code enterprise automation
+Architectural activity: Design of Integration and Orchestration","Knowledge source: Process, request, template, and routing rule context
+Computational method: LLMFlow and Microsoft Power Platform
+Input: Requests and context
+Output: Workflow actions and validated responses","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Three deployments and comparison with traditional BPM; load testing
+Main results: 92% reported processing accuracy and 132 requests/second in the load scenario
+Refinement mechanism: Compare integration strategies and benefits. Adaptive behavior or configuration contrast is evaluated as part of the method; no guided correction based on findings is documented."
+R2-P44,Cedillo2024,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Fog computing for ambient assisted living,"Design, generation, and deployment",Specifications,Application and deployment artifacts,"System type: Fog computing for ambient assisted living
+Architectural activity: Design, generation, and deployment","Knowledge source: FOGAAL domain model and transformation rules
+Computational method: DSL in model-driven engineering
+Input: Specifications
+Output: Application and deployment artifacts","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Empirical evaluation with tasks and documented comparison approach
+Main results: Evidence of effort and utility of abstractions for designing fog applications
+Refinement mechanism: Evaluates development and deployment methods; no artifact review followed by reevaluation"
+R2-P45,Park2026b,C,Distributed systems and domain-specific applications,Requirements engineering and analysis,Yes,Cyber-physical-social systems,Risk assessment and control selection,System description and evidence,Risk estimates,"System type: Cyber-physical-social systems
+Architectural activity: Risk assessment and control selection","Knowledge source: Assets, dependencies, and risk evidence
+Computational method: Multi-perspective models and criticality/risk assessment
+Input: System description and evidence
+Output: Risk estimates","Security property or objective: Security risk assessment in cyber-physical systems
+Verification mechanism: Consistency and utility evaluation of scoring, distinct from control testing
+Evaluation design: Experimentally Described Case and Comparison on Pages 20–23
+Main results: Evidence of risk differentiation from cyber, physical, and social perspectives
+Refinement mechanism: Evaluation guides control prioritization; complete execution traceability and correction verification are lacking"
+R2-P46,Hosseini2025RQone,C,Distributed systems and domain-specific applications,Requirements engineering and analysis,Yes,Industrial control systems,Security elicitation and validation in design,Architecture model and target level,Requirements and compliance checks,"System type: Industrial control systems
+Architectural activity: Security elicitation and validation in design","Knowledge source: IEC 62443, ontology, zones, and conduits
+Computational method: Ontological reasoning and requirement verification
+Input: Architecture model and target level
+Output: Requirements and compliance checks","Security property or objective: Requirements consistency and IEC 62443 compliance
+Verification mechanism: Verification in an industrial design model
+Evaluation design: Industrial Case, Semantic Metrics, and Comparison with Expert
+Main results: Interpretability 0.6 reported; the reasoner assists in identifying applicable requirements and non-conformities
+Refinement mechanism: Contextual feedback during design; no explicit chain for subsequent individual modifications that have been verified"
+R2-P47,Cao2020,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Mechatronic systems with embedded software,Synergistic design and early defect detection,Functions and constraints,Coordinated subsystem design,"System type: Mechatronic systems with embedded software
+Architectural activity: Synergistic design and early defect detection","Knowledge source: Formal functional models and physical-software flows
+Computational method: Functional representation and coordinated decomposition
+Input: Functions and constraints
+Output: Coordinated subsystem design","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Mechatronics Design Case and Artifact Derivation
+Main results: Identifies constraints and interfaces between physical and software design
+Refinement mechanism: Findings guide design adjustments; a new end-to-end check of the same criterion is lacking"
+R2-P48,Michael2024,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Complex assistance systems,Design and evaluation of reference architecture,Requirements and model,"Components, flows and case design","System type: Complex assistance systems
+Architectural activity: Design and evaluation of reference architecture","Knowledge source: Common functional requirements and running models
+Computational method: Model-based and reusable components architecture
+Input: Requirements and model
+Output: Components, flows and case design","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Mapping two distinct domain systems to the architecture
+Main results: Description of requirement coverage and structural reusability in cases
+Refinement mechanism: Documents application and comparison of the architecture."
+R2-P49,Gil2025,T,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Coupled digital twins,Composition and consistency verification,Configuration and structure,Graph and consistency results,"System type: Coupled digital twins
+Architectural activity: Composition and consistency verification","Knowledge source: Co-simulation configurations, physical structure, and ontology
+Computational method: Semantic elevation and model queries
+Input: Configuration and structure
+Output: Graph and consistency results","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Co-simulation Cases and DTaaS Architecture Evaluation
+Main results: Exposes coupling inconsistencies and enables semantic inspection
+Refinement mechanism: Consistency checks indicate inconsistencies to resolve; incomplete evidence of a paired correction and revalidation cycle"
+R2-P51,Aggour2024,T,Distributed systems and domain-specific applications,"Integration, deployment, and DevSecOps",Yes,Materials data federation,Design of Semantic Repository and Integration,Data from multiple repositories,Federated access and answers,"System type: Materials data federation
+Architectural activity: Design of Semantic Repository and Integration","Knowledge source: Material Ontologies and Federated Data Graphs
+Computational method: SADL/SemTK and queries on the semantic layer
+Input: Data from multiple repositories
+Output: Federated access and answers","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Additive manufacturing cases and coatings
+Main results: Semantic query demonstrations and record linkage across sources
+Refinement mechanism: Demonstration of integration without reevaluated correction cycle"
+R2-P52,Greco2025,T,General software architecture and development,"Design, generation, and re-architecting",Yes,Big data platforms,Logical modeling and cataloging,Models and metadata,Extensible catalog,"System type: Big data platforms
+Architectural activity: Logical modeling and cataloging","Knowledge source: Platform entity ontology and metadata
+Computational method: Platform representation as graphs with Data Platform Shaper
+Input: Models and metadata
+Output: Extensible catalog","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Study with eight users, Likert scale, and participant-discussed qualitative comparison
+Main results: Favorable extensibility and type creation evaluation; need to improve property definitions
+Refinement mechanism: User evaluation identifies improvements without a second evaluation of a modified version"
+R2-P53,Yin2022,T,Distributed systems and domain-specific applications,"Observability, diagnosis, and evolution",Yes,Cloud multimodel data engine,Design and scaling of resources,Queries and workload,Execution and resource reallocation,"System type: Cloud multimodel data engine
+Architectural activity: Design and scaling of resources","Knowledge source: Data models, queries, and resource usage monitoring
+Computational method: Multimodal engine and elastic assignment algorithm
+Input: Queries and workload
+Output: Execution and resource reallocation","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Experimental comparisons of processing and scaling
+Main results: Evidence of cross-query execution and demand-based scaling
+Refinement mechanism: Adaptation is observed during execution. Adaptive behavior or configuration contrast is evaluated as part of the method; no guided correction by a finding is documented."
+R2-P54,Rohith2026,C,Distributed systems and domain-specific applications,"Observability, diagnosis, and evolution",Yes,6G hospital IoMT networks,Runtime protection and evaluation,Telemetry and context,Security decisions and alerts,"System type: 6G hospital IoMT networks
+Architectural activity: Runtime protection and evaluation","Knowledge source: MITRE D3FEND, network context, and Zero Trust policies
+Computational method: Microsegmentation and blockchain-based trust evaluation
+Input: Telemetry and context
+Output: Security decisions and alerts","Security property or objective: Access control and resilience in IoMT networks
+Verification mechanism: Security indicators in simulation
+Evaluation design: MATLAB Simulation; comparative metrics, without physical hospital bank
+Main results: Simulated detection results, latency, and other security and performance metrics
+Refinement mechanism: Adaptive Policies During Simulation. Adaptive behavior or configuration contrast is evaluated as part of the method; no guided correction by a finding is documented."
+R2-P55,Liu2026,T,APIs and middleware,"Integration, deployment, and DevSecOps",Yes,River basin twins and data middleware,Integration and interoperability,Source data,Aligned entities and synchronized data,"System type: River basin twins and data middleware
+Architectural activity: Integration and interoperability","Knowledge source: Watershed ontologies, heterogeneous sources, and alignment rules
+Computational method: Graph, weighted fusion, and middleware synchronization
+Input: Source data
+Output: Aligned entities and synchronized data","Security property or objective: No primary technical cybersecurity objective
+Verification mechanism: Overall study objective evaluation
+Evaluation design: Comparison in three modes with defined indicators
+Main results: Comparative results of synchronization, alignment, and interoperability
+Refinement mechanism: Data synchronization is functionality; software correction and documented reevaluation are lacking"
+R2-P56,Albalwy2026,C,Distributed systems and domain-specific applications,"Design, generation, and re-architecting",Yes,Interinstitutional exchange of medical records,Design and verification of access control,Credentials and policy,Proof and access decision,"System type: Interinstitutional exchange of medical records
+Architectural activity: Design and verification of access control","Knowledge source: Role-Based Policies, Credentials, and Authorization Constraints
+Computational method: zk-SNARK tests, smart contracts, and encrypted storage
+Input: Credentials and policy
+Output: Proof and access decision","Security property or objective: Authorization that preserves the privacy of health credentials
+Verification mechanism: Control tests and policies in prototype scenarios
+Evaluation design: Authorized and denied scenarios; latency and cost metrics; comparison of approaches
+Main results: Evidence of policy application and attribute non-disclosure within the test model
+Refinement mechanism: Authorization design tests; no correction and new verification of the same rule"
