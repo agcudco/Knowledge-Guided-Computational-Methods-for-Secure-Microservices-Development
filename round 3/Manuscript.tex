@@ -143,7 +143,7 @@ Tel.: +593 996 824 308 (A.G.C.P.)
 % Abstract (Do not insert blank lines, i.e. \\)
 
 \abstract{
-Secure microservices development requires integrating specialized knowledge into engineering decisions, artifact generation, security verification, and refinement. This systematic literature review examines computational methods, knowledge representations, and evaluation mechanisms supporting these activities. Following Kitchenham's guidelines and PRISMA 2020, five bibliographic databases and citation searching were used to identify studies published between January 2020 and September 2026. The synthesis comprises 112 primary studies: ten focused studies (8.93\%), 35 complementary security studies (31.25\%), and 67 transferable methodological studies (59.82\%). Within the focused subset, testing, verification, and evaluation predominate (5/10; 50\%), while retrieval and language-model-based methods, DevSecOps automation, and statistical methods and machine learning are the most frequent computational families. Explicit security verification is reported in 7/10 focused studies (70\%), and 2/10 (20\%) document complete refinement and reassessment cycles. However, the reviewed evidence does not establish end-to-end vulnerability remediation and subsequent security verification in microservice source code or architecture, a gap that persists in the quality-based sensitivity analysis. Based on these findings, a conceptual framework grounded in six design requirements integrates lifecycle activities, contextualized knowledge management, guided artifact generation, independent security verification, controlled refinement, and evidence traceability. Despite literature retrieval limitations and methodological heterogeneity, the framework establishes a foundation for subsequent ex ante evaluation and empirical validation of continuous vulnerability reduction.
+Secure microservices development requires integrating specialized knowledge into engineering decisions, artifact generation, security verification, and refinement. This systematic literature review examines computational methods, knowledge representations, and evaluation mechanisms supporting these activities. Following Kitchenham's guidelines and PRISMA 2020, five bibliographic databases and citation searching were used to identify studies published between January 2020 and September 2026. The synthesis includes 112 primary studies (10 focused, 35 complementary security, and 67 transferable methodological studies) and excludes the supplementary OpenAlex citation-search results. Within the focused subset, testing, verification, and evaluation predominate (5/10; 50\%), while retrieval and language-model-based methods, DevSecOps automation, and statistical methods and machine learning are the most frequent computational families. Explicit security verification is reported in 7/10 focused studies (70\%), and 2/10 (20\%) document complete refinement and reassessment cycles. Across the 112 included studies, none documented a complete cycle from vulnerability identification through an executed correction to re-verification of the same vulnerability in microservice code or architecture. This result held in the quality-based sensitivity analysis. Based on these findings, a conceptual framework grounded in six design requirements integrates lifecycle activities, contextualized knowledge management, guided artifact generation, independent security verification, controlled refinement, and evidence traceability. Despite literature retrieval limitations and methodological heterogeneity, the framework establishes a foundation for subsequent ex ante evaluation and empirical validation of continuous vulnerability reduction.
 }
 
 \keyword{Microservice architectures; Secure software development; Knowledge-guided computational methods; Knowledge representation; Security verification; Vulnerability remediation; Evaluation-guided refinement; Systematic literature review}
@@ -288,6 +288,9 @@ RQ4 & How are analysis or evaluation results used to guide software adaptation, 
 \end{tabularx}
 \end{table}
 \unskip
+
+The review protocol was not registered or published in advance.
+Supplementary Material S1 describes the protocol and search strategy.
 
 \subsection{Information Sources and Search Strategy}
 \label{subsec:estrategia}
@@ -439,13 +442,12 @@ verification mechanisms, and refinement strategies. Evidence for each
 research question was coded as \emph{Yes}, \emph{Partial}, or \emph{No}
 according to its sufficiency and scope.
 
-Study-level C1--C3 decisions followed the operational definitions in
-Section~\ref{subsec:criterios}. The classifications of the ten focused
-studies were checked against their full texts. The classifications of
-the 35 complementary security studies were based on the study-level
-extraction records. Supplementary Material S4 records the decision
-and supporting evidence for each criterion, including the full-text
-locations checked for the focused studies. Study identifiers link
+Study-level C1--C3 decisions followed the definitions in
+Section~\ref{subsec:criterios}. Full-text assessment covered all three
+criteria for the ten focused studies and nine of the 35 complementary
+studies. It covered C1 for 23 complementary studies in total, including
+those nine. Extraction records supported the remaining judgments. S4
+documents the decisions and their evidence. Study identifiers link
 the C1 decisions to the application context and architectural activity
 in S5, the C2 decisions to the security objectives and verification
 mechanisms in S7, and the C3 decisions to the knowledge sources,
@@ -542,39 +544,39 @@ Database searches identified 795 records. Before screening, 352 records
 were removed through bibliographic grouping (96), administrative exclusion
 (1), publication date filtering (217), and document type filtering (38).
 Of the 443 records screened, 117 were excluded and 326 reports were sought
-for retrieval. The selection register lists 190 reports as not retrieved.
-Of the remaining 136 reports, 58 were excluded. Bibliographic evidence supported 35 exclusions; 18 were recorded in the full-text assessment category, two were excluded outside the review scope (EC2), and three fell below the methodological quality threshold. The 18 records have documentary eligibility evidence and locators; this is not an assertion of independent full-text verification. The two separate scope exclusions have an explicit full-text evidence basis in S02. The remaining 78 studies were included in the synthesis.
+for retrieval. Of the 159 reports retrieved, 78 were included, 66 were
+excluded at eligibility assessment, and 15 recovered through the access
+check were outside the synthesis. The other 167 reports were not retrieved.
 
-The provenance register attributes 34 additional studies to citation searching and records October 29, 2026, as the reported search date. Original search-event logs are unavailable; the 34 one-step citation relationships were reconstructed retrospectively. These studies, together with the database-derived studies,
-yield a corpus of 112 studies. Of these, 45 provided direct security
-evidence and 67 provided transferable methodological evidence.
-Supplementary Material S2 documents the study-level selection decisions
-and their supporting evidence.
+The synthesis comprised 112 studies, including 34 identified through
+citation searching. The selection register records October 29, 2026, as the
+search date. Bibliographic evidence supports the reconstructed citation links.
+Of the 112 studies, 45 provided direct security evidence and 67 provided
+transferable methodological evidence. Figure~\ref{fig:prisma} summarizes the selection
+flow. Supplementary Material S2 presents the record-level outcomes and
+their evidence basis.
 
-A supplementary one-step citation search was conducted in OpenAlex on
-December 9, 2026 (Ecuador time), using the 10 focused and 35 complementary
-studies as seeds. The search identified 1,557 distinct works through
-backward citation searching and 656 through forward citation searching.
-Nine works appeared in both sets, yielding 2,204 distinct candidates.
-These counts refer to the identification stage. Supplementary Material
-S2 documents the search procedure and the results for each seed.
+A supplementary one-step OpenAlex search on December 9, 2026 (Ecuador
+time), used 45 seeds (10 focused and 35 complementary security studies).
+It identified 2,204 unique candidates across backward and forward searches.
+This search was limited to candidate identification. Supplementary Material
+S2 reports the search procedure and results by seed.
 
-The database search strings retrieved four of the ten focused studies
-in the known-relevant set. Scopus retrieved three studies, and Web of
-Science, IEEE Xplore, and ScienceDirect each retrieved one. Springer
-Nature Link retrieved none. Supplementary Material S1 reports the
-results by study and database.
+The database exports contained the four database-derived focused studies
+and none of the six focused studies identified by citation searching
+(0/6). Supplementary Material S1 reports the matches by database and
+the title terminology of the six studies in relation to the search blocks.
 
 \begin{figure}[htb]
     \centering
     \includegraphics[width=\linewidth]{images/PRISMA_2020_final.png}
     \caption{PRISMA 2020 flow diagram for the selection of the 112
-    studies included in the synthesis. The panel below the flow reports
-    the identification counts from the supplementary bidirectional
-    citation search in OpenAlex.}
+    studies included in the synthesis through database and citation searching.
+    The 66 eligibility exclusions were recorded under EC2 (33), EC1 (12),
+    IC1 (7), EC5 (7), EC1/EC5 (3), IC4/EC5 (1), and the methodological
+    quality threshold (3).}
     \label{fig:prisma}
 \end{figure}
-\unskip
 \unskip
 
 
@@ -899,7 +901,7 @@ Table~\ref{tab:rq4-complete} documents seven complete cycles: three security-rel
 \subsection{Focused Synthesis of Knowledge-Guided Methods for Secure Microservices}
 \label{subsec:focused-synthesis}
 
-Ten studies (8.93\%) satisfy C1--C3 according to the study-level coding and recorded focused-study full-text checks (Section~\ref{subsec:criterios}) and constitute the primary synthesis~\cite{Mittal2025,Khadem2025Aligning,Schneider2026Automatic,Liu2025Detecting,Zdun2024Detection,MarianPasca2025,Sheng2026,Casola2024Secure,Genfer2025Understanding,DAmbrosio2025}.
+Ten of the 112 studies satisfy C1--C3 and constitute the primary synthesis~\cite{Mittal2025,Khadem2025Aligning,Schneider2026Automatic,Liu2025Detecting,Zdun2024Detection,MarianPasca2025,Sheng2026,Casola2024Secure,Genfer2025Understanding,DAmbrosio2025}.
 
 \textbf{RQ1 -- Application contexts and lifecycle activities.} Testing, verification, and evaluation predominate (5/10; 50\%), followed by design and architectural restructuring (4/10; 40\%) and integration and deployment (1/10; 10\%). Artifacts include architectural models, dependencies, security tactics, code, configurations, recommendations, and executable tests.
 
@@ -956,9 +958,23 @@ Existing reviews characterize microservice threats, vulnerabilities, and mitigat
 \subsection{Limitations and Threats to Validity}
 \label{subsec:discussion-limitaciones}
 
-\textit{Study identification and selection.} Database coverage, search fields, and query restrictions may have affected which studies were identified. The selection register attributes 190 non-retrieved reports to access restrictions, including cases with conflicting source labels or access conditions not independently verified. In addition, 36 of the 117 records that did not advance beyond title and abstract screening had insufficient evidence for a definitive exclusion. The historical citation-search event is not independently verifiable: its reported date is October 29, 2026, and the 34 one-step relationships were reconstructed retrospectively. The December 9 OpenAlex search identified 2,204 candidates, but their complete eligibility assessment is not documented; they must not be treated as additional screened or included studies. Only four of the ten focused studies were retrieved by the original database exports. These limitations affect the completeness of the corpus and restrict conclusions about the absence of remediation and re-verification cycles to the studies examined.
+\textit{Study identification and selection.} Incomplete retrieval and
+uncertainty at screening limit the coverage of the synthesis. Of the 326
+reports sought, 167 were not retrieved. Fifteen reports recovered through
+the access check remained outside the synthesis. For 13 records excluded
+at title and abstract screening, the records describe methods or artifacts
+that fall within the topics of the review, weakening the basis for the
+recorded exclusions. The database exports contained none of the six
+citation-derived focused studies. Coverage of the complementary and
+transferable strata is also uncertain because complementary studies can
+use domain-specific security terminology and transferable studies can
+describe their methods without cybersecurity terms.
 
-\textit{Researcher assessment and construct validity.} Classifications and quality scores were established jointly by consensus, without unresolved discrepancies or independently assigned ratings. Consequently, independent inter-rater agreement could not be quantified. Classification of hybrid methods and interpretation of incomplete extraction fields may introduce interpretive bias. Insufficiently documented evidence does not imply technical absence.
+\textit{Construct validity.} Criterion judgments based on extraction
+records are sensitive to the detail captured during extraction. For the
+complementary stratum, this limits confidence in the boundary between
+focused and complementary evidence. Classification of hybrid methods
+also involves interpretive judgment.
 
 \textit{Methodological quality and robustness.} The principal evidence gaps persist in the high-quality corpus and focused subsets (Section~\ref{subsec:sensitivity}; S9). Quality restriction cannot resolve retrieval limitations or classification uncertainty.
 
@@ -1162,9 +1178,9 @@ Supplementary Material S11.5 specifies the planned evaluation strategy, comparis
 \section{Conclusions}
 \label{sec:conclusions}
 
-This systematic literature review identified and synthesized knowledge-guided computational methods for secure microservices development from a corpus of 112 primary studies, comprising ten focused studies (8.93\%), 35 complementary security studies (31.25\%), and 67 transferable methodological studies (59.82\%). The focused evidence reveals a predominance of testing, verification, and evaluation activities (5/10; 50\%) and diverse computational mechanisms that exploit specialized knowledge. These findings indicate complementary capabilities but limited integration across the software development lifecycle.
+The synthesis of 112 primary studies excludes the supplementary OpenAlex citation-search results. In the focused subset, testing, verification, and evaluation were the most common lifecycle activities (5/10, 50\%). The studies used diverse computational methods, with limited integration across the development lifecycle.
 
-Explicit security verification is reported in 7/10 focused studies (70\%), while 2/10 (20\%) document complete refinement and reassessment cycles. However, the reviewed evidence does not establish an end-to-end cycle of identified vulnerability remediation and subsequent security verification in microservice source code or architecture. This gap persists in the quality-based sensitivity analysis, highlighting the need to connect security findings with executed corrections and verifiable outcomes.
+Explicit security verification is reported in 7/10 focused studies (70\%), while 2/10 (20\%) document complete refinement and reassessment cycles. Across the 112 included studies, none documented a cycle linking an identified vulnerability in microservice code or architecture to an executed correction and re-verification of the same vulnerability. This finding held in the quality-based sensitivity analysis.
 
 The principal design contribution is an evidence-grounded conceptual framework integrating six design requirements: lifecycle integration, contextualized knowledge management, knowledge-guided artifact generation, independent security verification, controlled refinement, and evidence traceability. Focused studies establish its security-related foundations, while complementary security and transferable methodological contributions support the selection and integration of computational mechanisms.
 
@@ -1185,7 +1201,7 @@ Future research will follow a Design Science Research approach, combining \texti
 %% optional
 %\supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title.}
 
-\supplementary{The following supplementary materials accompany this article: S1, Search Strategy and Protocol; S2, Eligibility, Selection and Provenance; S3, Methodological Quality Assessment; S4, Data Extraction Matrix and Coding Dictionary; S5, Detailed Results for RQ1; S6, Detailed Results for RQ2; S7, Detailed Results for RQ3; S8, Detailed Results for RQ4; S9, Quality-Based Sensitivity Analysis; S10, Corpus Characterization and Term Co-Occurrence Analysis; and S11, Technical Specification and Illustrative Application of the Conceptual Framework.}
+\supplementary{The following supplementary materials accompany this article: S1, Search Strategy and Protocol; S2, Eligibility, Selection and Provenance; S3, Methodological Quality Assessment; S4, Data Extraction Matrix and Coding Dictionary; S5, Detailed Results for RQ1; S6, Detailed Results for RQ2; S7, Detailed Results for RQ3; S8, Detailed Results for RQ4; S9, Quality-Based Sensitivity Analysis; S10, Corpus Characterization and Term Co-Occurrence Analysis; S11, Technical Specification and Illustrative Application of the Conceptual Framework; and S12, PRISMA 2020 Reporting Checklist.}
 
 % Only for journal Methods and Protocols:
 % If you wish to submit a video article, please do so with any other supplementary material.
@@ -1235,7 +1251,7 @@ version of the manuscript.
 %Written informed consent for publication must be obtained from participating patients who can be identified (including by the patients themselves). Please state ``Written informed consent has been obtained from the patient(s) to publish this paper.” if applicable.}
 
 
-\dataavailability{The supplementary materials supporting this systematic literature review are available in the GitHub repository at \url{https://github.com/agcudco/Knowledge-Guided-Computational-Methods-for-Secure-Microservices-Development}. These materials include the search strings used across the bibliographic databases, the study extraction matrix, and the bibliographic records exported in RIS and CSV formats, supporting the transparency, traceability, and reproducibility of the review process.}
+\dataavailability{The review materials are hosted in the \href{https://github.com/agcudco/Knowledge-Guided-Computational-Methods-for-Secure-Microservices-Development}{project repository}. Supplementary File.zip contains the S1--S12 report, a standalone copy of the PRISMA 2020 checklist, the flow diagram, and the corpus workbook. It also contains the S02 citation-search, corpus-reconciliation, eligibility and provenance tables, the S03 quality scores, the S04 extraction and coding tables, the S05--S08 research-question coding tables, the S09 sensitivity results, the S11 design requirements, the OpenAlex script and query results, and the VOSviewer network and visualization. The search strings and bibliographic exports are included in the repository.}
 
 
 %\durcstatement{Current research is limited to the [please insert a specific academic field, e.g., XXX], which is beneficial [share benefits and/or primary use] and does not pose a threat to public health or national security. Authors acknowledge the dual-use potential of the research involving xxx and confirm that all necessary precautions have been taken to prevent potential misuse. As an ethical responsibility, authors strictly adhere to relevant national and international laws about DURC. Authors advocate for responsible deployment, ethical considerations, regulatory compliance, and transparent reporting to mitigate misuse risks and foster beneficial outcomes.}
@@ -2100,12 +2116,6 @@ A semantic knowledge graph and data middleware framework for automated interoper
 % To cite two works by the same author with specific pages: \citeauthor{ref-journal-3a} (\citeyear{ref-journal-3a}, p. 328; \citeyear{ref-journal-3b}, p.475). This produces: Wong (1999, p. 328; 2000, p. 475)
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% for journal Sci
-%\reviewreports{\\
-%Reviewer 1 comments and authors’ response\\
-%Reviewer 2 comments and authors’ response\\
-%Reviewer 3 comments and authors’ response
-%}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \PublishersNote{}
 %\isPreprints{}{% This command is only used for ``preprints''.

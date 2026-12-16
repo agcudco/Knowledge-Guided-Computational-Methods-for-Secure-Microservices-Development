@@ -22,6 +22,7 @@
   \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
 \fi
 \usepackage{lmodern}
+\usepackage{pdfpages}
 \ifPDFTeX\else
   % xetex/luatex font selection
   \IfFontExistsTF{TeX Gyre Pagella}{\setmainfont{TeX Gyre Pagella}}{\setmainfont[Extension=.otf,UprightFont=*-Roman,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{P052}}
@@ -146,7 +147,7 @@
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
 \hypersetup{
-  pdftitle={Supplementary Materials S1--S11},
+  pdftitle={Supplementary Materials S1--S12},
   pdfauthor={Angel Geovanny Cudco Pomagualli; Miguel Angel Cano Lengua; Mayra Álvarez-Jiménez},
   pdflang={en},
   colorlinks=true,
@@ -179,6 +180,11 @@
 
 \section{S1 --- Search strategy and
 protocol}\label{supplementary-material-s1-search-strategy-and-protocol}
+
+The review protocol was neither registered nor published in advance.
+This section documents the review scope and identification procedures.
+The manuscript describes eligibility, quality appraisal, data extraction,
+and synthesis. S12 provides the completed PRISMA 2020 checklist.
 
 \subsection{S1.1. Review scope (PICOC)}\label{s1.1.-review-scope-picoc}
 
@@ -757,7 +763,12 @@ The provenance register attributes 34 eligible primary studies to citation searc
 \subsection{Retrieval of Known-Relevant Studies}
 \label{s1-known-relevant-studies}
 
-The ten focused studies formed the known-relevant set. Their DOIs and normalized titles were matched against the 795 database records exported before screening. A study was counted once per database if it appeared in any of its search exports. Across the five databases, four distinct focused studies were retrieved (4/10, 40\%). The IEEE Xplore export contained 122 records and yielded no match for Liu et al. or Zdun et al.
+The ten focused studies formed the known-relevant set. Their DOIs and normalized titles were matched against the 795 database records exported before screening. A study was counted once per database if it appeared in any of its search exports. The four matches were the four studies selected from the database
+exports (4/10 overall). None of the six focused studies identified by
+citation searching matched an export (0/6). The 4/10 result therefore
+describes overlap with the exports and is conditioned on the route of
+selection. The 0/6 result applies to the subset identified independently
+of the database exports.
 
 \begin{longtable}{@{}lccccc@{}}
 \caption{Retrieval of the ten focused studies in the database search exports. A value of 1 indicates a DOI or normalized-title match, and 0 indicates that no match was found in the export.}\label{tab:focused-study-retrieval}\\
@@ -781,10 +792,41 @@ Genfer et al. & 0 & 0 & 0 & 0 & 0 \\
 D'Ambrosio et al. & 0 & 0 & 0 & 0 & 1 \\
 \midrule
 Retrieved out of 10 & 3 & 1 & 1 & 0 & 1 \\
+Citation-derived studies retrieved out of 6 & 0 & 0 & 0 & 0 & 0 \\
 \bottomrule
 \end{longtable}
 
-WoS denotes Web of Science, IEEE denotes IEEE Xplore, Springer denotes Springer Nature Link, and SD denotes ScienceDirect.
+WoS denotes Web of Science, IEEE denotes IEEE Xplore, Springer denotes
+Springer Nature Link, and SD denotes ScienceDirect.
+
+The exported records support a retrospective comparison of retrieval.
+They do not preserve clause-level match results for records outside the
+exports. The table relates the terminology in each published title to the
+corresponding search blocks. P denotes population and artifacts, M denotes
+computational methods and knowledge, S denotes security, and A denotes
+engineering activities.
+
+\begin{longtable}{@{}p{0.18\linewidth}p{0.74\linewidth}@{}}
+\caption{Title terminology and search blocks for citation-derived focused studies.}\\
+\toprule
+Study & Search block and terminology in the published title \\
+\midrule
+\endfirsthead
+\toprule
+Study & Search block and terminology in the published title \\
+\midrule
+\endhead
+Mittal et al. & P, M: The title uses service-oriented architectures and AI-augmented DevSecOps as its population and method terms. \\
+Schneider et al. & M: The title names automatic rule checking as the method and explicitly mentions microservices and security analysis. \\
+Liu et al. & M: The title names taint-style vulnerability detection and explicitly mentions microservice-structured web applications. \\
+Zdun et al. & M, A: The title describes the intervention as detection strategies for microservice security tactics. \\
+Casola et al. & P, M: The title names secure software development and testing as the activity and model-based methodology as the method. Microservice terminology is absent from the title. \\
+Genfer et al. & M, A: The title describes the method using annotated software architecture decomposition models and the evaluation as a controlled experiment. It explicitly mentions security tactics in microservice APIs. \\
+\bottomrule
+\end{longtable}
+
+The terminology assessment used published titles and archived exports.
+The retrieval counts correspond to the executed database searches.
 
 \clearpage
 
@@ -910,7 +952,7 @@ C1 & Microservice context & An identifiable intervention applied to microservice
 C2 & Explicit security objective & An identifiable objective addressing cybersecurity requirements, threats, weaknesses, vulnerabilities, controls, or properties. & Security only contextual, motivational, or future work. \\
 C3 & Knowledge-guided computational method & Identifiable specialized or explicitly represented knowledge guides, constrains, generates, analyzes, or evaluates the security-related intervention. & Insufficient evidence of knowledge utilization or general learning, generation, or automation without identifiable specialized guidance. \\
 \end{longtable}\endgroup
-The joint indicator is $F_i=C_{1i}C_{2i}C_{3i}$. For direct security evidence ($E_i=D$), $G_i=F$ if $F_i=1$ and $G_i=C$ otherwise; for transferable evidence ($E_i=T$), $G_i=T$. The corpus comprises 10 F, 35 C, and 67 T studies. S4 documents the 336 criterion decisions and links the supporting entries by study identifier. S5 reports the application context and architectural activity used for C1. S7 reports the security objective and verification mechanism used for C2. S6 reports the knowledge sources, representations, and computational method used for C3. S8 reports refinement and reassessment for RQ4. S4 also records the full-text locations checked for the ten focused studies. The remaining 102 studies were coded from study-level extraction evidence; no independent full-text recoding of the other 35 direct-security studies is documented. A score of 0 indicates that the criterion was not established by the evidence used for coding.
+The joint indicator is $F_i=C_{1i}C_{2i}C_{3i}$. For direct security evidence ($E_i=D$), $G_i=F$ if $F_i=1$ and $G_i=C$ otherwise; for transferable evidence ($E_i=T$), $G_i=T$. The corpus comprises 10 F, 35 C, and 67 T studies. S4 documents the 336 criterion decisions and links the supporting entries by study identifier. S5 reports the application context and architectural activity used for C1. S7 reports the security objective and verification mechanism used for C2. S6 reports the knowledge sources, representations, and computational method used for C3. S8 reports refinement and reassessment for RQ4. S4 gives the full-text locations used to check all three criteria for the ten focused studies and nine complementary studies. C1 was checked for 23 complementary studies in total, including those nine. Extraction records supported the remaining judgments. A score of 0 indicates that the criterion was not established by the evidence used for coding.
 
 \subsection{S2.3. Selection
 accounting}\label{s2.3.-selection-accounting}
@@ -929,19 +971,20 @@ Removed before screening & 352 & 96 bibliographic grouping; 1 administrative; 21
 Screened & 443 & Title/abstract screening \\
 Excluded at screening & 117 & EC1 (55), EC2 (54), EC5 (8) \\
 Reports sought for retrieval & 326 & 443 − 117 \\
-Not retrieved: access restrictions & 190 & 58.28\% of reports sought \\
-Remaining reports & 136 & 326 − 190 \\
+Not retrieved & 167 & 326 - 159 \\
+Reports retrieved & 159 & 326 minus 167 \\
 Excluded based on bibliographic evidence & 35 & IC1 (7), EC1 (7), EC2 (19), EC5 (2) \\
-Recorded full-text assessment category & 18 & Recorded eligibility evidence and locators in S02 \\
+Recorded full-text assessment category & 26 & 18 documented category records and eight full-text decisions \\
 Excluded outside review scope & 2 & EC2; explicit full-text evidence basis \\
 Excluded below methodological quality threshold & 3 & Q = 1/4 (1), Q = 1.5/4 (2); threshold Q ≥ 2 \\
-Included through database searches & 78 & 136 − 58 \\
+Retrieved without a final eligibility decision & 15 & Downloaded PDF files \\
+Included through database searches & 78 & 159 minus 66 minus 15 \\
 Included through citation searching & 34 & Recorded identification route \\
 Included total & 112 & 78 + 34 \\
 \end{longtable}\endgroup
 
 
-The selection file accounts for all 443 screened records: 175 exclusions (117 at screening and 58 at eligibility), 190 reports not retrieved, and 78 database-derived inclusions. The 58 eligibility exclusions comprise 35 based on bibliographic evidence, 18 in the recorded full-text assessment category, two outside the review scope, and three below the methodological quality threshold. These categories distinguish the recorded assessment category from the substantive eligibility criterion and evidence basis. The 18 records in the full-text assessment category have recorded eligibility evidence and locators, whereas the two separate EC2 scope exclusions have an explicit full-text evidence basis. This does not establish independent full-text verification of the 18 records. Table S2.5 summarizes the recorded criteria and selection categories; \texttt{S02\_eligibility\_audit\_443.csv} provides the corresponding study-level reasons.
+The selection file accounts for all 443 screened records. It records 117 screening exclusions, 167 reports not retrieved, 66 eligibility exclusions, 15 retrieved reports without a final decision, and 78 database-derived inclusions. Table S2.5 summarizes the exclusion criteria. The study-level register records the rationale and source of each decision.
 
 
 \begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
@@ -959,14 +1002,14 @@ Excluded based on bibliographic evidence & EC2 & 19 \\
 Excluded based on bibliographic evidence & EC1 & 7 \\
 Excluded based on bibliographic evidence & IC1 & 7 \\
 Excluded based on bibliographic evidence & EC5 & 2 \\
-Excluded after full-text assessment & EC2 & 6 \\
+Excluded after full-text assessment & EC2 & 12 \\
 Excluded after full-text assessment & EC1 & 5 \\
 Excluded after full-text assessment & EC1/EC5 & 3 \\
-Excluded after full-text assessment & EC5 & 3 \\
+Excluded after full-text assessment & EC5 & 5 \\
 Excluded after full-text assessment & IC4/EC5 & 1 \\
 Excluded outside review scope & EC2 & 2 \\
 Excluded below methodological quality threshold & Q < 2/4 & 3 \\
-Total excluded &  & 175 \\
+Total excluded &  & 183 \\
 \end{longtable}\endgroup
 \paragraph{Selection evidence.} The eligibility register documents selection outcomes, criterion assignments, evidence locators, and bibliographic sources for the 443 screened records. Retrieval classifications and Rayyan source labels are retained as documentary evidence of access conditions. Metadata-based screening rationales are distinguished from full-text assessments. The register provides the criterion, rationale, and source locator for each scope decision where the evidence supports a specific criterion.\par
 
@@ -1098,6 +1141,14 @@ R2-P55 & Liu2026 & T / T & Database search & rayyan-701790414 \\
 R2-P56 & Albalwy2026 & D / C & Database search & rayyan-701790826 \\
 \end{longtable}\endgroup
 
+
+\paragraph{Open-access retrieval check.} OpenAlex was queried by DOI
+or title on December 15, 2026 for the 190 reports classified as not
+retrieved at selection. The lookup matched 179 records and returned 26
+direct PDF links. Twenty-three links delivered PDF files. S02 records
+the lookup result, identifier, URL, and download outcome by report.
+The access check provides retrieval evidence. Eligibility is determined
+separately by applying the inclusion and exclusion criteria.
 
 \subsection{S2.5. Citation relationships}
 Table S2.7 presents the 34 reconstructed one-step citation relationships associated with the declared citation-search route. October 29, 2026, is the reported historical date, not independently verified by original event logs. The companion CSV documents the reference publication DOI, reconstructed citation direction and path length, reported historical date, and supporting bibliographic evidence.
@@ -3894,5 +3945,14 @@ The evaluation protocol follows Design Science Research (DSR) and distinguishes 
 \textbf{Ex ante.} Structured expert assessment and scenario walkthroughs examine relevance and coverage of DR1--DR6, architecture and workflow consistency, knowledge applicability, verification interfaces, traceability, and technical feasibility. Scenarios cover successful progression, failed or inconclusive checks, missing mandatory evidence, and cross-service changes. Record criterion, expert rationale, supporting evidence, decision, and any design modification.
 
 \textbf{Ex post.} Compare (1) baseline generation, (2) verification-guided generation without contextual knowledge retrieval, and (3) the complete framework. Hold requirements, architecture constraints, technology stack, models, and resource budgets equivalent where applicable; use common independent assessment. Record confirmed vulnerabilities, security control coverage, verified corrections, functional and architectural conformance, regressions, refinement iterations, knowledge applicability, traceability completeness, and computational cost. The evaluation criteria address continuous vulnerability reduction, effectiveness, scalability, and generalizability.
+
+\clearpage
+\section{S12 --- PRISMA 2020 reporting checklist}
+\label{supplementary-material-s12-prisma-checklist}
+
+The checklist identifies where each PRISMA 2020 reporting item is addressed
+in the manuscript and supplementary materials.
+
+\includepdf[pages=-,pagecommand={}]{PRISMA_2020_Checklist_Detailed.pdf}
 
 \end{document}

@@ -1,3 +1,38 @@
-anteriores/
-round 2/
-*.docx
+# Archived material and editorial correspondence
+/anteriores/
+/round 2/
+/Author.docx
+/Author's Reply to the Review Report.pdf
+/*_final_version.pdf
+/*_final_version.zip
+/RSL_Paquete_*.zip
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.swp
+
+# LaTeX build output
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
